@@ -1,0 +1,59 @@
+2026-01-14 22:17:07 - __main__ - INFO - Логирование настроено. Файл логов: logs\bot_20260114_221707.log
+2026-01-14 22:17:07 - todoist_client - INFO - Todoist клиент инициализирован (интеграция включена)
+2026-01-14 22:17:07 - __main__ - INFO - Todoist интеграция включена
+2026-01-14 22:17:07 - __main__ - INFO - GigaChat интеграция включена
+2026-01-14 22:17:07 - __main__ - INFO - OpenAI (GPT) интеграция включена (base_url: https://api.proxyapi.ru/openai/v1)
+2026-01-14 22:17:08 - __main__ - INFO - Yandex GPT интеграция включена
+2026-01-14 22:17:08 - db_manager - INFO - База данных инициализирована
+2026-01-14 22:17:08 - asyncio - DEBUG - Using proactor: IocpProactor
+2026-01-14 22:17:08 - __main__ - INFO - ==================================================
+2026-01-14 22:17:08 - __main__ - INFO - Бот запущен и готов к работе
+2026-01-14 22:17:08 - __main__ - INFO - ==================================================
+2026-01-14 22:17:08 - aiogram.dispatcher - INFO - Start polling
+2026-01-14 22:17:08 - aiogram.dispatcher - INFO - Run polling for bot @optimal_plan_bot id=8520016348 - 'Подбор системы планирования'
+2026-01-14 22:17:46 - __main__ - INFO - cmd_start: команда /start от user_id=382780623, chat_id=382780623, имя=Алёна
+2026-01-14 22:17:46 - __main__ - DEBUG - cmd_start: приветственное сообщение отправлено для chat_id=382780623
+2026-01-14 22:17:46 - aiogram.event - INFO - Update id=60217110 is handled. Duration 265 ms by bot id=8520016348
+2026-01-14 22:17:50 - __main__ - INFO - handle_chaos_mode: нажата кнопка 'Место хаоса' от user_id=382780623, chat_id=382780623
+2026-01-14 22:17:50 - aiogram.event - INFO - Update id=60217111 is handled. Duration 125 ms by bot id=8520016348
+2026-01-14 22:17:57 - __main__ - INFO - handle_chaos_message: получено сообщение от psyhosomatika_irk (ID: 382780623): фильм бетховен
+2026-01-14 22:17:57 - httpcore.connection - DEBUG - connect_tcp.started host='ngw.devices.sberbank.ru' port=9443 local_address=None timeout=30.0 socket_options=None
+2026-01-14 22:17:57 - httpcore.connection - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x00000224A1B1DFD0>
+2026-01-14 22:17:57 - httpcore.connection - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x000002249E62C8D0> server_hostname='ngw.devices.sberbank.ru' timeout=30.0
+2026-01-14 22:17:57 - httpcore.connection - DEBUG - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x00000224A1B1DEE0>
+2026-01-14 22:17:57 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2026-01-14 22:17:57 - httpcore.http11 - DEBUG - send_request_headers.complete
+2026-01-14 22:17:57 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2026-01-14 22:17:57 - httpcore.http11 - DEBUG - send_request_body.complete
+2026-01-14 22:17:57 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2026-01-14 22:17:57 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'SynGX'), (b'Date', b'Wed, 14 Jan 2026 14:17:56 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'1279'), (b'Connection', b'keep-alive'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'Cache-Control', b'no-cache, no-store, max-age=0, must-revalidate'), (b'Pragma', b'no-cache'), (b'Expires', b'0'), (b'X-Content-Type-Options', b'nosniff'), (b'Strict-Transport-Security', b'max-age=31536000 ; includeSubDomains'), (b'X-Frame-Options', b'DENY'), (b'X-XSS-Protection', b'0'), (b'Referrer-Policy', b'no-referrer'), (b'Allow', b'GET, POST'), (b'X-Frame-Options', b'SAMEORIGIN'), (b'X-XSS-Protection', b'1; mode=block'), (b'X-Content-Type-Options', b'nosniff'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains')])
+2026-01-14 22:17:57 - httpx - INFO - HTTP Request: POST https://ngw.devices.sberbank.ru:9443/api/v2/oauth "HTTP/1.1 200 OK"
+2026-01-14 22:17:57 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2026-01-14 22:17:57 - httpcore.http11 - DEBUG - receive_response_body.complete
+2026-01-14 22:17:57 - httpcore.http11 - DEBUG - response_closed.started
+2026-01-14 22:17:57 - httpcore.http11 - DEBUG - response_closed.complete
+2026-01-14 22:17:57 - gigachat.client - DEBUG - OAUTH UPDATE TOKEN
+2026-01-14 22:17:57 - httpcore.connection - DEBUG - connect_tcp.started host='gigachat.devices.sberbank.ru' port=443 local_address=None timeout=30.0 socket_options=None
+2026-01-14 22:17:57 - httpcore.connection - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x00000224A1B1EA80>
+2026-01-14 22:17:57 - httpcore.connection - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x000002249E62FB50> server_hostname='gigachat.devices.sberbank.ru' timeout=30.0
+2026-01-14 22:17:57 - httpcore.connection - DEBUG - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x00000224A1B1E5A0>
+2026-01-14 22:17:57 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2026-01-14 22:17:57 - httpcore.http11 - DEBUG - send_request_headers.complete
+2026-01-14 22:17:57 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2026-01-14 22:17:57 - httpcore.http11 - DEBUG - send_request_body.complete
+2026-01-14 22:17:57 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2026-01-14 22:17:57 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'SynGX'), (b'Date', b'Wed, 14 Jan 2026 14:17:56 GMT'), (b'Content-Type', b'application/json; charset=utf-8'), (b'Content-Length', b'280'), (b'Connection', b'keep-alive'), (b'Access-Control-Allow-Credentials', b'true'), (b'Access-Control-Allow-Headers', b'Origin, X-Requested-With, Content-Type, Accept, Authorization'), (b'Access-Control-Allow-Methods', b'GET, POST, DELETE, OPTIONS'), (b'Access-Control-Allow-Origin', b'https://beta.saluteai.sberdevices.ru'), (b'X-Request-Id', b'5d65f8ca-fc8d-4325-9a11-328d84a04db3'), (b'X-Session-Id', b'bcc265dd-ffed-4d8c-9c86-b832e7f5ac19'), (b'Allow', b'GET, POST'), (b'X-Frame-Options', b'SAMEORIGIN'), (b'X-XSS-Protection', b'1; mode=block'), (b'X-Content-Type-Options', b'nosniff'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains')])
+2026-01-14 22:17:57 - httpx - INFO - HTTP Request: POST https://gigachat.devices.sberbank.ru/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-14 22:17:57 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2026-01-14 22:17:57 - httpcore.http11 - DEBUG - receive_response_body.complete
+2026-01-14 22:17:57 - httpcore.http11 - DEBUG - response_closed.started
+2026-01-14 22:17:57 - httpcore.http11 - DEBUG - response_closed.complete
+2026-01-14 22:17:57 - __main__ - INFO - determine_list_type_with_ai: определён список 'what_to_watch' для текста 'фильм бетховен...'
+2026-01-14 22:17:57 - __main__ - INFO - handle_chaos_message: получено предложение ИИ для chat_id=382780623, список: Что посмотреть
+2026-01-14 22:17:57 - aiogram.event - INFO - Update id=60217112 is handled. Duration 406 ms by bot id=8520016348
+2026-01-14 22:18:01 - db_manager - WARNING - Пункт уже существует: chat_id=382780623, list_code=what_to_watch, text=фильм бетховен
+2026-01-14 22:18:01 - __main__ - INFO - add_to_internal_list: добавлена запись в список 'what_to_watch' для chat_id=382780623
+2026-01-14 22:18:01 - __main__ - INFO - handle_chaos_confirm_ai: элемент добавлен в список 'Что посмотреть' (локальное хранилище)
+2026-01-14 22:18:01 - __main__ - INFO - handle_chaos_confirm_ai: элемент 3f211d55-8ddc-4d8e-b32c-310f9bec4835 подтверждён и добавлен для chat_id=382780623
+2026-01-14 22:18:01 - aiogram.event - INFO - Update id=60217113 is handled. Duration 234 ms by bot id=8520016348
+2026-01-14 22:18:04 - aiogram.event - INFO - Update id=60217114 is handled. Duration 139 ms by bot id=8520016348

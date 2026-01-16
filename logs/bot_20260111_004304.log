@@ -1,0 +1,11 @@
+2026-01-11 00:43:04 - __main__ - INFO - Логирование настроено. Файл логов: logs\bot_20260111_004304.log
+2026-01-11 00:43:04 - __main__ - WARNING - Модуль todoist_client не может быть загружен: No module named 'requests'
+2026-01-11 00:43:04 - __main__ - ERROR - Библиотека 'requests' не установлена!
+2026-01-11 00:43:04 - __main__ - INFO - Установите зависимости: pip install -r requirements.txt
+2026-01-11 00:43:04 - __main__ - WARNING - Интеграция с Todoist отключена из-за ошибки импорта.
+2026-01-11 00:43:04 - asyncio - DEBUG - Using proactor: IocpProactor
+2026-01-11 00:43:04 - __main__ - INFO - ==================================================
+2026-01-11 00:43:04 - __main__ - INFO - Бот запущен и готов к работе
+2026-01-11 00:43:04 - __main__ - INFO - ==================================================
+2026-01-11 00:43:04 - aiogram.dispatcher - INFO - Start polling
+2026-01-11 00:43:04 - aiogram.dispatcher - INFO - Run polling for bot @optimal_plan_bot id=8520016348 - 'Подбор системы планирования'

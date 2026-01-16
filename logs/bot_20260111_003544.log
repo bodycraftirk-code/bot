@@ -1,0 +1,17 @@
+2026-01-11 00:35:44 - __main__ - INFO - Логирование настроено. Файл логов: logs\bot_20260111_003544.log
+2026-01-11 00:35:44 - __main__ - WARNING - Модуль todoist_client не может быть загружен: No module named 'requests'
+2026-01-11 00:35:44 - __main__ - ERROR - Библиотека 'requests' не установлена!
+2026-01-11 00:35:44 - __main__ - INFO - Установите зависимости: pip install -r requirements.txt
+2026-01-11 00:35:44 - __main__ - WARNING - Интеграция с Todoist отключена из-за ошибки импорта.
+2026-01-11 00:35:44 - asyncio - DEBUG - Using proactor: IocpProactor
+2026-01-11 00:35:44 - __main__ - INFO - ==================================================
+2026-01-11 00:35:44 - __main__ - INFO - Бот запущен и готов к работе
+2026-01-11 00:35:44 - __main__ - INFO - ==================================================
+2026-01-11 00:35:44 - aiogram.dispatcher - INFO - Start polling
+2026-01-11 00:35:44 - aiogram.dispatcher - INFO - Run polling for bot @optimal_plan_bot id=8520016348 - 'Подбор системы планирования'
+2026-01-11 00:35:51 - __main__ - INFO - cmd_start: команда /start от user_id=382780623, chat_id=382780623, имя=Алёна
+2026-01-11 00:35:54 - __main__ - DEBUG - cmd_start: приветственное сообщение отправлено для chat_id=382780623
+2026-01-11 00:35:54 - aiogram.event - INFO - Update id=60216777 is handled. Duration 2781 ms by bot id=8520016348
+2026-01-11 00:35:55 - __main__ - INFO - handle_start_decision: нажата кнопка 'Разобрать задачу' от user_id=382780623, chat_id=382780623
+2026-01-11 00:35:55 - __main__ - DEBUG - handle_start_decision: задача не описана, просим описать
+2026-01-11 00:35:56 - aiogram.event - INFO - Update id=60216778 is handled. Duration 218 ms by bot id=8520016348

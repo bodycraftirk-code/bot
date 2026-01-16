@@ -1,0 +1,95 @@
+2026-01-17 02:06:41 - __main__ - INFO - Логирование настроено. Файл логов: logs\bot_20260117_020641.log
+2026-01-17 02:06:41 - todoist_client - INFO - Todoist клиент инициализирован (интеграция включена)
+2026-01-17 02:06:41 - __main__ - INFO - Todoist интеграция включена
+2026-01-17 02:06:41 - __main__ - INFO - GigaChat интеграция включена
+2026-01-17 02:06:42 - __main__ - INFO - OpenAI (GPT) интеграция включена (base_url: https://api.proxyapi.ru/openai/v1)
+2026-01-17 02:06:42 - __main__ - INFO - Yandex GPT интеграция включена
+2026-01-17 02:06:43 - db_manager - INFO - База данных инициализирована
+2026-01-17 02:06:43 - asyncio - DEBUG - Using proactor: IocpProactor
+2026-01-17 02:06:43 - __main__ - INFO - ==================================================
+2026-01-17 02:06:43 - __main__ - INFO - Бот запущен и готов к работе
+2026-01-17 02:06:43 - __main__ - INFO - ==================================================
+2026-01-17 02:06:43 - aiogram.dispatcher - INFO - Start polling
+2026-01-17 02:06:43 - aiogram.dispatcher - INFO - Run polling for bot @optimal_plan_bot id=8520016348 - 'Подбор системы планирования'
+2026-01-17 02:06:43 - __main__ - INFO - cmd_start: команда /start от user_id=382780623, chat_id=382780623, имя=Алёна
+2026-01-17 02:06:43 - __main__ - DEBUG - cmd_start: приветственное сообщение отправлено для chat_id=382780623
+2026-01-17 02:06:43 - aiogram.event - INFO - Update id=60217118 is handled. Duration 187 ms by bot id=8520016348
+2026-01-17 02:07:22 - __main__ - INFO - handle_organize_chaos: нажата кнопка 'Привести дела в порядок' от user_id=382780623, chat_id=382780623
+2026-01-17 02:07:22 - aiogram.event - INFO - Update id=60217119 is handled. Duration 234 ms by bot id=8520016348
+2026-01-17 02:07:26 - __main__ - INFO - handle_chaos_mode: нажата кнопка 'Место хаоса' от user_id=382780623, chat_id=382780623
+2026-01-17 02:07:26 - aiogram.event - INFO - Update id=60217120 is handled. Duration 204 ms by bot id=8520016348
+2026-01-17 02:07:46 - __main__ - INFO - handle_chaos_message: получено сообщение от psyhosomatika_irk (ID: 382780623): запись в дневник Юля меня обидела
+2026-01-17 02:07:46 - httpcore.connection - DEBUG - connect_tcp.started host='ngw.devices.sberbank.ru' port=9443 local_address=None timeout=30.0 socket_options=None
+2026-01-17 02:07:46 - httpcore.connection - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x00000209536A66C0>
+2026-01-17 02:07:46 - httpcore.connection - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x00000209502EA8D0> server_hostname='ngw.devices.sberbank.ru' timeout=30.0
+2026-01-17 02:07:46 - httpcore.connection - DEBUG - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x00000209536A65D0>
+2026-01-17 02:07:46 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2026-01-17 02:07:46 - httpcore.http11 - DEBUG - send_request_headers.complete
+2026-01-17 02:07:46 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2026-01-17 02:07:46 - httpcore.http11 - DEBUG - send_request_body.complete
+2026-01-17 02:07:46 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2026-01-17 02:07:46 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'SynGX'), (b'Date', b'Fri, 16 Jan 2026 18:07:46 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'1279'), (b'Connection', b'keep-alive'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'Cache-Control', b'no-cache, no-store, max-age=0, must-revalidate'), (b'Pragma', b'no-cache'), (b'Expires', b'0'), (b'X-Content-Type-Options', b'nosniff'), (b'Strict-Transport-Security', b'max-age=31536000 ; includeSubDomains'), (b'X-Frame-Options', b'DENY'), (b'X-XSS-Protection', b'0'), (b'Referrer-Policy', b'no-referrer'), (b'Allow', b'GET, POST'), (b'X-Frame-Options', b'SAMEORIGIN'), (b'X-XSS-Protection', b'1; mode=block'), (b'X-Content-Type-Options', b'nosniff'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains')])
+2026-01-17 02:07:46 - httpx - INFO - HTTP Request: POST https://ngw.devices.sberbank.ru:9443/api/v2/oauth "HTTP/1.1 200 OK"
+2026-01-17 02:07:46 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2026-01-17 02:07:46 - httpcore.http11 - DEBUG - receive_response_body.complete
+2026-01-17 02:07:46 - httpcore.http11 - DEBUG - response_closed.started
+2026-01-17 02:07:46 - httpcore.http11 - DEBUG - response_closed.complete
+2026-01-17 02:07:46 - gigachat.client - DEBUG - OAUTH UPDATE TOKEN
+2026-01-17 02:07:46 - httpcore.connection - DEBUG - connect_tcp.started host='gigachat.devices.sberbank.ru' port=443 local_address=None timeout=30.0 socket_options=None
+2026-01-17 02:07:46 - httpcore.connection - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x00000209536A5E20>
+2026-01-17 02:07:46 - httpcore.connection - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x00000209502EA7D0> server_hostname='gigachat.devices.sberbank.ru' timeout=30.0
+2026-01-17 02:07:46 - httpcore.connection - DEBUG - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x00000209536A5EE0>
+2026-01-17 02:07:46 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2026-01-17 02:07:46 - httpcore.http11 - DEBUG - send_request_headers.complete
+2026-01-17 02:07:46 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2026-01-17 02:07:46 - httpcore.http11 - DEBUG - send_request_body.complete
+2026-01-17 02:07:46 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2026-01-17 02:07:46 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'SynGX'), (b'Date', b'Fri, 16 Jan 2026 18:07:46 GMT'), (b'Content-Type', b'application/json; charset=utf-8'), (b'Content-Length', b'286'), (b'Connection', b'keep-alive'), (b'Access-Control-Allow-Credentials', b'true'), (b'Access-Control-Allow-Headers', b'Origin, X-Requested-With, Content-Type, Accept, Authorization'), (b'Access-Control-Allow-Methods', b'GET, POST, DELETE, OPTIONS'), (b'Access-Control-Allow-Origin', b'https://beta.saluteai.sberdevices.ru'), (b'X-Request-Id', b'371ac89b-8f93-4f5b-8c4c-9d83e45b6fc2'), (b'X-Session-Id', b'ddeaec58-d642-467b-8708-03c6a8921bf1'), (b'Allow', b'GET, POST'), (b'X-Frame-Options', b'SAMEORIGIN'), (b'X-XSS-Protection', b'1; mode=block'), (b'X-Content-Type-Options', b'nosniff'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains')])
+2026-01-17 02:07:46 - httpx - INFO - HTTP Request: POST https://gigachat.devices.sberbank.ru/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-17 02:07:46 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2026-01-17 02:07:46 - httpcore.http11 - DEBUG - receive_response_body.complete
+2026-01-17 02:07:46 - httpcore.http11 - DEBUG - response_closed.started
+2026-01-17 02:07:46 - httpcore.http11 - DEBUG - response_closed.complete
+2026-01-17 02:07:46 - __main__ - INFO - determine_list_type_with_ai: определён список 'thoughts_and_quotes' для текста 'запись в дневник Юля меня обидела...'
+2026-01-17 02:07:46 - __main__ - INFO - handle_chaos_message: получено предложение ИИ для chat_id=382780623, список: Мысли, идеи, цитаты
+2026-01-17 02:07:47 - aiogram.event - INFO - Update id=60217121 is handled. Duration 500 ms by bot id=8520016348
+2026-01-17 02:07:54 - __main__ - INFO - handle_chaos_postpone: элемент 336553e3-05e9-4aef-b28c-09114075fb89 помечен как unprocessed для chat_id=382780623
+2026-01-17 02:07:54 - aiogram.event - INFO - Update id=60217122 is handled. Duration 343 ms by bot id=8520016348
+2026-01-17 02:07:56 - __main__ - INFO - handle_organize_chaos: нажата кнопка 'Привести дела в порядок' от user_id=382780623, chat_id=382780623
+2026-01-17 02:07:56 - __main__ - INFO - handle_organize_chaos: найдено 1 элементов для разбора, chat_id=382780623
+2026-01-17 02:07:56 - __main__ - INFO - show_next_chaos_item: запускаем AI-анализ для элемента 1
+2026-01-17 02:07:56 - httpcore.connection - DEBUG - close.started
+2026-01-17 02:07:56 - httpcore.connection - DEBUG - close.complete
+2026-01-17 02:07:56 - httpcore.connection - DEBUG - connect_tcp.started host='gigachat.devices.sberbank.ru' port=443 local_address=None timeout=30.0 socket_options=None
+2026-01-17 02:07:56 - httpcore.connection - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x00000209536B70E0>
+2026-01-17 02:07:56 - httpcore.connection - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x00000209502EA7D0> server_hostname='gigachat.devices.sberbank.ru' timeout=30.0
+2026-01-17 02:07:56 - httpcore.connection - DEBUG - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x00000209536B6FF0>
+2026-01-17 02:07:56 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2026-01-17 02:07:56 - httpcore.http11 - DEBUG - send_request_headers.complete
+2026-01-17 02:07:56 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2026-01-17 02:07:56 - httpcore.http11 - DEBUG - send_request_body.complete
+2026-01-17 02:07:56 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2026-01-17 02:07:56 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'SynGX'), (b'Date', b'Fri, 16 Jan 2026 18:07:55 GMT'), (b'Content-Type', b'application/json; charset=utf-8'), (b'Content-Length', b'418'), (b'Connection', b'keep-alive'), (b'Access-Control-Allow-Credentials', b'true'), (b'Access-Control-Allow-Headers', b'Origin, X-Requested-With, Content-Type, Accept, Authorization'), (b'Access-Control-Allow-Methods', b'GET, POST, DELETE, OPTIONS'), (b'Access-Control-Allow-Origin', b'https://beta.saluteai.sberdevices.ru'), (b'X-Request-Id', b'e0430202-269a-403b-92d9-8526790375db'), (b'X-Session-Id', b'5d27f900-0c71-4d74-a837-d09afa9f105b'), (b'Allow', b'GET, POST'), (b'X-Frame-Options', b'SAMEORIGIN'), (b'X-XSS-Protection', b'1; mode=block'), (b'X-Content-Type-Options', b'nosniff'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains')])
+2026-01-17 02:07:56 - httpx - INFO - HTTP Request: POST https://gigachat.devices.sberbank.ru/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-17 02:07:56 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2026-01-17 02:07:56 - httpcore.http11 - DEBUG - receive_response_body.complete
+2026-01-17 02:07:56 - httpcore.http11 - DEBUG - response_closed.started
+2026-01-17 02:07:56 - httpcore.http11 - DEBUG - response_closed.complete
+2026-01-17 02:07:56 - chaos_analyzer - DEBUG - analyze_chaos_item_with_ai: получен ответ от GPT: {
+  "item_type": "task",
+  "urgency": "high",
+  "repeatability": "once",
+  "has_time_context": false,
+  "time_context": null
+}...
+2026-01-17 02:07:56 - chaos_analyzer - INFO - analyze_chaos_item_with_ai: анализ завершён, тип: task, срочность: high
+2026-01-17 02:07:56 - __main__ - INFO - show_next_chaos_item: анализ завершён, тип: task
+2026-01-17 02:07:56 - __main__ - INFO - show_next_chaos_item: показан элемент 1/1 для chat_id=382780623
+2026-01-17 02:07:56 - aiogram.event - INFO - Update id=60217123 is handled. Duration 594 ms by bot id=8520016348
+2026-01-17 02:08:06 - __main__ - INFO - handle_chaos_action: action=delete, item_id=336553e3-05e9-4aef-b28c-09114075fb89, chat_id=382780623
+2026-01-17 02:08:06 - __main__ - INFO - handle_chaos_action: элемент 336553e3-05e9-4aef-b28c-09114075fb89 удалён, chat_id=382780623
+2026-01-17 02:08:06 - __main__ - INFO - show_next_chaos_item: все элементы разобраны для chat_id=382780623
+2026-01-17 02:08:06 - aiogram.event - INFO - Update id=60217124 is handled. Duration 187 ms by bot id=8520016348
+2026-01-17 02:08:10 - __main__ - INFO - handle_chaos_finish: разбор завершён для chat_id=382780623
+2026-01-17 02:08:10 - aiogram.event - INFO - Update id=60217125 is handled. Duration 717 ms by bot id=8520016348
+2026-01-17 02:08:12 - aiogram.event - INFO - Update id=60217126 is handled. Duration 203 ms by bot id=8520016348

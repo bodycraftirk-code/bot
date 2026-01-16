@@ -1,0 +1,161 @@
+2026-01-13 02:27:06 - __main__ - INFO - Логирование настроено. Файл логов: logs\bot_20260113_022706.log
+2026-01-13 02:27:06 - todoist_client - INFO - Todoist клиент инициализирован (интеграция включена)
+2026-01-13 02:27:06 - __main__ - INFO - Todoist интеграция включена
+2026-01-13 02:27:06 - __main__ - INFO - GigaChat интеграция включена (AI помощник доступен)
+2026-01-13 02:27:06 - asyncio - DEBUG - Using proactor: IocpProactor
+2026-01-13 02:27:06 - __main__ - INFO - ==================================================
+2026-01-13 02:27:06 - __main__ - INFO - Бот запущен и готов к работе
+2026-01-13 02:27:06 - __main__ - INFO - ==================================================
+2026-01-13 02:27:06 - aiogram.dispatcher - INFO - Start polling
+2026-01-13 02:27:06 - aiogram.dispatcher - INFO - Run polling for bot @optimal_plan_bot id=8520016348 - 'Подбор системы планирования'
+2026-01-13 02:27:18 - __main__ - INFO - cmd_start: команда /start от user_id=382780623, chat_id=382780623, имя=Алёна
+2026-01-13 02:27:18 - __main__ - DEBUG - cmd_start: приветственное сообщение отправлено для chat_id=382780623
+2026-01-13 02:27:19 - aiogram.event - INFO - Update id=60216995 is handled. Duration 204 ms by bot id=8520016348
+2026-01-13 02:27:28 - __main__ - INFO - handle_start_decision: нажата кнопка 'Разобрать задачу' от user_id=382780623, chat_id=382780623
+2026-01-13 02:27:28 - __main__ - DEBUG - handle_start_decision: задача не описана, просим описать
+2026-01-13 02:27:28 - aiogram.event - INFO - Update id=60216996 is handled. Duration 156 ms by bot id=8520016348
+2026-01-13 02:27:39 - __main__ - DEBUG - handle_greeting_or_task: получено сообщение 'сходить за мандаринами' от chat_id=382780623, состояние: DecisionStates:waiting_task
+2026-01-13 02:27:39 - __main__ - DEBUG - handle_greeting_or_task: ПРОПУСКАЕМ - пользователь в режиме: DecisionStates:waiting_task, chat_id=382780623
+2026-01-13 02:27:39 - aiogram.event - INFO - Update id=60216997 is handled. Duration 0 ms by bot id=8520016348
+2026-01-13 02:28:07 - __main__ - INFO - handle_chaos_mode: нажата кнопка 'Место хаоса' от user_id=382780623, chat_id=382780623
+2026-01-13 02:28:07 - aiogram.event - INFO - Update id=60216998 is handled. Duration 264 ms by bot id=8520016348
+2026-01-13 02:28:13 - __main__ - INFO - handle_chaos_message: получено сообщение от psyhosomatika_irk (ID: 382780623): фильм титаник
+2026-01-13 02:28:13 - __main__ - ERROR - determine_list_type_with_ai: ошибка при определении списка: 'ChatCompletions' object has no attribute 'completions'
+2026-01-13 02:28:13 - __main__ - INFO - handle_chaos_message: получено предложение ИИ для chat_id=382780623, список: Мысли, идеи, цитаты
+2026-01-13 02:28:14 - aiogram.event - INFO - Update id=60216999 is handled. Duration 77 ms by bot id=8520016348
+2026-01-13 02:28:27 - __main__ - INFO - handle_chaos_postpone: элемент 1c7dfed3-8f02-4521-8f92-e29b69d41209 помечен как unprocessed для chat_id=382780623
+2026-01-13 02:28:27 - aiogram.event - INFO - Update id=60217000 is handled. Duration 141 ms by bot id=8520016348
+2026-01-13 02:28:30 - __main__ - INFO - handle_organize_chaos: нажата кнопка 'Привести дела в порядок' от user_id=382780623, chat_id=382780623
+2026-01-13 02:28:30 - __main__ - INFO - handle_organize_chaos: найдено 1 элементов для разбора, chat_id=382780623
+2026-01-13 02:28:30 - __main__ - INFO - show_next_chaos_item: запускаем AI-анализ для элемента 1
+2026-01-13 02:28:30 - chaos_analyzer - ERROR - analyze_chaos_item_with_ai: ошибка при анализе: 'ChatCompletions' object has no attribute 'completions'
+Traceback (most recent call last):
+  File "C:\Users\Александр\Desktop\бот1\chaos_analyzer.py", line 179, in analyze_chaos_item_with_ai
+    response = openai_client.chat.completions.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'ChatCompletions' object has no attribute 'completions'
+2026-01-13 02:28:30 - chaos_analyzer - WARNING - _create_default_analysis: создан анализ по умолчанию для текста 'фильм титаник...'
+2026-01-13 02:28:30 - __main__ - INFO - show_next_chaos_item: анализ завершён, тип: note
+2026-01-13 02:28:30 - aiogram.event - INFO - Update id=60217001 is not handled. Duration 16 ms by bot id=8520016348
+2026-01-13 02:28:30 - aiogram.event - ERROR - Cause exception while process update id=60217001 by bot id=8520016348
+TypeError: determine_list_type_with_ai() takes 1 positional argument but 2 were given
+Traceback (most recent call last):
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 309, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 158, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 25, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 56, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\fsm\middleware.py", line 42, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 276, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 146, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 141, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 166, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\Александр\Desktop\бот1\bot.py", line 1373, in handle_organize_chaos
+    await show_next_chaos_item(callback.message, state, chat_id)
+  File "C:\Users\Александр\Desktop\бот1\bot.py", line 1501, in show_next_chaos_item
+    list_code_for_note = determine_list_type_with_ai(item_text, openai_client)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: determine_list_type_with_ai() takes 1 positional argument but 2 were given
+2026-01-13 02:28:48 - __main__ - INFO - handle_organize_chaos: нажата кнопка 'Привести дела в порядок' от user_id=382780623, chat_id=382780623
+2026-01-13 02:28:48 - __main__ - INFO - handle_organize_chaos: найдено 1 элементов для разбора, chat_id=382780623
+2026-01-13 02:28:48 - __main__ - INFO - show_next_chaos_item: запускаем AI-анализ для элемента 1
+2026-01-13 02:28:48 - chaos_analyzer - ERROR - analyze_chaos_item_with_ai: ошибка при анализе: 'ChatCompletions' object has no attribute 'completions'
+Traceback (most recent call last):
+  File "C:\Users\Александр\Desktop\бот1\chaos_analyzer.py", line 179, in analyze_chaos_item_with_ai
+    response = openai_client.chat.completions.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'ChatCompletions' object has no attribute 'completions'
+2026-01-13 02:28:48 - chaos_analyzer - WARNING - _create_default_analysis: создан анализ по умолчанию для текста 'фильм титаник...'
+2026-01-13 02:28:48 - __main__ - INFO - show_next_chaos_item: анализ завершён, тип: note
+2026-01-13 02:28:48 - aiogram.event - INFO - Update id=60217002 is not handled. Duration 0 ms by bot id=8520016348
+2026-01-13 02:28:48 - aiogram.event - ERROR - Cause exception while process update id=60217002 by bot id=8520016348
+TypeError: determine_list_type_with_ai() takes 1 positional argument but 2 were given
+Traceback (most recent call last):
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 309, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 158, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 25, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 56, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\fsm\middleware.py", line 42, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 276, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 146, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 141, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 166, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\Александр\Desktop\бот1\bot.py", line 1373, in handle_organize_chaos
+    await show_next_chaos_item(callback.message, state, chat_id)
+  File "C:\Users\Александр\Desktop\бот1\bot.py", line 1501, in show_next_chaos_item
+    list_code_for_note = determine_list_type_with_ai(item_text, openai_client)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: determine_list_type_with_ai() takes 1 positional argument but 2 were given
+2026-01-13 02:29:02 - aiogram.event - INFO - Update id=60217003 is handled. Duration 265 ms by bot id=8520016348
+2026-01-13 02:29:10 - aiogram.event - INFO - Update id=60217004 is handled. Duration 2672 ms by bot id=8520016348
+2026-01-13 02:29:18 - aiogram.event - INFO - Update id=60217005 is handled. Duration 342 ms by bot id=8520016348
+2026-01-13 02:29:19 - aiogram.event - INFO - Update id=60217006 is handled. Duration 141 ms by bot id=8520016348
+2026-01-13 02:29:20 - aiogram.event - INFO - Update id=60217007 is handled. Duration 140 ms by bot id=8520016348
+2026-01-13 02:29:24 - aiogram.event - INFO - Update id=60217008 is handled. Duration 125 ms by bot id=8520016348
+2026-01-13 02:29:26 - aiogram.event - INFO - Update id=60217009 is handled. Duration 266 ms by bot id=8520016348
+2026-01-13 02:29:58 - __main__ - DEBUG - handle_greeting_or_task: получено сообщение 'привет,  ты модель gpt?' от chat_id=382780623, состояние: None
+2026-01-13 02:29:58 - __main__ - INFO - handle_greeting_or_task: обрабатываем как сообщение для ИИ (главное меню) 'привет,  ты модель gpt?' для chat_id=382780623
+2026-01-13 02:29:58 - __main__ - INFO - handle_default_ai_message: получено сообщение от psyhosomatika_irk (ID: 382780623): привет,  ты модель gpt?
+2026-01-13 02:29:58 - __main__ - INFO - handle_default_ai_message: сообщение похоже на задачу, активируем режим разбора
+2026-01-13 02:29:58 - __main__ - DEBUG - start_survey: состояние установлено на waiting_source для chat_id=382780623
+2026-01-13 02:29:59 - __main__ - DEBUG - start_survey: первый вопрос отправлен для chat_id=382780623
+2026-01-13 02:29:59 - aiogram.event - INFO - Update id=60217010 is handled. Duration 202 ms by bot id=8520016348

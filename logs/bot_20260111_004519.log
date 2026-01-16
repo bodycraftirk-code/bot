@@ -1,0 +1,151 @@
+2026-01-11 00:45:19 - __main__ - INFO - Логирование настроено. Файл логов: logs\bot_20260111_004519.log
+2026-01-11 00:45:19 - todoist_client - INFO - Todoist клиент инициализирован (интеграция включена)
+2026-01-11 00:45:19 - __main__ - INFO - Todoist интеграция включена
+2026-01-11 00:45:19 - asyncio - DEBUG - Using proactor: IocpProactor
+2026-01-11 00:45:19 - __main__ - INFO - ==================================================
+2026-01-11 00:45:19 - __main__ - INFO - Бот запущен и готов к работе
+2026-01-11 00:45:19 - __main__ - INFO - ==================================================
+2026-01-11 00:45:19 - aiogram.dispatcher - INFO - Start polling
+2026-01-11 00:45:19 - aiogram.dispatcher - INFO - Run polling for bot @optimal_plan_bot id=8520016348 - 'Подбор системы планирования'
+2026-01-11 00:45:29 - __main__ - INFO - cmd_start: команда /start от user_id=382780623, chat_id=382780623, имя=Алёна
+2026-01-11 00:45:32 - __main__ - DEBUG - cmd_start: приветственное сообщение отправлено для chat_id=382780623
+2026-01-11 00:45:32 - aiogram.event - INFO - Update id=60216779 is handled. Duration 2812 ms by bot id=8520016348
+2026-01-11 00:45:36 - aiogram.event - INFO - Update id=60216780 is handled. Duration 218 ms by bot id=8520016348
+2026-01-11 00:45:39 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): api.todoist.com:443
+2026-01-11 00:45:40 - urllib3.connectionpool - DEBUG - https://api.todoist.com:443 "GET /rest/v2/tasks HTTP/1.1" 200 None
+2026-01-11 00:45:40 - aiogram.event - INFO - Update id=60216781 is handled. Duration 1281 ms by bot id=8520016348
+2026-01-11 00:49:07 - aiogram.event - INFO - Update id=60216782 is handled. Duration 250 ms by bot id=8520016348
+2026-01-11 00:49:09 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): api.todoist.com:443
+2026-01-11 00:49:10 - urllib3.connectionpool - DEBUG - https://api.todoist.com:443 "GET /rest/v2/projects HTTP/1.1" 200 340
+2026-01-11 00:49:10 - aiogram.event - INFO - Update id=60216783 is handled. Duration 922 ms by bot id=8520016348
+2026-01-11 00:49:41 - aiogram.event - INFO - Update id=60216784 is handled. Duration 250 ms by bot id=8520016348
+2026-01-11 00:49:47 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): api.todoist.com:443
+2026-01-11 00:49:47 - urllib3.connectionpool - DEBUG - https://api.todoist.com:443 "GET /rest/v2/tasks HTTP/1.1" 200 None
+2026-01-11 00:49:47 - aiogram.event - INFO - Update id=60216785 is handled. Duration 844 ms by bot id=8520016348
+2026-01-11 00:50:03 - aiogram.event - INFO - Update id=60216786 is handled. Duration 235 ms by bot id=8520016348
+2026-01-11 00:50:12 - aiogram.event - INFO - Update id=60216787 is handled. Duration 2750 ms by bot id=8520016348
+2026-01-11 00:50:12 - aiogram.event - INFO - Update id=60216788 is handled. Duration 171 ms by bot id=8520016348
+2026-01-11 00:50:13 - aiogram.event - INFO - Update id=60216789 is handled. Duration 235 ms by bot id=8520016348
+2026-01-11 00:50:14 - __main__ - INFO - handle_start_decision: нажата кнопка 'Разобрать задачу' от user_id=382780623, chat_id=382780623
+2026-01-11 00:50:14 - __main__ - DEBUG - handle_start_decision: задача не описана, просим описать
+2026-01-11 00:50:14 - aiogram.event - INFO - Update id=60216790 is handled. Duration 202 ms by bot id=8520016348
+2026-01-11 00:50:21 - __main__ - INFO - handle_start_decision: нажата кнопка 'Разобрать задачу' от user_id=382780623, chat_id=382780623
+2026-01-11 00:50:21 - __main__ - DEBUG - handle_start_decision: задача не описана, просим описать
+2026-01-11 00:50:22 - aiogram.event - INFO - Update id=60216791 is handled. Duration 125 ms by bot id=8520016348
+2026-01-11 00:50:24 - __main__ - DEBUG - handle_greeting_or_task: получено сообщение 'помыть посуду' от chat_id=382780623, состояние: DecisionStates:waiting_task
+2026-01-11 00:50:24 - __main__ - INFO - handle_greeting_or_task: обрабатываем как описание задачи 'помыть посуду' для chat_id=382780623
+2026-01-11 00:50:24 - __main__ - DEBUG - start_survey: состояние установлено на waiting_source для chat_id=382780623
+2026-01-11 00:50:24 - __main__ - DEBUG - start_survey: первый вопрос отправлен для chat_id=382780623
+2026-01-11 00:50:24 - aiogram.event - INFO - Update id=60216792 is handled. Duration 78 ms by bot id=8520016348
+2026-01-11 00:50:28 - __main__ - INFO - process_source: получен ответ от chat_id=382780623, текст='🧹 Бытовые дела / рутина'
+2026-01-11 00:50:28 - __main__ - DEBUG - process_source: доступные ключи: ['🌱 Хочу / интересно', '🤍 Добровольная обязанность', '😕 Не смог(ла) отказать', '👥 Так принято', '⚙️ Из "надо"', '🧹 Бытовые дела / рутина']
+2026-01-11 00:50:28 - __main__ - DEBUG - find_matching_key: найдено точное совпадение: '🧹 Бытовые дела / рутина'
+2026-01-11 00:50:28 - __main__ - INFO - process_source: сохранён ответ 'routine' для chat_id=382780623
+2026-01-11 00:50:28 - __main__ - DEBUG - process_source: состояние изменено на waiting_consequences для chat_id=382780623
+2026-01-11 00:50:28 - __main__ - INFO - process_source: следующий вопрос отправлен для chat_id=382780623
+2026-01-11 00:50:28 - aiogram.event - INFO - Update id=60216793 is handled. Duration 94 ms by bot id=8520016348
+2026-01-11 00:50:30 - __main__ - INFO - process_consequences: получен ответ от chat_id=382780623, текст='Будут конкретные последствия'
+2026-01-11 00:50:30 - __main__ - DEBUG - find_matching_key: найдено точное совпадение: 'Будут конкретные последствия'
+2026-01-11 00:50:30 - __main__ - INFO - process_consequences: сохранён ответ 'high' для chat_id=382780623
+2026-01-11 00:50:30 - __main__ - INFO - process_consequences: следующий вопрос отправлен для chat_id=382780623
+2026-01-11 00:50:30 - aiogram.event - INFO - Update id=60216794 is handled. Duration 77 ms by bot id=8520016348
+2026-01-11 00:50:31 - __main__ - INFO - process_goals: получен ответ от chat_id=382780623, текст='Косвенно'
+2026-01-11 00:50:31 - __main__ - DEBUG - find_matching_key: найдено точное совпадение: 'Косвенно'
+2026-01-11 00:50:31 - __main__ - INFO - process_goals: сохранён ответ 'indirect' для chat_id=382780623
+2026-01-11 00:50:31 - __main__ - INFO - process_goals: следующий вопрос отправлен для chat_id=382780623
+2026-01-11 00:50:31 - aiogram.event - INFO - Update id=60216795 is handled. Duration 77 ms by bot id=8520016348
+2026-01-11 00:50:33 - __main__ - INFO - process_energy: получен ответ от chat_id=382780623, текст='Да'
+2026-01-11 00:50:33 - __main__ - DEBUG - find_matching_key: найдено точное совпадение: 'Да'
+2026-01-11 00:50:33 - __main__ - INFO - process_energy: сохранён ответ 'ok' для chat_id=382780623
+2026-01-11 00:50:33 - __main__ - INFO - process_energy: следующий вопрос отправлен для chat_id=382780623
+2026-01-11 00:50:33 - aiogram.event - INFO - Update id=60216796 is handled. Duration 63 ms by bot id=8520016348
+2026-01-11 00:50:35 - __main__ - INFO - process_time: получен ответ от chat_id=382780623, текст='Скорее нет'
+2026-01-11 00:50:35 - __main__ - DEBUG - find_matching_key: найдено точное совпадение: 'Скорее нет'
+2026-01-11 00:50:35 - __main__ - INFO - process_time: сохранён ответ 'probably_no' для chat_id=382780623
+2026-01-11 00:50:35 - __main__ - INFO - process_time: следующий вопрос отправлен для chat_id=382780623
+2026-01-11 00:50:35 - aiogram.event - INFO - Update id=60216797 is handled. Duration 78 ms by bot id=8520016348
+2026-01-11 00:50:36 - __main__ - INFO - process_feeling: получен ответ от chat_id=382780623, текст='Лёгкое напряжение'
+2026-01-11 00:50:36 - __main__ - DEBUG - find_matching_key: найдено точное совпадение: 'Лёгкое напряжение'
+2026-01-11 00:50:36 - __main__ - INFO - process_feeling: сохранён ответ 'light_stress' для chat_id=382780623
+2026-01-11 00:50:36 - __main__ - INFO - process_feeling: все ответы собраны: {'source': 'routine', 'consequences': 'high', 'goals': 'indirect', 'energy': 'ok', 'time': 'probably_no', 'feeling': 'light_stress'}
+2026-01-11 00:50:36 - __main__ - INFO - process_feeling: решение принято: keep для chat_id=382780623
+2026-01-11 00:50:36 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): api.todoist.com:443
+2026-01-11 00:50:37 - urllib3.connectionpool - DEBUG - https://api.todoist.com:443 "POST /rest/v2/tasks HTTP/1.1" 200 None
+2026-01-11 00:50:37 - todoist_client - INFO - Todoist: задача создана успешно, ID: 9903417668
+2026-01-11 00:50:37 - __main__ - INFO - send_final_result: задача создана в Todoist для chat_id=382780623
+2026-01-11 00:50:37 - __main__ - INFO - send_final_result: результат отправлен для chat_id=382780623
+2026-01-11 00:50:37 - __main__ - DEBUG - send_final_result: состояние очищено для chat_id=382780623
+2026-01-11 00:50:38 - __main__ - INFO - send_final_result: предложено разобрать следующее дело для chat_id=382780623
+2026-01-11 00:50:38 - aiogram.event - INFO - Update id=60216798 is handled. Duration 1983 ms by bot id=8520016348
+2026-01-11 00:55:11 - __main__ - INFO - cmd_start: команда /start от user_id=382780623, chat_id=382780623, имя=Алёна
+2026-01-11 00:55:11 - __main__ - DEBUG - cmd_start: приветственное сообщение отправлено для chat_id=382780623
+2026-01-11 00:55:11 - aiogram.event - INFO - Update id=60216799 is handled. Duration 234 ms by bot id=8520016348
+2026-01-11 00:55:15 - aiogram.event - INFO - Update id=60216800 is handled. Duration 360 ms by bot id=8520016348
+2026-01-11 00:55:19 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): api.todoist.com:443
+2026-01-11 00:55:19 - urllib3.connectionpool - DEBUG - https://api.todoist.com:443 "GET /rest/v2/projects HTTP/1.1" 200 340
+2026-01-11 00:55:19 - aiogram.event - INFO - Update id=60216801 is handled. Duration 922 ms by bot id=8520016348
+2026-01-11 00:55:22 - aiogram.event - INFO - Update id=60216802 is handled. Duration 171 ms by bot id=8520016348
+2026-01-11 00:55:24 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): api.todoist.com:443
+2026-01-11 00:55:25 - urllib3.connectionpool - DEBUG - https://api.todoist.com:443 "GET /rest/v2/tasks HTTP/1.1" 200 None
+2026-01-11 00:55:25 - aiogram.event - INFO - Update id=60216803 is handled. Duration 983 ms by bot id=8520016348
+2026-01-11 00:55:27 - aiogram.event - INFO - Update id=60216804 is handled. Duration 141 ms by bot id=8520016348
+2026-01-11 00:55:28 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): api.todoist.com:443
+2026-01-11 00:55:29 - urllib3.connectionpool - DEBUG - https://api.todoist.com:443 "GET /rest/v2/projects HTTP/1.1" 200 340
+2026-01-11 00:55:29 - aiogram.event - INFO - Update id=60216805 is handled. Duration 953 ms by bot id=8520016348
+2026-01-11 00:55:33 - aiogram.event - INFO - Update id=60216806 is handled. Duration 171 ms by bot id=8520016348
+2026-01-11 00:55:34 - aiogram.event - INFO - Update id=60216807 is handled. Duration 157 ms by bot id=8520016348
+2026-01-11 00:55:35 - __main__ - INFO - handle_start_decision: нажата кнопка 'Разобрать задачу' от user_id=382780623, chat_id=382780623
+2026-01-11 00:55:35 - __main__ - DEBUG - handle_start_decision: задача не описана, просим описать
+2026-01-11 00:55:35 - aiogram.event - INFO - Update id=60216808 is handled. Duration 157 ms by bot id=8520016348
+2026-01-11 00:55:44 - __main__ - DEBUG - handle_greeting_or_task: получено сообщение 'помыть посуду' от chat_id=382780623, состояние: DecisionStates:waiting_task
+2026-01-11 00:55:44 - __main__ - INFO - handle_greeting_or_task: обрабатываем как описание задачи 'помыть посуду' для chat_id=382780623
+2026-01-11 00:55:44 - __main__ - DEBUG - start_survey: состояние установлено на waiting_source для chat_id=382780623
+2026-01-11 00:55:44 - __main__ - DEBUG - start_survey: первый вопрос отправлен для chat_id=382780623
+2026-01-11 00:55:44 - aiogram.event - INFO - Update id=60216809 is handled. Duration 93 ms by bot id=8520016348
+2026-01-11 00:55:46 - __main__ - INFO - process_source: получен ответ от chat_id=382780623, текст='🧹 Бытовые дела / рутина'
+2026-01-11 00:55:46 - __main__ - DEBUG - process_source: доступные ключи: ['🌱 Хочу / интересно', '🤍 Добровольная обязанность', '😕 Не смог(ла) отказать', '👥 Так принято', '⚙️ Из "надо"', '🧹 Бытовые дела / рутина']
+2026-01-11 00:55:46 - __main__ - DEBUG - find_matching_key: найдено точное совпадение: '🧹 Бытовые дела / рутина'
+2026-01-11 00:55:46 - __main__ - INFO - process_source: сохранён ответ 'routine' для chat_id=382780623
+2026-01-11 00:55:46 - __main__ - DEBUG - process_source: состояние изменено на waiting_consequences для chat_id=382780623
+2026-01-11 00:55:46 - __main__ - INFO - process_source: следующий вопрос отправлен для chat_id=382780623
+2026-01-11 00:55:46 - aiogram.event - INFO - Update id=60216810 is handled. Duration 187 ms by bot id=8520016348
+2026-01-11 00:55:48 - __main__ - INFO - process_consequences: получен ответ от chat_id=382780623, текст='Будут конкретные последствия'
+2026-01-11 00:55:48 - __main__ - DEBUG - find_matching_key: найдено точное совпадение: 'Будут конкретные последствия'
+2026-01-11 00:55:48 - __main__ - INFO - process_consequences: сохранён ответ 'high' для chat_id=382780623
+2026-01-11 00:55:49 - __main__ - INFO - process_consequences: следующий вопрос отправлен для chat_id=382780623
+2026-01-11 00:55:49 - aiogram.event - INFO - Update id=60216811 is handled. Duration 344 ms by bot id=8520016348
+2026-01-11 00:55:50 - __main__ - INFO - process_goals: получен ответ от chat_id=382780623, текст='Косвенно'
+2026-01-11 00:55:50 - __main__ - DEBUG - find_matching_key: найдено точное совпадение: 'Косвенно'
+2026-01-11 00:55:50 - __main__ - INFO - process_goals: сохранён ответ 'indirect' для chat_id=382780623
+2026-01-11 00:55:50 - __main__ - INFO - process_goals: следующий вопрос отправлен для chat_id=382780623
+2026-01-11 00:55:50 - aiogram.event - INFO - Update id=60216812 is handled. Duration 93 ms by bot id=8520016348
+2026-01-11 00:55:51 - __main__ - INFO - process_energy: получен ответ от chat_id=382780623, текст='Да'
+2026-01-11 00:55:51 - __main__ - DEBUG - find_matching_key: найдено точное совпадение: 'Да'
+2026-01-11 00:55:51 - __main__ - INFO - process_energy: сохранён ответ 'ok' для chat_id=382780623
+2026-01-11 00:55:51 - __main__ - INFO - process_energy: следующий вопрос отправлен для chat_id=382780623
+2026-01-11 00:55:51 - aiogram.event - INFO - Update id=60216813 is handled. Duration 93 ms by bot id=8520016348
+2026-01-11 00:55:54 - __main__ - INFO - process_time: получен ответ от chat_id=382780623, текст='Скорее нет'
+2026-01-11 00:55:54 - __main__ - DEBUG - find_matching_key: найдено точное совпадение: 'Скорее нет'
+2026-01-11 00:55:54 - __main__ - INFO - process_time: сохранён ответ 'probably_no' для chat_id=382780623
+2026-01-11 00:55:54 - __main__ - INFO - process_time: следующий вопрос отправлен для chat_id=382780623
+2026-01-11 00:55:54 - aiogram.event - INFO - Update id=60216814 is handled. Duration 109 ms by bot id=8520016348
+2026-01-11 00:55:55 - __main__ - INFO - process_feeling: получен ответ от chat_id=382780623, текст='Лёгкое напряжение'
+2026-01-11 00:55:55 - __main__ - DEBUG - find_matching_key: найдено точное совпадение: 'Лёгкое напряжение'
+2026-01-11 00:55:55 - __main__ - INFO - process_feeling: сохранён ответ 'light_stress' для chat_id=382780623
+2026-01-11 00:55:55 - __main__ - INFO - process_feeling: все ответы собраны: {'source': 'routine', 'consequences': 'high', 'goals': 'indirect', 'energy': 'ok', 'time': 'probably_no', 'feeling': 'light_stress'}
+2026-01-11 00:55:55 - __main__ - INFO - process_feeling: решение принято: keep для chat_id=382780623
+2026-01-11 00:55:55 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): api.todoist.com:443
+2026-01-11 00:55:56 - urllib3.connectionpool - DEBUG - https://api.todoist.com:443 "POST /rest/v2/tasks HTTP/1.1" 200 None
+2026-01-11 00:55:56 - todoist_client - INFO - Todoist: задача создана успешно, ID: 9903428248
+2026-01-11 00:55:56 - __main__ - INFO - send_final_result: задача создана в Todoist для chat_id=382780623
+2026-01-11 00:55:56 - __main__ - INFO - send_final_result: результат отправлен для chat_id=382780623
+2026-01-11 00:55:56 - __main__ - DEBUG - send_final_result: состояние очищено для chat_id=382780623
+2026-01-11 00:55:57 - __main__ - INFO - send_final_result: предложено разобрать следующее дело для chat_id=382780623
+2026-01-11 00:55:57 - aiogram.event - INFO - Update id=60216815 is handled. Duration 2157 ms by bot id=8520016348
+2026-01-11 22:06:54 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-01-11 22:06:54 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8520016348)
+2026-01-11 22:06:55 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-01-11 22:06:55 - aiogram.dispatcher - WARNING - Sleep for 1.256236 seconds and try again... (tryings = 1, bot id = 8520016348)
+2026-01-11 22:06:56 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-01-11 22:06:56 - aiogram.dispatcher - WARNING - Sleep for 1.687739 seconds and try again... (tryings = 2, bot id = 8520016348)
+2026-01-11 22:07:08 - aiogram.dispatcher - INFO - Connection established (tryings = 3, bot id = 8520016348)

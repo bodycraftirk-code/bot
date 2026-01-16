@@ -1,0 +1,138 @@
+2026-01-10 22:53:38 - __main__ - INFO - Логирование настроено. Файл логов: logs\bot_20260110_225338.log
+2026-01-10 22:53:38 - asyncio - DEBUG - Using proactor: IocpProactor
+2026-01-10 22:53:38 - __main__ - INFO - ==================================================
+2026-01-10 22:53:38 - __main__ - INFO - Бот запущен и готов к работе
+2026-01-10 22:53:38 - __main__ - INFO - ==================================================
+2026-01-10 22:53:38 - aiogram.dispatcher - INFO - Start polling
+2026-01-10 22:53:38 - aiogram.dispatcher - INFO - Run polling for bot @optimal_plan_bot id=8520016348 - 'Подбор системы планирования'
+2026-01-10 22:54:05 - __main__ - INFO - cmd_start: команда /start от user_id=382780623, chat_id=382780623, имя=Алёна
+2026-01-10 22:54:07 - __main__ - DEBUG - cmd_start: приветственное сообщение отправлено для chat_id=382780623
+2026-01-10 22:54:07 - aiogram.event - INFO - Update id=60216693 is handled. Duration 2702 ms by bot id=8520016348
+2026-01-10 22:54:08 - __main__ - INFO - handle_start_decision: нажата кнопка 'Разобрать задачу' от user_id=382780623, chat_id=382780623
+2026-01-10 22:54:08 - __main__ - DEBUG - handle_start_decision: задача не описана, просим описать
+2026-01-10 22:54:09 - aiogram.event - INFO - Update id=60216694 is handled. Duration 141 ms by bot id=8520016348
+2026-01-10 22:54:15 - __main__ - DEBUG - handle_greeting_or_task: получено сообщение 'помыть посуду' от chat_id=382780623, состояние: DecisionStates:waiting_task
+2026-01-10 22:54:15 - __main__ - INFO - handle_greeting_or_task: обрабатываем как описание задачи 'помыть посуду' для chat_id=382780623
+2026-01-10 22:54:15 - __main__ - DEBUG - start_survey: состояние установлено на waiting_source для chat_id=382780623
+2026-01-10 22:54:15 - __main__ - DEBUG - start_survey: первый вопрос отправлен для chat_id=382780623
+2026-01-10 22:54:15 - aiogram.event - INFO - Update id=60216695 is handled. Duration 125 ms by bot id=8520016348
+2026-01-10 22:54:18 - __main__ - INFO - process_source: получен ответ от chat_id=382780623, текст='🤍 Добровольная обязанность'
+2026-01-10 22:54:18 - __main__ - DEBUG - process_source: доступные ключи: ['🌱 Хочу / интересно', '🤍 Добровольная обязанность', '😕 Не смог(ла) отказать', '👥 Так принято', '⚙️ Из "надо"']
+2026-01-10 22:54:18 - __main__ - DEBUG - find_matching_key: найдено точное совпадение: '🤍 Добровольная обязанность'
+2026-01-10 22:54:18 - __main__ - INFO - process_source: сохранён ответ 'duty' для chat_id=382780623
+2026-01-10 22:54:18 - __main__ - DEBUG - process_source: состояние изменено на waiting_consequences для chat_id=382780623
+2026-01-10 22:54:18 - __main__ - INFO - process_source: следующий вопрос отправлен для chat_id=382780623
+2026-01-10 22:54:18 - aiogram.event - INFO - Update id=60216696 is handled. Duration 78 ms by bot id=8520016348
+2026-01-10 22:54:32 - __main__ - INFO - process_consequences: получен ответ от chat_id=382780623, текст='Будут конкретные последствия'
+2026-01-10 22:54:32 - __main__ - DEBUG - find_matching_key: найдено точное совпадение: 'Будут конкретные последствия'
+2026-01-10 22:54:32 - __main__ - INFO - process_consequences: сохранён ответ 'high' для chat_id=382780623
+2026-01-10 22:54:32 - __main__ - INFO - process_consequences: следующий вопрос отправлен для chat_id=382780623
+2026-01-10 22:54:32 - aiogram.event - INFO - Update id=60216697 is handled. Duration 93 ms by bot id=8520016348
+2026-01-10 22:54:36 - __main__ - INFO - process_goals: получен ответ от chat_id=382780623, текст='Косвенно'
+2026-01-10 22:54:36 - __main__ - DEBUG - find_matching_key: найдено точное совпадение: 'Косвенно'
+2026-01-10 22:54:36 - __main__ - INFO - process_goals: сохранён ответ 'indirect' для chat_id=382780623
+2026-01-10 22:54:36 - __main__ - INFO - process_goals: следующий вопрос отправлен для chat_id=382780623
+2026-01-10 22:54:36 - aiogram.event - INFO - Update id=60216698 is handled. Duration 78 ms by bot id=8520016348
+2026-01-10 22:54:40 - __main__ - INFO - process_energy: получен ответ от chat_id=382780623, текст='Да'
+2026-01-10 22:54:40 - __main__ - DEBUG - find_matching_key: найдено точное совпадение: 'Да'
+2026-01-10 22:54:40 - __main__ - INFO - process_energy: сохранён ответ 'ok' для chat_id=382780623
+2026-01-10 22:54:40 - __main__ - INFO - process_energy: следующий вопрос отправлен для chat_id=382780623
+2026-01-10 22:54:40 - aiogram.event - INFO - Update id=60216699 is handled. Duration 77 ms by bot id=8520016348
+2026-01-10 22:54:58 - __main__ - INFO - process_time: получен ответ от chat_id=382780623, текст='Да'
+2026-01-10 22:54:58 - __main__ - DEBUG - find_matching_key: найдено точное совпадение: 'Да'
+2026-01-10 22:54:58 - __main__ - INFO - process_time: сохранён ответ 'yes' для chat_id=382780623
+2026-01-10 22:54:58 - __main__ - INFO - process_time: следующий вопрос отправлен для chat_id=382780623
+2026-01-10 22:54:58 - aiogram.event - INFO - Update id=60216700 is handled. Duration 233 ms by bot id=8520016348
+2026-01-10 22:55:02 - __main__ - INFO - process_feeling: получен ответ от chat_id=382780623, текст='Лёгкое напряжение'
+2026-01-10 22:55:02 - __main__ - DEBUG - find_matching_key: найдено точное совпадение: 'Лёгкое напряжение'
+2026-01-10 22:55:02 - __main__ - INFO - process_feeling: сохранён ответ 'light_stress' для chat_id=382780623
+2026-01-10 22:55:02 - __main__ - INFO - process_feeling: все ответы собраны: {'source': 'duty', 'consequences': 'high', 'goals': 'indirect', 'energy': 'ok', 'time': 'yes', 'feeling': 'light_stress'}
+2026-01-10 22:55:02 - __main__ - INFO - process_feeling: решение принято: keep для chat_id=382780623
+2026-01-10 22:55:02 - __main__ - INFO - process_feeling: результат отправлен для chat_id=382780623
+2026-01-10 22:55:02 - __main__ - DEBUG - process_feeling: состояние очищено для chat_id=382780623
+2026-01-10 22:55:02 - aiogram.event - INFO - Update id=60216701 is handled. Duration 141 ms by bot id=8520016348
+2026-01-10 23:03:35 - __main__ - INFO - cmd_start: команда /start от user_id=1206307092, chat_id=1206307092, имя=Георгий
+2026-01-10 23:03:35 - __main__ - DEBUG - cmd_start: приветственное сообщение отправлено для chat_id=1206307092
+2026-01-10 23:03:35 - aiogram.event - INFO - Update id=60216702 is handled. Duration 250 ms by bot id=8520016348
+2026-01-10 23:04:07 - __main__ - DEBUG - handle_greeting_or_task: получено сообщение 'Я хочу понять, нужны ли мне холодные обливания' от chat_id=1206307092, состояние: DecisionStates:waiting_task
+2026-01-10 23:04:07 - __main__ - INFO - handle_greeting_or_task: обрабатываем как описание задачи 'Я хочу понять, нужны ли мне холодные обливания' для chat_id=1206307092
+2026-01-10 23:04:07 - __main__ - DEBUG - start_survey: состояние установлено на waiting_source для chat_id=1206307092
+2026-01-10 23:04:07 - __main__ - DEBUG - start_survey: первый вопрос отправлен для chat_id=1206307092
+2026-01-10 23:04:07 - aiogram.event - INFO - Update id=60216703 is handled. Duration 203 ms by bot id=8520016348
+2026-01-10 23:04:31 - __main__ - INFO - process_source: получен ответ от chat_id=1206307092, текст='🤍 Добровольная обязанность'
+2026-01-10 23:04:31 - __main__ - DEBUG - process_source: доступные ключи: ['🌱 Хочу / интересно', '🤍 Добровольная обязанность', '😕 Не смог(ла) отказать', '👥 Так принято', '⚙️ Из "надо"']
+2026-01-10 23:04:31 - __main__ - DEBUG - find_matching_key: найдено точное совпадение: '🤍 Добровольная обязанность'
+2026-01-10 23:04:31 - __main__ - INFO - process_source: сохранён ответ 'duty' для chat_id=1206307092
+2026-01-10 23:04:31 - __main__ - DEBUG - process_source: состояние изменено на waiting_consequences для chat_id=1206307092
+2026-01-10 23:04:33 - __main__ - INFO - process_source: следующий вопрос отправлен для chat_id=1206307092
+2026-01-10 23:04:33 - aiogram.event - INFO - Update id=60216704 is handled. Duration 2562 ms by bot id=8520016348
+2026-01-10 23:04:42 - __main__ - INFO - process_consequences: получен ответ от chat_id=1206307092, текст='Только чувство вины / дискомфорт'
+2026-01-10 23:04:42 - __main__ - DEBUG - find_matching_key: найдено точное совпадение: 'Только чувство вины / дискомфорт'
+2026-01-10 23:04:42 - __main__ - INFO - process_consequences: сохранён ответ 'guilt_only' для chat_id=1206307092
+2026-01-10 23:04:42 - __main__ - INFO - process_consequences: следующий вопрос отправлен для chat_id=1206307092
+2026-01-10 23:04:42 - aiogram.event - INFO - Update id=60216705 is handled. Duration 172 ms by bot id=8520016348
+2026-01-10 23:04:46 - __main__ - INFO - process_goals: получен ответ от chat_id=1206307092, текст='Косвенно'
+2026-01-10 23:04:46 - __main__ - DEBUG - find_matching_key: найдено точное совпадение: 'Косвенно'
+2026-01-10 23:04:46 - __main__ - INFO - process_goals: сохранён ответ 'indirect' для chat_id=1206307092
+2026-01-10 23:04:46 - __main__ - INFO - process_goals: следующий вопрос отправлен для chat_id=1206307092
+2026-01-10 23:04:46 - aiogram.event - INFO - Update id=60216706 is handled. Duration 125 ms by bot id=8520016348
+2026-01-10 23:04:57 - __main__ - INFO - process_energy: получен ответ от chat_id=1206307092, текст='Да'
+2026-01-10 23:04:57 - __main__ - DEBUG - find_matching_key: найдено точное совпадение: 'Да'
+2026-01-10 23:04:57 - __main__ - INFO - process_energy: сохранён ответ 'ok' для chat_id=1206307092
+2026-01-10 23:04:57 - __main__ - INFO - process_energy: следующий вопрос отправлен для chat_id=1206307092
+2026-01-10 23:04:57 - aiogram.event - INFO - Update id=60216707 is handled. Duration 156 ms by bot id=8520016348
+2026-01-10 23:05:02 - __main__ - INFO - process_time: получен ответ от chat_id=1206307092, текст='Да'
+2026-01-10 23:05:02 - __main__ - DEBUG - find_matching_key: найдено точное совпадение: 'Да'
+2026-01-10 23:05:02 - __main__ - INFO - process_time: сохранён ответ 'yes' для chat_id=1206307092
+2026-01-10 23:05:02 - __main__ - INFO - process_time: следующий вопрос отправлен для chat_id=1206307092
+2026-01-10 23:05:02 - aiogram.event - INFO - Update id=60216708 is handled. Duration 125 ms by bot id=8520016348
+2026-01-10 23:05:08 - __main__ - INFO - process_feeling: получен ответ от chat_id=1206307092, текст='Лёгкое напряжение'
+2026-01-10 23:05:08 - __main__ - DEBUG - find_matching_key: найдено точное совпадение: 'Лёгкое напряжение'
+2026-01-10 23:05:08 - __main__ - INFO - process_feeling: сохранён ответ 'light_stress' для chat_id=1206307092
+2026-01-10 23:05:08 - __main__ - INFO - process_feeling: все ответы собраны: {'source': 'duty', 'consequences': 'guilt_only', 'goals': 'indirect', 'energy': 'ok', 'time': 'yes', 'feeling': 'light_stress'}
+2026-01-10 23:05:08 - __main__ - INFO - process_feeling: решение принято: keep для chat_id=1206307092
+2026-01-10 23:05:08 - __main__ - INFO - process_feeling: результат отправлен для chat_id=1206307092
+2026-01-10 23:05:08 - __main__ - DEBUG - process_feeling: состояние очищено для chat_id=1206307092
+2026-01-10 23:05:08 - aiogram.event - INFO - Update id=60216709 is handled. Duration 93 ms by bot id=8520016348
+2026-01-10 23:05:17 - __main__ - DEBUG - handle_greeting_or_task: получено сообщение 'Спасибо' от chat_id=1206307092, состояние: None
+2026-01-10 23:05:17 - __main__ - INFO - handle_greeting_or_task: обрабатываем как описание задачи 'Спасибо' для chat_id=1206307092
+2026-01-10 23:05:17 - __main__ - DEBUG - start_survey: состояние установлено на waiting_source для chat_id=1206307092
+2026-01-10 23:05:17 - __main__ - DEBUG - start_survey: первый вопрос отправлен для chat_id=1206307092
+2026-01-10 23:05:17 - aiogram.event - INFO - Update id=60216710 is handled. Duration 203 ms by bot id=8520016348
+2026-01-10 23:05:25 - __main__ - INFO - process_source: получен ответ от chat_id=1206307092, текст='Отмена'
+2026-01-10 23:05:25 - __main__ - DEBUG - process_source: доступные ключи: ['🌱 Хочу / интересно', '🤍 Добровольная обязанность', '😕 Не смог(ла) отказать', '👥 Так принято', '⚙️ Из "надо"']
+2026-01-10 23:05:25 - __main__ - DEBUG - find_matching_key: очищенный текст: 'отмена' (длина: 6)
+2026-01-10 23:05:25 - __main__ - DEBUG - find_matching_key: сравниваю 'отмена' (len=6) с 'хочу / интересно' (len=16) из '🌱 Хочу / интересно'
+2026-01-10 23:05:25 - __main__ - DEBUG - find_matching_key: сравниваю 'отмена' (len=6) с 'добровольная обязанность' (len=24) из '🤍 Добровольная обязанность'
+2026-01-10 23:05:25 - __main__ - DEBUG - find_matching_key: сравниваю 'отмена' (len=6) с 'не смог(ла) отказать' (len=20) из '😕 Не смог(ла) отказать'
+2026-01-10 23:05:25 - __main__ - DEBUG - find_matching_key: сравниваю 'отмена' (len=6) с 'так принято' (len=11) из '👥 Так принято'
+2026-01-10 23:05:25 - __main__ - DEBUG - find_matching_key: сравниваю 'отмена' (len=6) с 'из надо' (len=7) из '⚙️ Из "надо"'
+2026-01-10 23:05:25 - __main__ - DEBUG - find_matching_key: слова в тексте: {'отмена'}
+2026-01-10 23:05:25 - __main__ - DEBUG - find_matching_key: слова в ключе '🌱 Хочу / интересно': {'хочу', '/', 'интересно'}
+2026-01-10 23:05:25 - __main__ - DEBUG - find_matching_key: слова в ключе '🤍 Добровольная обязанность': {'обязанность', 'добровольная'}
+2026-01-10 23:05:25 - __main__ - DEBUG - find_matching_key: слова в ключе '😕 Не смог(ла) отказать': {'не', 'смог(ла)', 'отказать'}
+2026-01-10 23:05:25 - __main__ - DEBUG - find_matching_key: слова в ключе '👥 Так принято': {'так', 'принято'}
+2026-01-10 23:05:25 - __main__ - DEBUG - find_matching_key: слова в ключе '⚙️ Из "надо"': {'надо', 'из'}
+2026-01-10 23:05:25 - __main__ - WARNING - find_matching_key: ✗ совпадение не найдено для текста 'Отмена'
+2026-01-10 23:05:25 - __main__ - WARNING - process_source: ключ не найден для текста 'Отмена', chat_id=1206307092
+2026-01-10 23:05:25 - aiogram.event - INFO - Update id=60216711 is handled. Duration 140 ms by bot id=8520016348
+2026-01-10 23:05:35 - __main__ - INFO - process_source: получен ответ от chat_id=1206307092, текст='Закончить сеанс'
+2026-01-10 23:05:35 - __main__ - DEBUG - process_source: доступные ключи: ['🌱 Хочу / интересно', '🤍 Добровольная обязанность', '😕 Не смог(ла) отказать', '👥 Так принято', '⚙️ Из "надо"']
+2026-01-10 23:05:35 - __main__ - DEBUG - find_matching_key: очищенный текст: 'закончить сеанс' (длина: 15)
+2026-01-10 23:05:35 - __main__ - DEBUG - find_matching_key: сравниваю 'закончить сеанс' (len=15) с 'хочу / интересно' (len=16) из '🌱 Хочу / интересно'
+2026-01-10 23:05:35 - __main__ - DEBUG - find_matching_key: сравниваю 'закончить сеанс' (len=15) с 'добровольная обязанность' (len=24) из '🤍 Добровольная обязанность'
+2026-01-10 23:05:35 - __main__ - DEBUG - find_matching_key: сравниваю 'закончить сеанс' (len=15) с 'не смог(ла) отказать' (len=20) из '😕 Не смог(ла) отказать'
+2026-01-10 23:05:35 - __main__ - DEBUG - find_matching_key: сравниваю 'закончить сеанс' (len=15) с 'так принято' (len=11) из '👥 Так принято'
+2026-01-10 23:05:35 - __main__ - DEBUG - find_matching_key: сравниваю 'закончить сеанс' (len=15) с 'из надо' (len=7) из '⚙️ Из "надо"'
+2026-01-10 23:05:35 - __main__ - DEBUG - find_matching_key: слова в тексте: {'сеанс', 'закончить'}
+2026-01-10 23:05:35 - __main__ - DEBUG - find_matching_key: слова в ключе '🌱 Хочу / интересно': {'хочу', '/', 'интересно'}
+2026-01-10 23:05:35 - __main__ - DEBUG - find_matching_key: слова в ключе '🤍 Добровольная обязанность': {'обязанность', 'добровольная'}
+2026-01-10 23:05:35 - __main__ - DEBUG - find_matching_key: слова в ключе '😕 Не смог(ла) отказать': {'не', 'смог(ла)', 'отказать'}
+2026-01-10 23:05:35 - __main__ - DEBUG - find_matching_key: слова в ключе '👥 Так принято': {'так', 'принято'}
+2026-01-10 23:05:35 - __main__ - DEBUG - find_matching_key: слова в ключе '⚙️ Из "надо"': {'надо', 'из'}
+2026-01-10 23:05:35 - __main__ - WARNING - find_matching_key: ✗ совпадение не найдено для текста 'Закончить сеанс'
+2026-01-10 23:05:35 - __main__ - WARNING - process_source: ключ не найден для текста 'Закончить сеанс', chat_id=1206307092
+2026-01-10 23:05:35 - aiogram.event - INFO - Update id=60216712 is handled. Duration 172 ms by bot id=8520016348
+2026-01-10 23:09:41 - __main__ - INFO - handle_start_decision: нажата кнопка 'Разобрать задачу' от user_id=382780623, chat_id=382780623
+2026-01-10 23:09:41 - __main__ - DEBUG - handle_start_decision: задача не описана, просим описать
+2026-01-10 23:09:41 - aiogram.event - INFO - Update id=60216713 is handled. Duration 281 ms by bot id=8520016348

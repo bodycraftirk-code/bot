@@ -1,0 +1,63 @@
+2026-01-12 00:56:30 - __main__ - INFO - Логирование настроено. Файл логов: logs\bot_20260112_005630.log
+2026-01-12 00:56:30 - todoist_client - INFO - Todoist клиент инициализирован (интеграция включена)
+2026-01-12 00:56:30 - __main__ - INFO - Todoist интеграция включена
+2026-01-12 00:56:30 - asyncio - DEBUG - Using proactor: IocpProactor
+2026-01-12 00:56:30 - __main__ - INFO - ==================================================
+2026-01-12 00:56:30 - __main__ - INFO - Бот запущен и готов к работе
+2026-01-12 00:56:30 - __main__ - INFO - ==================================================
+2026-01-12 00:56:30 - aiogram.dispatcher - INFO - Start polling
+2026-01-12 00:56:30 - aiogram.dispatcher - INFO - Run polling for bot @optimal_plan_bot id=8520016348 - 'Подбор системы планирования'
+2026-01-12 00:56:40 - __main__ - INFO - cmd_start: команда /start от user_id=382780623, chat_id=382780623, имя=Алёна
+2026-01-12 00:56:43 - __main__ - DEBUG - cmd_start: приветственное сообщение отправлено для chat_id=382780623
+2026-01-12 00:56:43 - aiogram.event - INFO - Update id=60216816 is handled. Duration 2703 ms by bot id=8520016348
+2026-01-12 00:56:50 - __main__ - INFO - handle_start_decision: нажата кнопка 'Разобрать задачу' от user_id=382780623, chat_id=382780623
+2026-01-12 00:56:50 - __main__ - DEBUG - handle_start_decision: задача не описана, просим описать
+2026-01-12 00:56:50 - aiogram.event - INFO - Update id=60216817 is handled. Duration 140 ms by bot id=8520016348
+2026-01-12 00:57:10 - __main__ - DEBUG - handle_greeting_or_task: получено сообщение 'написать майн мэп по целям' от chat_id=382780623, состояние: DecisionStates:waiting_task
+2026-01-12 00:57:10 - __main__ - INFO - handle_greeting_or_task: обрабатываем как описание задачи 'написать майн мэп по целям' для chat_id=382780623
+2026-01-12 00:57:10 - __main__ - DEBUG - start_survey: состояние установлено на waiting_source для chat_id=382780623
+2026-01-12 00:57:13 - __main__ - DEBUG - start_survey: первый вопрос отправлен для chat_id=382780623
+2026-01-12 00:57:13 - aiogram.event - INFO - Update id=60216818 is handled. Duration 2530 ms by bot id=8520016348
+2026-01-12 00:57:33 - __main__ - INFO - process_source: получен ответ от chat_id=382780623, текст='⚙️ Из "надо"'
+2026-01-12 00:57:33 - __main__ - DEBUG - process_source: доступные ключи: ['🌱 Хочу / интересно', '🤍 Добровольная обязанность', '😕 Не смог(ла) отказать', '👥 Так принято', '⚙️ Из "надо"', '🧹 Бытовые дела / рутина']
+2026-01-12 00:57:33 - __main__ - DEBUG - find_matching_key: найдено точное совпадение: '⚙️ Из "надо"'
+2026-01-12 00:57:33 - __main__ - INFO - process_source: сохранён ответ 'must' для chat_id=382780623
+2026-01-12 00:57:33 - __main__ - DEBUG - process_source: состояние изменено на waiting_consequences для chat_id=382780623
+2026-01-12 00:57:36 - __main__ - INFO - process_source: следующий вопрос отправлен для chat_id=382780623
+2026-01-12 00:57:36 - aiogram.event - INFO - Update id=60216819 is handled. Duration 2546 ms by bot id=8520016348
+2026-01-12 00:57:42 - __main__ - INFO - process_consequences: получен ответ от chat_id=382780623, текст='Почти ничего не изменится'
+2026-01-12 00:57:42 - __main__ - DEBUG - find_matching_key: найдено точное совпадение: 'Почти ничего не изменится'
+2026-01-12 00:57:42 - __main__ - INFO - process_consequences: сохранён ответ 'low' для chat_id=382780623
+2026-01-12 00:57:42 - __main__ - INFO - process_consequences: следующий вопрос отправлен для chat_id=382780623
+2026-01-12 00:57:42 - aiogram.event - INFO - Update id=60216820 is handled. Duration 94 ms by bot id=8520016348
+2026-01-12 00:57:45 - __main__ - INFO - process_goals: получен ответ от chat_id=382780623, текст='Да, напрямую'
+2026-01-12 00:57:45 - __main__ - DEBUG - find_matching_key: найдено точное совпадение: 'Да, напрямую'
+2026-01-12 00:57:45 - __main__ - INFO - process_goals: сохранён ответ 'direct' для chat_id=382780623
+2026-01-12 00:57:45 - __main__ - INFO - process_goals: следующий вопрос отправлен для chat_id=382780623
+2026-01-12 00:57:45 - aiogram.event - INFO - Update id=60216821 is handled. Duration 77 ms by bot id=8520016348
+2026-01-12 00:57:55 - __main__ - INFO - process_energy: получен ответ от chat_id=382780623, текст='Сомневаюсь'
+2026-01-12 00:57:55 - __main__ - DEBUG - find_matching_key: найдено точное совпадение: 'Сомневаюсь'
+2026-01-12 00:57:55 - __main__ - INFO - process_energy: сохранён ответ 'doubt' для chat_id=382780623
+2026-01-12 00:57:55 - __main__ - INFO - process_energy: следующий вопрос отправлен для chat_id=382780623
+2026-01-12 00:57:55 - aiogram.event - INFO - Update id=60216822 is handled. Duration 92 ms by bot id=8520016348
+2026-01-12 00:58:01 - __main__ - INFO - process_time: получен ответ от chat_id=382780623, текст='Скорее нет'
+2026-01-12 00:58:01 - __main__ - DEBUG - find_matching_key: найдено точное совпадение: 'Скорее нет'
+2026-01-12 00:58:01 - __main__ - INFO - process_time: сохранён ответ 'probably_no' для chat_id=382780623
+2026-01-12 00:58:01 - __main__ - INFO - process_time: следующий вопрос отправлен для chat_id=382780623
+2026-01-12 00:58:01 - aiogram.event - INFO - Update id=60216823 is handled. Duration 140 ms by bot id=8520016348
+2026-01-12 00:58:04 - __main__ - INFO - process_feeling: получен ответ от chat_id=382780623, текст='Лёгкое напряжение'
+2026-01-12 00:58:04 - __main__ - DEBUG - find_matching_key: найдено точное совпадение: 'Лёгкое напряжение'
+2026-01-12 00:58:04 - __main__ - INFO - process_feeling: сохранён ответ 'light_stress' для chat_id=382780623
+2026-01-12 00:58:04 - __main__ - INFO - process_feeling: все ответы собраны: {'source': 'must', 'consequences': 'low', 'goals': 'direct', 'energy': 'doubt', 'time': 'probably_no', 'feeling': 'light_stress'}
+2026-01-12 00:58:04 - __main__ - INFO - process_feeling: решение принято: delete для chat_id=382780623
+2026-01-12 00:58:04 - todoist_client - DEBUG - Todoist: пропущено создание задачи для решения 'delete'
+2026-01-12 00:58:04 - __main__ - INFO - send_final_result: результат отправлен для chat_id=382780623
+2026-01-12 00:58:04 - __main__ - DEBUG - send_final_result: состояние очищено для chat_id=382780623
+2026-01-12 00:58:05 - __main__ - INFO - send_final_result: предложено разобрать следующее дело для chat_id=382780623
+2026-01-12 00:58:05 - aiogram.event - INFO - Update id=60216824 is handled. Duration 1203 ms by bot id=8520016348
+2026-01-12 00:58:43 - __main__ - DEBUG - handle_greeting_or_task: получено сообщение 'помощник, ты здесь?' от chat_id=382780623, состояние: DecisionStates:waiting_task
+2026-01-12 00:58:43 - __main__ - INFO - handle_greeting_or_task: обрабатываем как описание задачи 'помощник, ты здесь?' для chat_id=382780623
+2026-01-12 00:58:43 - __main__ - DEBUG - start_survey: состояние установлено на waiting_source для chat_id=382780623
+2026-01-12 00:58:46 - __main__ - DEBUG - start_survey: первый вопрос отправлен для chat_id=382780623
+2026-01-12 00:58:46 - aiogram.event - INFO - Update id=60216825 is handled. Duration 2483 ms by bot id=8520016348
+2026-01-12 00:59:04 - aiogram.event - INFO - Update id=60216826 is handled. Duration 375 ms by bot id=8520016348

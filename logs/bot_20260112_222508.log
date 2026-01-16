@@ -1,0 +1,109 @@
+2026-01-12 22:25:08 - __main__ - INFO - Логирование настроено. Файл логов: logs\bot_20260112_222508.log
+2026-01-12 22:25:08 - todoist_client - INFO - Todoist клиент инициализирован (интеграция включена)
+2026-01-12 22:25:08 - __main__ - INFO - Todoist интеграция включена
+2026-01-12 22:25:09 - __main__ - INFO - OpenAI интеграция включена (AI помощник доступен)
+2026-01-12 22:25:10 - asyncio - DEBUG - Using proactor: IocpProactor
+2026-01-12 22:25:10 - __main__ - INFO - ==================================================
+2026-01-12 22:25:10 - __main__ - INFO - Бот запущен и готов к работе
+2026-01-12 22:25:10 - __main__ - INFO - ==================================================
+2026-01-12 22:25:10 - aiogram.dispatcher - INFO - Start polling
+2026-01-12 22:25:10 - aiogram.dispatcher - INFO - Run polling for bot @optimal_plan_bot id=8520016348 - 'Подбор системы планирования'
+2026-01-12 22:25:34 - __main__ - DEBUG - handle_greeting_or_task: получено сообщение 'привет' от chat_id=382780623, состояние: None
+2026-01-12 22:25:34 - __main__ - INFO - handle_greeting_or_task: обрабатываем приветствие от chat_id=382780623
+2026-01-12 22:25:34 - aiogram.event - INFO - Update id=60216973 is handled. Duration 202 ms by bot id=8520016348
+2026-01-12 22:25:40 - __main__ - INFO - handle_start_decision: нажата кнопка 'Разобрать задачу' от user_id=382780623, chat_id=382780623
+2026-01-12 22:25:40 - __main__ - DEBUG - handle_start_decision: задача не описана, просим описать
+2026-01-12 22:25:41 - aiogram.event - INFO - Update id=60216974 is handled. Duration 359 ms by bot id=8520016348
+2026-01-12 22:25:54 - __main__ - DEBUG - handle_greeting_or_task: получено сообщение 'посмотреть фильм' от chat_id=382780623, состояние: DecisionStates:waiting_task
+2026-01-12 22:25:54 - __main__ - INFO - handle_greeting_or_task: обрабатываем как сообщение для ИИ 'посмотреть фильм' для chat_id=382780623
+2026-01-12 22:25:54 - __main__ - INFO - handle_default_ai_message: получено сообщение от psyhosomatika_irk (ID: 382780623): посмотреть фильм
+2026-01-12 22:25:54 - __main__ - INFO - handle_default_ai_message: сообщение похоже на задачу, активируем режим разбора
+2026-01-12 22:25:54 - __main__ - DEBUG - start_survey: состояние установлено на waiting_source для chat_id=382780623
+2026-01-12 22:25:54 - __main__ - DEBUG - start_survey: первый вопрос отправлен для chat_id=382780623
+2026-01-12 22:25:54 - aiogram.event - INFO - Update id=60216975 is handled. Duration 78 ms by bot id=8520016348
+2026-01-12 22:25:57 - __main__ - INFO - process_source: получен ответ от chat_id=382780623, текст='🌱 Хочу / интересно'
+2026-01-12 22:25:57 - __main__ - DEBUG - process_source: доступные ключи: ['🌱 Хочу / интересно', '🤍 Добровольная обязанность', '😕 Не смог(ла) отказать', '👥 Так принято', '⚙️ Из "надо"', '🧹 Бытовые дела / рутина']
+2026-01-12 22:25:57 - __main__ - DEBUG - find_matching_key: найдено точное совпадение: '🌱 Хочу / интересно'
+2026-01-12 22:25:57 - __main__ - INFO - process_source: сохранён ответ 'want' для chat_id=382780623
+2026-01-12 22:25:57 - __main__ - DEBUG - process_source: состояние изменено на waiting_consequences для chat_id=382780623
+2026-01-12 22:25:58 - __main__ - INFO - process_source: следующий вопрос отправлен для chat_id=382780623
+2026-01-12 22:25:58 - aiogram.event - INFO - Update id=60216976 is handled. Duration 391 ms by bot id=8520016348
+2026-01-12 22:26:03 - __main__ - INFO - process_consequences: получен ответ от chat_id=382780623, текст='Почти ничего не изменится'
+2026-01-12 22:26:03 - __main__ - DEBUG - find_matching_key: найдено точное совпадение: 'Почти ничего не изменится'
+2026-01-12 22:26:03 - __main__ - INFO - process_consequences: сохранён ответ 'low' для chat_id=382780623
+2026-01-12 22:26:03 - __main__ - INFO - process_consequences: следующий вопрос отправлен для chat_id=382780623
+2026-01-12 22:26:03 - aiogram.event - INFO - Update id=60216977 is handled. Duration 78 ms by bot id=8520016348
+2026-01-12 22:26:08 - __main__ - INFO - process_goals: получен ответ от chat_id=382780623, текст='Нет'
+2026-01-12 22:26:08 - __main__ - DEBUG - find_matching_key: найдено точное совпадение: 'Нет'
+2026-01-12 22:26:08 - __main__ - INFO - process_goals: сохранён ответ 'none' для chat_id=382780623
+2026-01-12 22:26:08 - __main__ - INFO - process_goals: следующий вопрос отправлен для chat_id=382780623
+2026-01-12 22:26:08 - aiogram.event - INFO - Update id=60216978 is handled. Duration 94 ms by bot id=8520016348
+2026-01-12 22:26:13 - __main__ - INFO - process_energy: получен ответ от chat_id=382780623, текст='Да'
+2026-01-12 22:26:13 - __main__ - DEBUG - find_matching_key: найдено точное совпадение: 'Да'
+2026-01-12 22:26:13 - __main__ - INFO - process_energy: сохранён ответ 'ok' для chat_id=382780623
+2026-01-12 22:26:14 - __main__ - INFO - process_energy: следующий вопрос отправлен для chat_id=382780623
+2026-01-12 22:26:14 - aiogram.event - INFO - Update id=60216979 is handled. Duration 78 ms by bot id=8520016348
+2026-01-12 22:26:17 - __main__ - INFO - process_time: получен ответ от chat_id=382780623, текст='Скорее нет'
+2026-01-12 22:26:17 - __main__ - DEBUG - find_matching_key: найдено точное совпадение: 'Скорее нет'
+2026-01-12 22:26:17 - __main__ - INFO - process_time: сохранён ответ 'probably_no' для chat_id=382780623
+2026-01-12 22:26:17 - __main__ - INFO - process_time: следующий вопрос отправлен для chat_id=382780623
+2026-01-12 22:26:17 - aiogram.event - INFO - Update id=60216980 is handled. Duration 92 ms by bot id=8520016348
+2026-01-12 22:26:20 - __main__ - INFO - process_feeling: получен ответ от chat_id=382780623, текст='Спокойствие / интерес'
+2026-01-12 22:26:20 - __main__ - DEBUG - find_matching_key: найдено точное совпадение: 'Спокойствие / интерес'
+2026-01-12 22:26:20 - __main__ - INFO - process_feeling: сохранён ответ 'calm' для chat_id=382780623
+2026-01-12 22:26:20 - __main__ - DEBUG - process_feeling: задан вопрос об отдыхе для chat_id=382780623
+2026-01-12 22:26:20 - aiogram.event - INFO - Update id=60216981 is handled. Duration 94 ms by bot id=8520016348
+2026-01-12 22:26:34 - __main__ - INFO - process_rest_type: получен ответ от chat_id=382780623, текст='Да, это отдых'
+2026-01-12 22:26:34 - __main__ - DEBUG - find_matching_key: найдено точное совпадение: 'Да, это отдых'
+2026-01-12 22:26:34 - __main__ - INFO - process_rest_type: сохранён ответ 'rest' для chat_id=382780623
+2026-01-12 22:26:34 - __main__ - INFO - process_rest_type: задан вопрос о результате отдыха для chat_id=382780623
+2026-01-12 22:26:34 - aiogram.event - INFO - Update id=60216982 is handled. Duration 94 ms by bot id=8520016348
+2026-01-12 22:26:36 - __main__ - INFO - process_rest_result: получен ответ от chat_id=382780623, текст='Да, чувствую себя отдохнувшим'
+2026-01-12 22:26:36 - __main__ - DEBUG - find_matching_key: найдено точное совпадение: 'Да, чувствую себя отдохнувшим'
+2026-01-12 22:26:36 - __main__ - INFO - process_rest_result: сохранён ответ 'rested' для chat_id=382780623
+2026-01-12 22:26:36 - __main__ - INFO - process_rest_result: все ответы собраны: {'source': 'want', 'consequences': 'low', 'goals': 'none', 'energy': 'ok', 'time': 'probably_no', 'feeling': 'calm', 'rest_type': 'rest', 'rest_result': 'rested'}
+2026-01-12 22:26:36 - __main__ - INFO - process_rest_result: решение принято: keep для chat_id=382780623
+2026-01-12 22:26:36 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): api.todoist.com:443
+2026-01-12 22:26:37 - urllib3.connectionpool - DEBUG - https://api.todoist.com:443 "POST /rest/v2/tasks HTTP/1.1" 200 None
+2026-01-12 22:26:37 - todoist_client - INFO - Todoist: задача создана успешно, ID: 9908884365
+2026-01-12 22:26:37 - __main__ - INFO - send_final_result: задача создана в Todoist для chat_id=382780623
+2026-01-12 22:26:38 - __main__ - INFO - send_final_result: результат отправлен для chat_id=382780623
+2026-01-12 22:26:38 - __main__ - DEBUG - send_final_result: состояние очищено для chat_id=382780623
+2026-01-12 22:26:39 - __main__ - INFO - send_final_result: показано главное меню для chat_id=382780623
+2026-01-12 22:26:39 - aiogram.event - INFO - Update id=60216983 is handled. Duration 2891 ms by bot id=8520016348
+2026-01-12 22:27:21 - __main__ - INFO - handle_chaos_mode: нажата кнопка 'Место хаоса' от user_id=382780623, chat_id=382780623
+2026-01-12 22:27:22 - aiogram.event - INFO - Update id=60216984 is handled. Duration 234 ms by bot id=8520016348
+2026-01-13 00:50:08 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-01-13 00:50:08 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8520016348)
+2026-01-13 00:50:09 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-01-13 00:50:09 - aiogram.dispatcher - WARNING - Sleep for 1.324918 seconds and try again... (tryings = 1, bot id = 8520016348)
+2026-01-13 00:50:21 - aiogram.dispatcher - INFO - Connection established (tryings = 2, bot id = 8520016348)
+2026-01-13 00:50:40 - __main__ - INFO - handle_chaos_message: получено сообщение от psyhosomatika_irk (ID: 382780623): помыть посуду
+2026-01-13 00:50:41 - openai._base_client - DEBUG - Request options: {'method': 'post', 'url': '/chat/completions', 'files': None, 'idempotency_key': 'stainless-python-retry-1c4ae07f-84c4-4132-8882-1219764b65d6', 'json_data': {'messages': [{'role': 'system', 'content': 'Ты помощник, который классифицирует записи по спискам дневника. Отвечай только кодом списка.'}, {'role': 'user', 'content': 'Ты помощник, который определяет, в какой список дневника нужно добавить запись пользователя.\n\nДоступные списки:\n- what_to_watch: Что посмотреть\n- what_to_read: Что почитать\n- what_to_listen: Что послушать\n- where_to_go: Куда сходить\n- rest_and_recovery_ideas: Идеи для отдыха и восстановления\n- wish_list: Список желаний\n- want_to_try: Хочу попробовать\n- want_to_buy: Хочу купить\n- gift_ideas: Подарки (идеи)\n- learning_and_development: Идеи для обучения и развития\n- practices_and_exercises: Практики и упражнения\n- project_ideas: Идеи проектов\n- when_have_time: Когда будет время\n- thoughts_and_quotes: Мысли, идеи, цитаты\n- want_to_talk: С кем хочу пообщаться\n- ideas_for_together_time: Идеи для совместного времени\n- places_and_travel: Места и путешествия\n- want_to_ask: Хочу спросить / выяснить\n- requests_to_therapist: Запросы к ТОР или психологу\n- mistakes_not_to_repeat: Грабли — ошибки, которые не следует повторять\n\nЗапись пользователя: "помыть посуду"\n\nОпредели, в какой список лучше всего добавить эту запись. Ответь ТОЛЬКО кодом списка (например: "what_to_watch" или "want_to_buy"), без дополнительных слов и объяснений.\n\nЕсли запись не подходит ни под один список, ответь: "thoughts_and_quotes".'}], 'model': 'gpt-4o-mini', 'max_tokens': 50, 'temperature': 0.3}}
+2026-01-13 00:50:41 - openai._base_client - DEBUG - Sending HTTP Request: POST https://api.proxyapi.ru/openai/v1/chat/completions
+2026-01-13 00:50:41 - httpcore.connection - DEBUG - connect_tcp.started host='127.0.0.1' port=10808 local_address=None timeout=5.0 socket_options=None
+2026-01-13 00:50:41 - httpcore.connection - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x0000023119437D10>
+2026-01-13 00:50:41 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'CONNECT']>
+2026-01-13 00:50:41 - httpcore.http11 - DEBUG - send_request_headers.complete
+2026-01-13 00:50:41 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'CONNECT']>
+2026-01-13 00:50:41 - httpcore.http11 - DEBUG - send_request_body.complete
+2026-01-13 00:50:41 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'CONNECT']>
+2026-01-13 00:50:41 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'Connection established', [])
+2026-01-13 00:50:41 - httpcore.proxy - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x000002311919F6D0> server_hostname='api.proxyapi.ru' timeout=5.0
+2026-01-13 00:50:41 - httpcore.proxy - DEBUG - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000002311977F680>
+2026-01-13 00:50:41 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2026-01-13 00:50:41 - httpcore.http11 - DEBUG - send_request_headers.complete
+2026-01-13 00:50:41 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2026-01-13 00:50:41 - httpcore.http11 - DEBUG - send_request_body.complete
+2026-01-13 00:50:41 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2026-01-13 00:50:42 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'date', b'Mon, 12 Jan 2026 16:50:40 GMT'), (b'server', b'ycalb'), (b'content-type', b'application/json'), (b'content-length', b'658')])
+2026-01-13 00:50:42 - httpx - INFO - HTTP Request: POST https://api.proxyapi.ru/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 00:50:42 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2026-01-13 00:50:42 - httpcore.http11 - DEBUG - receive_response_body.complete
+2026-01-13 00:50:42 - httpcore.http11 - DEBUG - response_closed.started
+2026-01-13 00:50:42 - httpcore.http11 - DEBUG - response_closed.complete
+2026-01-13 00:50:42 - openai._base_client - DEBUG - HTTP Response: POST https://api.proxyapi.ru/openai/v1/chat/completions "200 OK" Headers({'date': 'Mon, 12 Jan 2026 16:50:40 GMT', 'server': 'ycalb', 'content-type': 'application/json', 'content-length': '658'})
+2026-01-13 00:50:42 - openai._base_client - DEBUG - request_id: None
+2026-01-13 00:50:42 - __main__ - INFO - determine_list_type_with_ai: определён список 'thoughts_and_quotes' для текста 'помыть посуду...'
+2026-01-13 00:50:42 - __main__ - INFO - handle_chaos_message: получено предложение ИИ для chat_id=382780623, список: Мысли, идеи, цитаты
+2026-01-13 00:50:45 - aiogram.event - INFO - Update id=60216985 is handled. Duration 4530 ms by bot id=8520016348

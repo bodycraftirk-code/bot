@@ -1,0 +1,49 @@
+2026-01-13 03:48:13 - __main__ - INFO - Логирование настроено. Файл логов: logs\bot_20260113_034813.log
+2026-01-13 03:48:13 - todoist_client - INFO - Todoist клиент инициализирован (интеграция включена)
+2026-01-13 03:48:13 - __main__ - INFO - Todoist интеграция включена
+2026-01-13 03:48:14 - __main__ - INFO - GigaChat интеграция включена
+2026-01-13 03:48:14 - __main__ - INFO - OpenAI (GPT) интеграция включена (base_url: https://api.proxyapi.ru/openai/v1)
+2026-01-13 03:48:15 - __main__ - INFO - Yandex GPT интеграция включена
+2026-01-13 03:48:15 - asyncio - DEBUG - Using proactor: IocpProactor
+2026-01-13 03:48:15 - __main__ - INFO - ==================================================
+2026-01-13 03:48:15 - __main__ - INFO - Бот запущен и готов к работе
+2026-01-13 03:48:15 - __main__ - INFO - ==================================================
+2026-01-13 03:48:15 - aiogram.dispatcher - INFO - Start polling
+2026-01-13 03:48:15 - aiogram.dispatcher - INFO - Run polling for bot @optimal_plan_bot id=8520016348 - 'Подбор системы планирования'
+2026-01-13 03:48:26 - __main__ - INFO - cmd_start: команда /start от user_id=382780623, chat_id=382780623, имя=Алёна
+2026-01-13 03:48:26 - __main__ - DEBUG - cmd_start: приветственное сообщение отправлено для chat_id=382780623
+2026-01-13 03:48:26 - aiogram.event - INFO - Update id=60217059 is handled. Duration 202 ms by bot id=8520016348
+2026-01-13 03:48:29 - aiogram.event - INFO - Update id=60217060 is handled. Duration 233 ms by bot id=8520016348
+2026-01-13 03:48:31 - aiogram.event - INFO - Update id=60217061 is handled. Duration 125 ms by bot id=8520016348
+2026-01-13 03:48:36 - aiogram.event - INFO - Update id=60217062 is handled. Duration 172 ms by bot id=8520016348
+2026-01-13 03:48:37 - aiogram.event - INFO - Update id=60217063 is handled. Duration 297 ms by bot id=8520016348
+2026-01-13 03:48:38 - aiogram.event - INFO - Update id=60217064 is handled. Duration 157 ms by bot id=8520016348
+2026-01-13 03:48:40 - aiogram.event - INFO - Update id=60217065 is handled. Duration 125 ms by bot id=8520016348
+2026-01-13 03:48:42 - aiogram.event - INFO - Update id=60217066 is handled. Duration 141 ms by bot id=8520016348
+2026-01-13 03:48:57 - __main__ - DEBUG - handle_greeting_or_task: получено сообщение 'что взять с собой в аэропорт?' от chat_id=382780623, состояние: None
+2026-01-13 03:48:57 - __main__ - INFO - handle_greeting_or_task: обрабатываем как сообщение для ИИ (главное меню) 'что взять с собой в аэропорт?' для chat_id=382780623
+2026-01-13 03:48:57 - __main__ - INFO - handle_default_ai_message: получено сообщение от psyhosomatika_irk (ID: 382780623): что взять с собой в аэропорт?
+2026-01-13 03:48:58 - asyncio - DEBUG - Using proactor: IocpProactor
+2026-01-13 03:48:58 - grpc._cython.cygrpc - DEBUG - [_cygrpc] Loaded running loop: id(loop)=1341173699104
+2026-01-13 03:48:58 - grpc._cython.cygrpc - DEBUG - Using AsyncIOEngine.POLLER as I/O engine
+2026-01-13 03:48:58 - grpc._cython.cygrpc - DEBUG - [_cygrpc] Loaded running loop: id(loop)=1341173699104
+2026-01-13 03:48:58 - grpc._cython.cygrpc - DEBUG - [_cygrpc] Loaded running loop: id(loop)=1341173699104
+2026-01-13 03:48:58 - grpc._cython.cygrpc - DEBUG - [_cygrpc] Loaded running loop: id(loop)=1341173699104
+2026-01-13 03:48:58 - grpc._cython.cygrpc - DEBUG - [_cygrpc] Loaded running loop: id(loop)=1341173699104
+2026-01-13 03:48:58 - grpc._cython.cygrpc - DEBUG - [_cygrpc] Loaded running loop: id(loop)=1341173699104
+2026-01-13 03:48:58 - yandex_cloud_ml_sdk._types.operation - INFO - Starting Operation<id='d7qp3ublbe6qrpc05j8f', result_type=GPTModelResult> polling with a poll interval 10.000000s and poll timeout 3600.000000s
+2026-01-13 03:48:58 - yandex_cloud_ml_sdk._types.operation - DEBUG - Fetching Operation<id='d7qp3ublbe6qrpc05j8f', result_type=GPTModelResult> status
+2026-01-13 03:48:58 - grpc._cython.cygrpc - DEBUG - [_cygrpc] Loaded running loop: id(loop)=1341173699104
+2026-01-13 03:48:58 - grpc._cython.cygrpc - DEBUG - [_cygrpc] Loaded running loop: id(loop)=1341173699104
+2026-01-13 03:48:58 - grpc._cython.cygrpc - DEBUG - [_cygrpc] Loaded running loop: id(loop)=1341173699104
+2026-01-13 03:48:58 - yandex_cloud_ml_sdk._types.operation - DEBUG - Operation<id='d7qp3ublbe6qrpc05j8f', result_type=GPTModelResult> have status OperationStatus<runnning>
+2026-01-13 03:48:58 - yandex_cloud_ml_sdk._types.operation - DEBUG - Operation<id='d7qp3ublbe6qrpc05j8f', result_type=GPTModelResult> have non-terminal status runnning, sleep for 10.000000s
+2026-01-13 03:49:08 - yandex_cloud_ml_sdk._types.operation - DEBUG - Fetching Operation<id='d7qp3ublbe6qrpc05j8f', result_type=GPTModelResult> status
+2026-01-13 03:49:08 - grpc._cython.cygrpc - DEBUG - [_cygrpc] Loaded running loop: id(loop)=1341173699104
+2026-01-13 03:49:08 - yandex_cloud_ml_sdk._types.operation - DEBUG - Operation<id='d7qp3ublbe6qrpc05j8f', result_type=GPTModelResult> have status OperationStatus<success>
+2026-01-13 03:49:08 - yandex_cloud_ml_sdk._types.operation - INFO - Operation<id='d7qp3ublbe6qrpc05j8f', result_type=GPTModelResult> successfully finished
+2026-01-13 03:49:08 - yandex_cloud_ml_sdk._types.operation - INFO - Operation<id='d7qp3ublbe6qrpc05j8f', result_type=GPTModelResult> polling finished
+2026-01-13 03:49:08 - yandex_cloud_ml_sdk._types.operation - DEBUG - Getting result for Operation<id='d7qp3ublbe6qrpc05j8f', result_type=GPTModelResult>
+2026-01-13 03:49:08 - __main__ - ERROR - Ошибка при запросе к Yandex GPT: 'Alternative' object has no attribute 'message'
+2026-01-13 03:49:09 - __main__ - INFO - handle_default_ai_message: ответ отправлен пользователю psyhosomatika_irk
+2026-01-13 03:49:09 - aiogram.event - INFO - Update id=60217067 is handled. Duration 11047 ms by bot id=8520016348

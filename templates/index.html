@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Анализ данных Excel, CSV и PDF</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Анализ данных</h1>
+            <p class="subtitle">Загрузите Excel, CSV или PDF файл для анализа и визуализации</p>
+        </header>
+
+        <main>
+            <!-- Форма загрузки -->
+            <section class="upload-section">
+                <div class="upload-card">
+                    <form id="uploadForm" enctype="multipart/form-data">
+                        <div class="file-input-wrapper">
+                            <input type="file" id="fileInput" name="file" accept=".xlsx,.xls,.csv,.pdf" required>
+                            <label for="fileInput" class="file-label">
+                                <span class="file-icon">📁</span>
+                                <span class="file-text">Выберите файл</span>
+                            </label>
+                        </div>
+                        <button type="submit" class="upload-button">Загрузить и проанализировать</button>
+                    </form>
+                    <div id="errorMessage" class="error-message hidden"></div>
+                </div>
+            </section>
+
+            <!-- Результаты анализа -->
+            <div id="resultsSection" class="results-section hidden">
+                <!-- Таблица данных -->
+                <section class="data-section">
+                    <h2>Данные</h2>
+                    <div class="table-wrapper">
+                        <table id="dataTable" class="data-table">
+                            <thead id="tableHead"></thead>
+                            <tbody id="tableBody"></tbody>
+                        </table>
+                    </div>
+                    <div class="table-controls">
+                        <button id="loadMoreBtn" class="load-more-btn hidden">Показать ещё 100 строк</button>
+                        <span id="rowsInfo" class="rows-info"></span>
+                    </div>
+                </section>
+
+                <!-- Аналитика -->
+                <section class="analytics-section">
+                    <h2>Аналитика</h2>
+                    <div id="analyticsContent" class="analytics-grid"></div>
+                </section>
+
+                <!-- Диаграммы -->
+                <section class="charts-section">
+                    <h2>Визуализация</h2>
+                    <div id="chartsContainer" class="charts-container"></div>
+                </section>
+
+                <!-- Анализ от нейросети -->
+                <section class="ai-section">
+                    <h2>Анализ от нейросети</h2>
+                    <div class="ai-model-selector">
+                        <button class="model-btn active" data-model="yandexgpt" id="modelYandexGPT">
+                            <span class="model-icon">🤖</span>
+                            <span class="model-name">YandexGPT</span>
+                        </button>
+                        <button class="model-btn" data-model="yandexgpt-lite" id="modelYandexGPTLite">
+                            <span class="model-icon">⚡</span>
+                            <span class="model-name">GPT Mini</span>
+                        </button>
+                    </div>
+                    <div class="ai-placeholder">
+                        <p>Здесь появится вывод от нейросети</p>
+                    </div>
+                </section>
+
+                <!-- Кнопка скачивания PDF -->
+                <section class="download-section">
+                    <button id="downloadPdfBtn" class="download-pdf-btn hidden">
+                        <span class="download-icon">📥</span>
+                        <span class="download-text">Скачать PDF</span>
+                    </button>
+                    <div id="pdfLoading" class="pdf-loading hidden">
+                        <div class="loading-spinner"></div>
+                        <p>Генерация PDF отчёта...</p>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}?v={{ cache_version }}"></script>
+</body>
+</html>

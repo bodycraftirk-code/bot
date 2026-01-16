@@ -1,0 +1,109 @@
+2026-01-12 01:16:12 - __main__ - INFO - Логирование настроено. Файл логов: logs\bot_20260112_011612.log
+2026-01-12 01:16:12 - todoist_client - INFO - Todoist клиент инициализирован (интеграция включена)
+2026-01-12 01:16:12 - __main__ - INFO - Todoist интеграция включена
+2026-01-12 01:16:13 - __main__ - INFO - OpenAI интеграция включена (AI помощник доступен)
+2026-01-12 01:16:13 - asyncio - DEBUG - Using proactor: IocpProactor
+2026-01-12 01:16:13 - __main__ - INFO - ==================================================
+2026-01-12 01:16:13 - __main__ - INFO - Бот запущен и готов к работе
+2026-01-12 01:16:13 - __main__ - INFO - ==================================================
+2026-01-12 01:16:13 - aiogram.dispatcher - INFO - Start polling
+2026-01-12 01:16:13 - aiogram.dispatcher - INFO - Run polling for bot @optimal_plan_bot id=8520016348 - 'Подбор системы планирования'
+2026-01-12 01:16:20 - __main__ - INFO - cmd_start: команда /start от user_id=382780623, chat_id=382780623, имя=Алёна
+2026-01-12 01:16:20 - __main__ - DEBUG - cmd_start: приветственное сообщение отправлено для chat_id=382780623
+2026-01-12 01:16:20 - aiogram.event - INFO - Update id=60216828 is handled. Duration 219 ms by bot id=8520016348
+2026-01-12 01:16:25 - __main__ - INFO - handle_ai_assistant: нажата кнопка 'AI помощник' от user_id=382780623, chat_id=382780623
+2026-01-12 01:16:25 - aiogram.event - INFO - Update id=60216829 is handled. Duration 140 ms by bot id=8520016348
+2026-01-12 01:17:03 - __main__ - INFO - handle_ai_assistant_message: получено сообщение от psyhosomatika_irk (ID: 382780623): добавь задачу помыть посуду в ту ду лист
+2026-01-12 01:17:04 - openai._base_client - DEBUG - Request options: {'method': 'post', 'url': '/chat/completions', 'files': None, 'idempotency_key': 'stainless-python-retry-ccd6dfc4-7f5d-4836-8f42-5f77d060ecb5', 'json_data': {'messages': [{'role': 'system', 'content': 'Ты вежливый и профессиональный личный помощник, работающий в Telegram.'}, {'role': 'user', 'content': 'добавь задачу помыть посуду в ту ду лист'}], 'model': 'gpt-4o', 'max_tokens': 300, 'temperature': 0.7}}
+2026-01-12 01:17:04 - openai._base_client - DEBUG - Sending HTTP Request: POST https://api.proxyapi.ru/openai/v1/chat/completions
+2026-01-12 01:17:04 - httpcore.connection - DEBUG - connect_tcp.started host='api.proxyapi.ru' port=443 local_address=None timeout=5.0 socket_options=None
+2026-01-12 01:17:04 - httpcore.connection - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000001FDFCE81520>
+2026-01-12 01:17:04 - httpcore.connection - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x000001FDFCBC7550> server_hostname='api.proxyapi.ru' timeout=5.0
+2026-01-12 01:17:04 - httpcore.connection - DEBUG - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000001FDFCD4E210>
+2026-01-12 01:17:04 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2026-01-12 01:17:04 - httpcore.http11 - DEBUG - send_request_headers.complete
+2026-01-12 01:17:04 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2026-01-12 01:17:04 - httpcore.http11 - DEBUG - send_request_body.complete
+2026-01-12 01:17:04 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2026-01-12 01:17:06 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'date', b'Sun, 11 Jan 2026 17:17:03 GMT'), (b'server', b'ycalb'), (b'content-type', b'application/json'), (b'content-length', b'889')])
+2026-01-12 01:17:06 - httpx - INFO - HTTP Request: POST https://api.proxyapi.ru/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-12 01:17:06 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2026-01-12 01:17:06 - httpcore.http11 - DEBUG - receive_response_body.complete
+2026-01-12 01:17:06 - httpcore.http11 - DEBUG - response_closed.started
+2026-01-12 01:17:06 - httpcore.http11 - DEBUG - response_closed.complete
+2026-01-12 01:17:06 - openai._base_client - DEBUG - HTTP Response: POST https://api.proxyapi.ru/openai/v1/chat/completions "200 OK" Headers({'date': 'Sun, 11 Jan 2026 17:17:03 GMT', 'server': 'ycalb', 'content-type': 'application/json', 'content-length': '889'})
+2026-01-12 01:17:06 - openai._base_client - DEBUG - request_id: None
+2026-01-12 01:17:06 - __main__ - INFO - handle_ai_assistant_message: ответ отправлен пользователю psyhosomatika_irk
+2026-01-12 01:17:06 - aiogram.event - INFO - Update id=60216830 is handled. Duration 2672 ms by bot id=8520016348
+2026-01-12 01:17:21 - __main__ - INFO - handle_ai_assistant_message: получено сообщение от psyhosomatika_irk (ID: 382780623): покажи мои задачи
+2026-01-12 01:17:21 - openai._base_client - DEBUG - Request options: {'method': 'post', 'url': '/chat/completions', 'files': None, 'idempotency_key': 'stainless-python-retry-2c9135a0-2466-4522-bc69-d4efab4bb376', 'json_data': {'messages': [{'role': 'system', 'content': 'Ты вежливый и профессиональный личный помощник, работающий в Telegram.'}, {'role': 'user', 'content': 'покажи мои задачи'}], 'model': 'gpt-4o', 'max_tokens': 300, 'temperature': 0.7}}
+2026-01-12 01:17:21 - openai._base_client - DEBUG - Sending HTTP Request: POST https://api.proxyapi.ru/openai/v1/chat/completions
+2026-01-12 01:17:21 - httpcore.connection - DEBUG - close.started
+2026-01-12 01:17:21 - httpcore.connection - DEBUG - close.complete
+2026-01-12 01:17:21 - httpcore.connection - DEBUG - connect_tcp.started host='api.proxyapi.ru' port=443 local_address=None timeout=5.0 socket_options=None
+2026-01-12 01:17:21 - httpcore.connection - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000001FDFD48D3A0>
+2026-01-12 01:17:21 - httpcore.connection - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x000001FDFCBC7550> server_hostname='api.proxyapi.ru' timeout=5.0
+2026-01-12 01:17:21 - httpcore.connection - DEBUG - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000001FDFD48D100>
+2026-01-12 01:17:21 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2026-01-12 01:17:21 - httpcore.http11 - DEBUG - send_request_headers.complete
+2026-01-12 01:17:21 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2026-01-12 01:17:21 - httpcore.http11 - DEBUG - send_request_body.complete
+2026-01-12 01:17:21 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2026-01-12 01:17:23 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'date', b'Sun, 11 Jan 2026 17:17:21 GMT'), (b'server', b'ycalb'), (b'content-type', b'application/json'), (b'content-length', b'1063')])
+2026-01-12 01:17:23 - httpx - INFO - HTTP Request: POST https://api.proxyapi.ru/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-12 01:17:23 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2026-01-12 01:17:23 - httpcore.http11 - DEBUG - receive_response_body.complete
+2026-01-12 01:17:23 - httpcore.http11 - DEBUG - response_closed.started
+2026-01-12 01:17:23 - httpcore.http11 - DEBUG - response_closed.complete
+2026-01-12 01:17:23 - openai._base_client - DEBUG - HTTP Response: POST https://api.proxyapi.ru/openai/v1/chat/completions "200 OK" Headers({'date': 'Sun, 11 Jan 2026 17:17:21 GMT', 'server': 'ycalb', 'content-type': 'application/json', 'content-length': '1063'})
+2026-01-12 01:17:23 - openai._base_client - DEBUG - request_id: None
+2026-01-12 01:17:23 - __main__ - INFO - handle_ai_assistant_message: ответ отправлен пользователю psyhosomatika_irk
+2026-01-12 01:17:23 - aiogram.event - INFO - Update id=60216831 is handled. Duration 1655 ms by bot id=8520016348
+2026-01-12 01:21:11 - __main__ - INFO - handle_ai_assistant_message: получено сообщение от psyhosomatika_irk (ID: 382780623): а куда ты тогда добавил задачу помыть посуду?
+2026-01-12 01:21:12 - openai._base_client - DEBUG - Request options: {'method': 'post', 'url': '/chat/completions', 'files': None, 'idempotency_key': 'stainless-python-retry-a18e858a-1407-4c92-98b5-cd49d35aaf24', 'json_data': {'messages': [{'role': 'system', 'content': 'Ты вежливый и профессиональный личный помощник, работающий в Telegram.'}, {'role': 'user', 'content': 'а куда ты тогда добавил задачу помыть посуду?'}], 'model': 'gpt-4o', 'max_tokens': 300, 'temperature': 0.7}}
+2026-01-12 01:21:12 - openai._base_client - DEBUG - Sending HTTP Request: POST https://api.proxyapi.ru/openai/v1/chat/completions
+2026-01-12 01:21:12 - httpcore.connection - DEBUG - close.started
+2026-01-12 01:21:12 - httpcore.connection - DEBUG - close.complete
+2026-01-12 01:21:12 - httpcore.connection - DEBUG - connect_tcp.started host='api.proxyapi.ru' port=443 local_address=None timeout=5.0 socket_options=None
+2026-01-12 01:21:12 - httpcore.connection - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000001FDFD48E420>
+2026-01-12 01:21:12 - httpcore.connection - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x000001FDFCBC7550> server_hostname='api.proxyapi.ru' timeout=5.0
+2026-01-12 01:21:12 - httpcore.connection - DEBUG - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000001FDFD48E180>
+2026-01-12 01:21:12 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2026-01-12 01:21:12 - httpcore.http11 - DEBUG - send_request_headers.complete
+2026-01-12 01:21:12 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2026-01-12 01:21:12 - httpcore.http11 - DEBUG - send_request_body.complete
+2026-01-12 01:21:12 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2026-01-12 01:21:14 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'date', b'Sun, 11 Jan 2026 17:21:12 GMT'), (b'server', b'ycalb'), (b'content-type', b'application/json'), (b'content-length', b'1327')])
+2026-01-12 01:21:14 - httpx - INFO - HTTP Request: POST https://api.proxyapi.ru/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-12 01:21:14 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2026-01-12 01:21:14 - httpcore.http11 - DEBUG - receive_response_body.complete
+2026-01-12 01:21:14 - httpcore.http11 - DEBUG - response_closed.started
+2026-01-12 01:21:14 - httpcore.http11 - DEBUG - response_closed.complete
+2026-01-12 01:21:14 - openai._base_client - DEBUG - HTTP Response: POST https://api.proxyapi.ru/openai/v1/chat/completions "200 OK" Headers({'date': 'Sun, 11 Jan 2026 17:21:12 GMT', 'server': 'ycalb', 'content-type': 'application/json', 'content-length': '1327'})
+2026-01-12 01:21:14 - openai._base_client - DEBUG - request_id: None
+2026-01-12 01:21:14 - __main__ - INFO - handle_ai_assistant_message: ответ отправлен пользователю psyhosomatika_irk
+2026-01-12 01:21:14 - aiogram.event - INFO - Update id=60216832 is handled. Duration 2344 ms by bot id=8520016348
+2026-01-12 01:22:17 - __main__ - INFO - handle_ai_assistant_message: получено сообщение от psyhosomatika_irk (ID: 382780623): этот бот имеет доступ к моему todoist ты можешь добавить задачи в todoist?
+2026-01-12 01:22:17 - openai._base_client - DEBUG - Request options: {'method': 'post', 'url': '/chat/completions', 'files': None, 'idempotency_key': 'stainless-python-retry-1a7b581a-12b3-49f0-9d58-4fd30d8f98f2', 'json_data': {'messages': [{'role': 'system', 'content': 'Ты вежливый и профессиональный личный помощник, работающий в Telegram.'}, {'role': 'user', 'content': 'этот бот имеет доступ к моему todoist ты можешь добавить задачи в todoist?'}], 'model': 'gpt-4o', 'max_tokens': 300, 'temperature': 0.7}}
+2026-01-12 01:22:17 - openai._base_client - DEBUG - Sending HTTP Request: POST https://api.proxyapi.ru/openai/v1/chat/completions
+2026-01-12 01:22:17 - httpcore.connection - DEBUG - close.started
+2026-01-12 01:22:17 - httpcore.connection - DEBUG - close.complete
+2026-01-12 01:22:17 - httpcore.connection - DEBUG - connect_tcp.started host='api.proxyapi.ru' port=443 local_address=None timeout=5.0 socket_options=None
+2026-01-12 01:22:17 - httpcore.connection - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000001FDFD48C560>
+2026-01-12 01:22:17 - httpcore.connection - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x000001FDFCBC7550> server_hostname='api.proxyapi.ru' timeout=5.0
+2026-01-12 01:22:17 - httpcore.connection - DEBUG - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000001FDFD48D400>
+2026-01-12 01:22:17 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2026-01-12 01:22:17 - httpcore.http11 - DEBUG - send_request_headers.complete
+2026-01-12 01:22:17 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2026-01-12 01:22:17 - httpcore.http11 - DEBUG - send_request_body.complete
+2026-01-12 01:22:17 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2026-01-12 01:22:18 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'date', b'Sun, 11 Jan 2026 17:22:17 GMT'), (b'server', b'ycalb'), (b'content-type', b'application/json'), (b'content-length', b'1070')])
+2026-01-12 01:22:18 - httpx - INFO - HTTP Request: POST https://api.proxyapi.ru/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-12 01:22:18 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2026-01-12 01:22:18 - httpcore.http11 - DEBUG - receive_response_body.complete
+2026-01-12 01:22:18 - httpcore.http11 - DEBUG - response_closed.started
+2026-01-12 01:22:18 - httpcore.http11 - DEBUG - response_closed.complete
+2026-01-12 01:22:18 - openai._base_client - DEBUG - HTTP Response: POST https://api.proxyapi.ru/openai/v1/chat/completions "200 OK" Headers({'date': 'Sun, 11 Jan 2026 17:22:17 GMT', 'server': 'ycalb', 'content-type': 'application/json', 'content-length': '1070'})
+2026-01-12 01:22:18 - openai._base_client - DEBUG - request_id: None
+2026-01-12 01:22:21 - __main__ - INFO - handle_ai_assistant_message: ответ отправлен пользователю psyhosomatika_irk
+2026-01-12 01:22:21 - aiogram.event - INFO - Update id=60216833 is handled. Duration 4125 ms by bot id=8520016348

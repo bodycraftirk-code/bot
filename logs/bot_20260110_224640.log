@@ -1,0 +1,27 @@
+2026-01-10 22:46:40 - __main__ - INFO - Логирование настроено. Файл логов: logs\bot_20260110_224640.log
+2026-01-10 22:46:40 - asyncio - DEBUG - Using proactor: IocpProactor
+2026-01-10 22:46:40 - __main__ - INFO - ==================================================
+2026-01-10 22:46:40 - __main__ - INFO - Бот запущен и готов к работе
+2026-01-10 22:46:40 - __main__ - INFO - ==================================================
+2026-01-10 22:46:40 - aiogram.dispatcher - INFO - Start polling
+2026-01-10 22:46:40 - aiogram.dispatcher - INFO - Run polling for bot @optimal_plan_bot id=8520016348 - 'Подбор системы планирования'
+2026-01-10 22:46:40 - __main__ - INFO - cmd_start: команда /start от user_id=382780623, chat_id=382780623, имя=Алёна
+2026-01-10 22:46:40 - __main__ - INFO - cmd_start: команда /start от user_id=382780623, chat_id=382780623, имя=Алёна
+2026-01-10 22:46:41 - __main__ - DEBUG - cmd_start: приветственное сообщение отправлено для chat_id=382780623
+2026-01-10 22:46:41 - aiogram.event - INFO - Update id=60216689 is handled. Duration 266 ms by bot id=8520016348
+2026-01-10 22:46:43 - __main__ - DEBUG - cmd_start: приветственное сообщение отправлено для chat_id=382780623
+2026-01-10 22:46:43 - aiogram.event - INFO - Update id=60216688 is handled. Duration 2641 ms by bot id=8520016348
+2026-01-10 22:47:17 - __main__ - INFO - handle_start_decision: нажата кнопка 'Разобрать задачу' от user_id=382780623, chat_id=382780623
+2026-01-10 22:47:17 - __main__ - DEBUG - handle_start_decision: задача не описана, просим описать
+2026-01-10 22:47:17 - aiogram.event - INFO - Update id=60216690 is handled. Duration 233 ms by bot id=8520016348
+2026-01-10 22:47:27 - __main__ - DEBUG - handle_greeting_or_task: получено сообщение 'помыть посуду' от chat_id=382780623, состояние: DecisionStates:waiting_task
+2026-01-10 22:47:27 - __main__ - INFO - handle_greeting_or_task: обрабатываем как описание задачи 'помыть посуду' для chat_id=382780623
+2026-01-10 22:47:27 - __main__ - DEBUG - start_survey: состояние установлено на waiting_source для chat_id=382780623
+2026-01-10 22:47:29 - __main__ - DEBUG - start_survey: первый вопрос отправлен для chat_id=382780623
+2026-01-10 22:47:29 - aiogram.event - INFO - Update id=60216691 is handled. Duration 2469 ms by bot id=8520016348
+2026-01-10 22:47:31 - __main__ - DEBUG - handle_greeting_or_task: получено сообщение '🤍 Добровольная обязанность' от chat_id=382780623, состояние: DecisionStates:waiting_source
+2026-01-10 22:47:31 - __main__ - DEBUG - handle_greeting_or_task: ПРОПУСКАЕМ - состояние опроса: DecisionStates:waiting_source, chat_id=382780623
+2026-01-10 22:47:31 - aiogram.event - INFO - Update id=60216692 is handled. Duration 16 ms by bot id=8520016348
+2026-01-10 22:53:08 - aiogram.dispatcher - INFO - Polling stopped
+2026-01-10 22:53:08 - __main__ - INFO - Бот остановлен
+2026-01-10 22:53:08 - aiogram.dispatcher - INFO - Polling stopped for bot @optimal_plan_bot id=8520016348 - 'Подбор системы планирования'

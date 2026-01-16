@@ -1,0 +1,12 @@
+2026-01-11 00:14:58 - __main__ - INFO - Логирование настроено. Файл логов: logs\bot_20260111_001458.log
+2026-01-11 00:14:58 - __main__ - DEBUG - Модуль todoist_client не найден, интеграция с Todoist отключена
+2026-01-11 00:14:58 - asyncio - DEBUG - Using proactor: IocpProactor
+2026-01-11 00:14:58 - __main__ - INFO - ==================================================
+2026-01-11 00:14:58 - __main__ - INFO - Бот запущен и готов к работе
+2026-01-11 00:14:58 - __main__ - INFO - ==================================================
+2026-01-11 00:14:58 - aiogram.dispatcher - INFO - Start polling
+2026-01-11 00:14:59 - aiogram.dispatcher - INFO - Run polling for bot @optimal_plan_bot id=8520016348 - 'Подбор системы планирования'
+2026-01-11 00:15:05 - __main__ - INFO - cmd_start: команда /start от user_id=382780623, chat_id=382780623, имя=Алёна
+2026-01-11 00:15:05 - __main__ - DEBUG - cmd_start: приветственное сообщение отправлено для chat_id=382780623
+2026-01-11 00:15:05 - aiogram.event - INFO - Update id=60216772 is handled. Duration 266 ms by bot id=8520016348
+2026-01-11 00:15:26 - aiogram.event - INFO - Update id=60216773 is handled. Duration 203 ms by bot id=8520016348

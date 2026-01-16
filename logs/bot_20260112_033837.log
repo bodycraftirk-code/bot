@@ -1,0 +1,488 @@
+2026-01-12 03:38:37 - __main__ - INFO - Логирование настроено. Файл логов: logs\bot_20260112_033837.log
+2026-01-12 03:38:37 - todoist_client - INFO - Todoist клиент инициализирован (интеграция включена)
+2026-01-12 03:38:37 - __main__ - INFO - Todoist интеграция включена
+2026-01-12 03:38:38 - __main__ - INFO - OpenAI интеграция включена (AI помощник доступен)
+2026-01-12 03:38:38 - asyncio - DEBUG - Using proactor: IocpProactor
+2026-01-12 03:38:38 - __main__ - INFO - ==================================================
+2026-01-12 03:38:38 - __main__ - INFO - Бот запущен и готов к работе
+2026-01-12 03:38:38 - __main__ - INFO - ==================================================
+2026-01-12 03:38:38 - aiogram.dispatcher - INFO - Start polling
+2026-01-12 03:38:38 - aiogram.dispatcher - INFO - Run polling for bot @optimal_plan_bot id=8520016348 - 'Подбор системы планирования'
+2026-01-12 03:38:47 - __main__ - INFO - cmd_start: команда /start от user_id=382780623, chat_id=382780623, имя=Алёна
+2026-01-12 03:38:50 - __main__ - DEBUG - cmd_start: приветственное сообщение отправлено для chat_id=382780623
+2026-01-12 03:38:50 - aiogram.event - INFO - Update id=60216879 is handled. Duration 2625 ms by bot id=8520016348
+2026-01-12 03:38:54 - __main__ - INFO - handle_chaos_mode: нажата кнопка 'Место хаоса' от user_id=382780623, chat_id=382780623
+2026-01-12 03:38:54 - aiogram.event - INFO - Update id=60216880 is handled. Duration 202 ms by bot id=8520016348
+2026-01-12 03:39:34 - __main__ - INFO - handle_chaos_message: получено сообщение от psyhosomatika_irk (ID: 382780623): фильм дом песка и тумана
+2026-01-12 03:39:34 - openai._base_client - DEBUG - Request options: {'method': 'post', 'url': '/chat/completions', 'files': None, 'idempotency_key': 'stainless-python-retry-32b0640e-a73e-4849-9d35-6220a26bdc34', 'json_data': {'messages': [{'role': 'system', 'content': 'Ты помощник, который классифицирует записи по спискам дневника. Отвечай только кодом списка.'}, {'role': 'user', 'content': 'Ты помощник, который определяет, в какой список дневника нужно добавить запись пользователя.\n\nДоступные списки:\n- what_to_watch: Что посмотреть\n- what_to_read: Что почитать\n- what_to_listen: Что послушать\n- where_to_go: Куда сходить\n- rest_and_recovery_ideas: Идеи для отдыха и восстановления\n- wish_list: Список желаний\n- want_to_try: Хочу попробовать\n- want_to_buy: Хочу купить\n- gift_ideas: Подарки (идеи)\n- learning_and_development: Идеи для обучения и развития\n- practices_and_exercises: Практики и упражнения\n- project_ideas: Идеи проектов\n- when_have_time: Когда будет время\n- thoughts_and_quotes: Мысли, идеи, цитаты\n- want_to_talk: С кем хочу пообщаться\n- ideas_for_together_time: Идеи для совместного времени\n- places_and_travel: Места и путешествия\n- want_to_ask: Хочу спросить / выяснить\n- requests_to_therapist: Запросы к ТОР или психологу\n- mistakes_not_to_repeat: Грабли — ошибки, которые не следует повторять\n\nЗапись пользователя: "фильм дом песка и тумана"\n\nОпредели, в какой список лучше всего добавить эту запись. Ответь ТОЛЬКО кодом списка (например: "what_to_watch" или "want_to_buy"), без дополнительных слов и объяснений.\n\nЕсли запись не подходит ни под один список, ответь: "thoughts_and_quotes".'}], 'model': 'gpt-4o', 'max_tokens': 50, 'temperature': 0.3}}
+2026-01-12 03:39:34 - openai._base_client - DEBUG - Sending HTTP Request: POST https://api.proxyapi.ru/openai/v1/chat/completions
+2026-01-12 03:39:34 - httpcore.connection - DEBUG - connect_tcp.started host='api.proxyapi.ru' port=443 local_address=None timeout=5.0 socket_options=None
+2026-01-12 03:39:34 - httpcore.connection - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x00000248A7789730>
+2026-01-12 03:39:34 - httpcore.connection - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x00000248A7572BD0> server_hostname='api.proxyapi.ru' timeout=5.0
+2026-01-12 03:39:34 - httpcore.connection - DEBUG - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x00000248A77638C0>
+2026-01-12 03:39:34 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2026-01-12 03:39:34 - httpcore.http11 - DEBUG - send_request_headers.complete
+2026-01-12 03:39:34 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2026-01-12 03:39:34 - httpcore.http11 - DEBUG - send_request_body.complete
+2026-01-12 03:39:34 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2026-01-12 03:39:35 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'date', b'Sun, 11 Jan 2026 19:39:33 GMT'), (b'server', b'ycalb'), (b'content-type', b'application/json'), (b'content-length', b'647')])
+2026-01-12 03:39:35 - httpx - INFO - HTTP Request: POST https://api.proxyapi.ru/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-12 03:39:35 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2026-01-12 03:39:35 - httpcore.http11 - DEBUG - receive_response_body.complete
+2026-01-12 03:39:35 - httpcore.http11 - DEBUG - response_closed.started
+2026-01-12 03:39:35 - httpcore.http11 - DEBUG - response_closed.complete
+2026-01-12 03:39:35 - openai._base_client - DEBUG - HTTP Response: POST https://api.proxyapi.ru/openai/v1/chat/completions "200 OK" Headers({'date': 'Sun, 11 Jan 2026 19:39:33 GMT', 'server': 'ycalb', 'content-type': 'application/json', 'content-length': '647'})
+2026-01-12 03:39:35 - openai._base_client - DEBUG - request_id: None
+2026-01-12 03:39:35 - __main__ - INFO - determine_list_type_with_ai: определён список 'what_to_watch' для текста 'фильм дом песка и тумана...'
+2026-01-12 03:39:35 - __main__ - INFO - handle_chaos_message: получено предложение ИИ для chat_id=382780623, список: Что посмотреть
+2026-01-12 03:39:35 - aiogram.event - INFO - Update id=60216881 is handled. Duration 1467 ms by bot id=8520016348
+2026-01-12 03:39:41 - __main__ - INFO - add_to_internal_list: добавлена запись в список 'what_to_watch' для chat_id=382780623
+2026-01-12 03:39:41 - __main__ - INFO - handle_chaos_confirm_ai: элемент добавлен в список 'Что посмотреть' (локальное хранилище)
+2026-01-12 03:39:41 - __main__ - INFO - handle_chaos_confirm_ai: элемент 03633596-c6b3-4c7d-85de-5176eb92f8b3 подтверждён и добавлен для chat_id=382780623
+2026-01-12 03:39:41 - aiogram.event - INFO - Update id=60216882 is handled. Duration 233 ms by bot id=8520016348
+2026-01-12 03:40:43 - __main__ - INFO - handle_chaos_message: получено сообщение от psyhosomatika_irk (ID: 382780623): мастер и маграрита
+2026-01-12 03:40:43 - openai._base_client - DEBUG - Request options: {'method': 'post', 'url': '/chat/completions', 'files': None, 'idempotency_key': 'stainless-python-retry-a067de98-1e10-4669-aa2d-729cb69d04f1', 'json_data': {'messages': [{'role': 'system', 'content': 'Ты помощник, который классифицирует записи по спискам дневника. Отвечай только кодом списка.'}, {'role': 'user', 'content': 'Ты помощник, который определяет, в какой список дневника нужно добавить запись пользователя.\n\nДоступные списки:\n- what_to_watch: Что посмотреть\n- what_to_read: Что почитать\n- what_to_listen: Что послушать\n- where_to_go: Куда сходить\n- rest_and_recovery_ideas: Идеи для отдыха и восстановления\n- wish_list: Список желаний\n- want_to_try: Хочу попробовать\n- want_to_buy: Хочу купить\n- gift_ideas: Подарки (идеи)\n- learning_and_development: Идеи для обучения и развития\n- practices_and_exercises: Практики и упражнения\n- project_ideas: Идеи проектов\n- when_have_time: Когда будет время\n- thoughts_and_quotes: Мысли, идеи, цитаты\n- want_to_talk: С кем хочу пообщаться\n- ideas_for_together_time: Идеи для совместного времени\n- places_and_travel: Места и путешествия\n- want_to_ask: Хочу спросить / выяснить\n- requests_to_therapist: Запросы к ТОР или психологу\n- mistakes_not_to_repeat: Грабли — ошибки, которые не следует повторять\n\nЗапись пользователя: "мастер и маграрита"\n\nОпредели, в какой список лучше всего добавить эту запись. Ответь ТОЛЬКО кодом списка (например: "what_to_watch" или "want_to_buy"), без дополнительных слов и объяснений.\n\nЕсли запись не подходит ни под один список, ответь: "thoughts_and_quotes".'}], 'model': 'gpt-4o', 'max_tokens': 50, 'temperature': 0.3}}
+2026-01-12 03:40:43 - openai._base_client - DEBUG - Sending HTTP Request: POST https://api.proxyapi.ru/openai/v1/chat/completions
+2026-01-12 03:40:43 - httpcore.connection - DEBUG - close.started
+2026-01-12 03:40:43 - httpcore.connection - DEBUG - close.complete
+2026-01-12 03:40:43 - httpcore.connection - DEBUG - connect_tcp.started host='api.proxyapi.ru' port=443 local_address=None timeout=5.0 socket_options=None
+2026-01-12 03:40:43 - httpcore.connection - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x00000248A05483B0>
+2026-01-12 03:40:43 - httpcore.connection - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x00000248A7572BD0> server_hostname='api.proxyapi.ru' timeout=5.0
+2026-01-12 03:40:43 - httpcore.connection - DEBUG - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x00000248A7E3C710>
+2026-01-12 03:40:43 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2026-01-12 03:40:43 - httpcore.http11 - DEBUG - send_request_headers.complete
+2026-01-12 03:40:43 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2026-01-12 03:40:43 - httpcore.http11 - DEBUG - send_request_body.complete
+2026-01-12 03:40:43 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2026-01-12 03:40:44 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'date', b'Sun, 11 Jan 2026 19:40:43 GMT'), (b'server', b'ycalb'), (b'content-type', b'application/json'), (b'content-length', b'646')])
+2026-01-12 03:40:44 - httpx - INFO - HTTP Request: POST https://api.proxyapi.ru/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-12 03:40:44 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2026-01-12 03:40:44 - httpcore.http11 - DEBUG - receive_response_body.complete
+2026-01-12 03:40:44 - httpcore.http11 - DEBUG - response_closed.started
+2026-01-12 03:40:44 - httpcore.http11 - DEBUG - response_closed.complete
+2026-01-12 03:40:44 - openai._base_client - DEBUG - HTTP Response: POST https://api.proxyapi.ru/openai/v1/chat/completions "200 OK" Headers({'date': 'Sun, 11 Jan 2026 19:40:43 GMT', 'server': 'ycalb', 'content-type': 'application/json', 'content-length': '646'})
+2026-01-12 03:40:44 - openai._base_client - DEBUG - request_id: None
+2026-01-12 03:40:44 - __main__ - INFO - determine_list_type_with_ai: определён список 'what_to_read' для текста 'мастер и маграрита...'
+2026-01-12 03:40:44 - __main__ - INFO - handle_chaos_message: получено предложение ИИ для chat_id=382780623, список: Что почитать
+2026-01-12 03:40:44 - aiogram.event - INFO - Update id=60216883 is handled. Duration 875 ms by bot id=8520016348
+2026-01-12 03:40:48 - __main__ - INFO - handle_chaos_postpone: элемент 7c35dead-1892-41ea-b47f-0269fb5d1478 помечен как unprocessed для chat_id=382780623
+2026-01-12 03:40:48 - aiogram.event - INFO - Update id=60216884 is handled. Duration 171 ms by bot id=8520016348
+2026-01-12 03:42:22 - __main__ - INFO - handle_chaos_message: получено сообщение от psyhosomatika_irk (ID: 382780623): Учительницу зовут Анна Михайловна
+2026-01-12 03:42:22 - openai._base_client - DEBUG - Request options: {'method': 'post', 'url': '/chat/completions', 'files': None, 'idempotency_key': 'stainless-python-retry-5e3e44fe-b0ae-48c3-b167-2408739bb762', 'json_data': {'messages': [{'role': 'system', 'content': 'Ты помощник, который классифицирует записи по спискам дневника. Отвечай только кодом списка.'}, {'role': 'user', 'content': 'Ты помощник, который определяет, в какой список дневника нужно добавить запись пользователя.\n\nДоступные списки:\n- what_to_watch: Что посмотреть\n- what_to_read: Что почитать\n- what_to_listen: Что послушать\n- where_to_go: Куда сходить\n- rest_and_recovery_ideas: Идеи для отдыха и восстановления\n- wish_list: Список желаний\n- want_to_try: Хочу попробовать\n- want_to_buy: Хочу купить\n- gift_ideas: Подарки (идеи)\n- learning_and_development: Идеи для обучения и развития\n- practices_and_exercises: Практики и упражнения\n- project_ideas: Идеи проектов\n- when_have_time: Когда будет время\n- thoughts_and_quotes: Мысли, идеи, цитаты\n- want_to_talk: С кем хочу пообщаться\n- ideas_for_together_time: Идеи для совместного времени\n- places_and_travel: Места и путешествия\n- want_to_ask: Хочу спросить / выяснить\n- requests_to_therapist: Запросы к ТОР или психологу\n- mistakes_not_to_repeat: Грабли — ошибки, которые не следует повторять\n\nЗапись пользователя: "Учительницу зовут Анна Михайловна"\n\nОпредели, в какой список лучше всего добавить эту запись. Ответь ТОЛЬКО кодом списка (например: "what_to_watch" или "want_to_buy"), без дополнительных слов и объяснений.\n\nЕсли запись не подходит ни под один список, ответь: "thoughts_and_quotes".'}], 'model': 'gpt-4o', 'max_tokens': 50, 'temperature': 0.3}}
+2026-01-12 03:42:22 - openai._base_client - DEBUG - Sending HTTP Request: POST https://api.proxyapi.ru/openai/v1/chat/completions
+2026-01-12 03:42:22 - httpcore.connection - DEBUG - close.started
+2026-01-12 03:42:22 - httpcore.connection - DEBUG - close.complete
+2026-01-12 03:42:22 - httpcore.connection - DEBUG - connect_tcp.started host='api.proxyapi.ru' port=443 local_address=None timeout=5.0 socket_options=None
+2026-01-12 03:42:22 - httpcore.connection - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x00000248A7F4E0C0>
+2026-01-12 03:42:22 - httpcore.connection - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x00000248A7572BD0> server_hostname='api.proxyapi.ru' timeout=5.0
+2026-01-12 03:42:22 - httpcore.connection - DEBUG - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x00000248A7F4DDF0>
+2026-01-12 03:42:22 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2026-01-12 03:42:22 - httpcore.http11 - DEBUG - send_request_headers.complete
+2026-01-12 03:42:22 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2026-01-12 03:42:22 - httpcore.http11 - DEBUG - send_request_body.complete
+2026-01-12 03:42:22 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2026-01-12 03:42:22 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'date', b'Sun, 11 Jan 2026 19:42:21 GMT'), (b'server', b'ycalb'), (b'content-type', b'application/json'), (b'content-length', b'653')])
+2026-01-12 03:42:22 - httpx - INFO - HTTP Request: POST https://api.proxyapi.ru/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-12 03:42:22 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2026-01-12 03:42:22 - httpcore.http11 - DEBUG - receive_response_body.complete
+2026-01-12 03:42:22 - httpcore.http11 - DEBUG - response_closed.started
+2026-01-12 03:42:22 - httpcore.http11 - DEBUG - response_closed.complete
+2026-01-12 03:42:22 - openai._base_client - DEBUG - HTTP Response: POST https://api.proxyapi.ru/openai/v1/chat/completions "200 OK" Headers({'date': 'Sun, 11 Jan 2026 19:42:21 GMT', 'server': 'ycalb', 'content-type': 'application/json', 'content-length': '653'})
+2026-01-12 03:42:22 - openai._base_client - DEBUG - request_id: None
+2026-01-12 03:42:22 - __main__ - INFO - determine_list_type_with_ai: определён список 'thoughts_and_quotes' для текста 'Учительницу зовут Анна Михайловна...'
+2026-01-12 03:42:22 - __main__ - INFO - handle_chaos_message: получено предложение ИИ для chat_id=382780623, список: Мысли, идеи, цитаты
+2026-01-12 03:42:23 - aiogram.event - INFO - Update id=60216885 is handled. Duration 937 ms by bot id=8520016348
+2026-01-12 03:42:27 - __main__ - INFO - handle_chaos_postpone: элемент 7687ec9e-debf-4f8a-826e-d5172792499d помечен как unprocessed для chat_id=382780623
+2026-01-12 03:42:27 - aiogram.event - INFO - Update id=60216886 is handled. Duration 139 ms by bot id=8520016348
+2026-01-12 03:42:33 - __main__ - INFO - handle_organize_chaos: нажата кнопка 'Привести дела в порядок' от user_id=382780623, chat_id=382780623
+2026-01-12 03:42:33 - __main__ - INFO - handle_organize_chaos: найдено 2 элементов для разбора, chat_id=382780623
+2026-01-12 03:42:33 - __main__ - INFO - show_next_chaos_item: запускаем AI-анализ для элемента 1
+2026-01-12 03:42:33 - openai._base_client - DEBUG - Request options: {'method': 'post', 'url': '/chat/completions', 'files': None, 'idempotency_key': 'stainless-python-retry-9dc91736-63ed-47a1-aec8-c57309156c61', 'json_data': {'messages': [{'role': 'system', 'content': 'Ты помощник, который анализирует записи пользователя. Отвечай ТОЛЬКО в формате JSON, без дополнительных слов и объяснений. Всегда используй валидный JSON.'}, {'role': 'user', 'content': 'Проанализируй следующую запись пользователя и определи её характеристики.\n\nЗапись: "мастер и маграрита"\n\nОпредели:\n1. Тип записи (выбери один):\n   - task: Задача (что-то нужно сделать)\n   - note: Заметка (просто информация для памяти)\n   - smart_note: Умная заметка/факт (важная информация, которую стоит запомнить)\n   - project: Проект (несколько связанных задач)\n   - habit: Привычка (что-то, что нужно делать регулярно)\n   - reminder: Напоминание (напоминание о чём-то)\n   - emotion_work: Запрос на работу с эмоциями (нужна работа с чувствами, переживаниями)\n   - calendar_event: Событие календаря (встреча, событие с конкретной датой/временем)\n\n2. Срочность:\n   - high: Высокая (нужно сделать в ближайшее время)\n   - low: Низкая (можно отложить)\n   - someday: Когда-нибудь (не срочно, можно сделать когда будет время)\n   - unknown: Неясно\n\n3. Повторяемость:\n   - once: Одноразово\n   - regular: Регулярно (повторяется)\n   - unknown: Неясно\n\n4. Временной контекст:\n   - Есть ли конкретная дата/период? (true/false)\n   - Если есть, укажи дату/период в поле time_context\n\nОтветь ТОЛЬКО в формате JSON, без дополнительных слов:\n{\n  "item_type": "task",\n  "urgency": "high",\n  "repeatability": "once",\n  "has_time_context": false,\n  "time_context": null\n}'}], 'model': 'gpt-4o', 'max_tokens': 300, 'temperature': 0.3}}
+2026-01-12 03:42:34 - openai._base_client - DEBUG - Sending HTTP Request: POST https://api.proxyapi.ru/openai/v1/chat/completions
+2026-01-12 03:42:34 - httpcore.connection - DEBUG - close.started
+2026-01-12 03:42:34 - httpcore.connection - DEBUG - close.complete
+2026-01-12 03:42:34 - httpcore.connection - DEBUG - connect_tcp.started host='api.proxyapi.ru' port=443 local_address=None timeout=5.0 socket_options=None
+2026-01-12 03:42:34 - httpcore.connection - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x00000248A7F4D700>
+2026-01-12 03:42:34 - httpcore.connection - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x00000248A7572BD0> server_hostname='api.proxyapi.ru' timeout=5.0
+2026-01-12 03:42:34 - httpcore.connection - DEBUG - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x00000248A7F4D4F0>
+2026-01-12 03:42:34 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2026-01-12 03:42:34 - httpcore.http11 - DEBUG - send_request_headers.complete
+2026-01-12 03:42:34 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2026-01-12 03:42:34 - httpcore.http11 - DEBUG - send_request_body.complete
+2026-01-12 03:42:34 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2026-01-12 03:42:34 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'date', b'Sun, 11 Jan 2026 19:42:33 GMT'), (b'server', b'ycalb'), (b'content-type', b'application/json'), (b'content-length', b'803')])
+2026-01-12 03:42:34 - httpx - INFO - HTTP Request: POST https://api.proxyapi.ru/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-12 03:42:34 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2026-01-12 03:42:34 - httpcore.http11 - DEBUG - receive_response_body.complete
+2026-01-12 03:42:34 - httpcore.http11 - DEBUG - response_closed.started
+2026-01-12 03:42:34 - httpcore.http11 - DEBUG - response_closed.complete
+2026-01-12 03:42:34 - openai._base_client - DEBUG - HTTP Response: POST https://api.proxyapi.ru/openai/v1/chat/completions "200 OK" Headers({'date': 'Sun, 11 Jan 2026 19:42:33 GMT', 'server': 'ycalb', 'content-type': 'application/json', 'content-length': '803'})
+2026-01-12 03:42:34 - openai._base_client - DEBUG - request_id: None
+2026-01-12 03:42:34 - chaos_analyzer - DEBUG - analyze_chaos_item_with_ai: получен ответ от GPT: ```json
+{
+  "item_type": "note",
+  "urgency": "unknown",
+  "repeatability": "unknown",
+  "has_time_context": false,
+  "time_context": null
+}
+```...
+2026-01-12 03:42:34 - chaos_analyzer - ERROR - analyze_chaos_item_with_ai: ошибка парсинга JSON: Expecting value: line 1 column 1 (char 0), ответ: ```json
+{
+  "item_type": "note",
+  "urgency": "unknown",
+  "repeatability": "unknown",
+  "has_time_context": false,
+  "time_context": null
+}
+```
+2026-01-12 03:42:34 - chaos_analyzer - INFO - analyze_chaos_item_with_ai: анализ завершён, тип: note, срочность: unknown
+2026-01-12 03:42:34 - __main__ - INFO - show_next_chaos_item: анализ завершён, тип: note
+2026-01-12 03:42:34 - __main__ - INFO - show_next_chaos_item: показан элемент 1/2 для chat_id=382780623
+2026-01-12 03:42:34 - aiogram.event - INFO - Update id=60216887 is handled. Duration 985 ms by bot id=8520016348
+2026-01-12 03:42:43 - __main__ - INFO - handle_chaos_manual: type=list, item_id=7c35dead-1892-41ea-b47f-0269fb5d1478, chat_id=382780623
+2026-01-12 03:42:43 - aiogram.event - INFO - Update id=60216888 is not handled. Duration 78 ms by bot id=8520016348
+2026-01-12 03:42:43 - aiogram.event - ERROR - Cause exception while process update id=60216888 by bot id=8520016348
+TelegramBadRequest: Telegram server says - Bad Request: BUTTON_DATA_INVALID
+Traceback (most recent call last):
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 309, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 158, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 25, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 56, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\fsm\middleware.py", line 42, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 276, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 146, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 141, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 166, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\Александр\Desktop\бот1\bot.py", line 1729, in handle_chaos_manual
+    await callback.message.edit_text(
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\methods\base.py", line 84, in emit
+    return await bot(self)
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\client\bot.py", line 488, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\client\session\base.py", line 254, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\client\session\aiohttp.py", line 189, in make_request
+    response = self.check_response(
+               ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\client\session\base.py", line 120, in check_response
+    raise TelegramBadRequest(method=method, message=description)
+aiogram.exceptions.TelegramBadRequest: Telegram server says - Bad Request: BUTTON_DATA_INVALID
+2026-01-12 03:43:14 - __main__ - INFO - handle_chaos_action: action=confirm, item_id=7c35dead-1892-41ea-b47f-0269fb5d1478, chat_id=382780623
+2026-01-12 03:43:15 - aiogram.event - INFO - Update id=60216889 is handled. Duration 250 ms by bot id=8520016348
+2026-01-12 03:43:23 - __main__ - INFO - handle_chaos_manual: type=list, item_id=7c35dead-1892-41ea-b47f-0269fb5d1478, chat_id=382780623
+2026-01-12 03:43:23 - aiogram.event - INFO - Update id=60216890 is not handled. Duration 78 ms by bot id=8520016348
+2026-01-12 03:43:23 - aiogram.event - ERROR - Cause exception while process update id=60216890 by bot id=8520016348
+TelegramBadRequest: Telegram server says - Bad Request: BUTTON_DATA_INVALID
+Traceback (most recent call last):
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 309, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 158, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 25, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 56, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\fsm\middleware.py", line 42, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 276, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 146, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 141, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 166, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\Александр\Desktop\бот1\bot.py", line 1729, in handle_chaos_manual
+    await callback.message.edit_text(
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\methods\base.py", line 84, in emit
+    return await bot(self)
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\client\bot.py", line 488, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\client\session\base.py", line 254, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\client\session\aiohttp.py", line 189, in make_request
+    response = self.check_response(
+               ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\client\session\base.py", line 120, in check_response
+    raise TelegramBadRequest(method=method, message=description)
+aiogram.exceptions.TelegramBadRequest: Telegram server says - Bad Request: BUTTON_DATA_INVALID
+2026-01-12 03:51:30 - __main__ - INFO - handle_chaos_action: action=confirm, item_id=7c35dead-1892-41ea-b47f-0269fb5d1478, chat_id=382780623
+2026-01-12 03:51:30 - aiogram.event - INFO - Update id=60216891 is handled. Duration 171 ms by bot id=8520016348
+2026-01-12 03:51:35 - __main__ - INFO - handle_chaos_manual: type=reminder, item_id=7c35dead-1892-41ea-b47f-0269fb5d1478, chat_id=382780623
+2026-01-12 03:51:35 - __main__ - INFO - show_next_chaos_item: запускаем AI-анализ для элемента 1
+2026-01-12 03:51:35 - openai._base_client - DEBUG - Request options: {'method': 'post', 'url': '/chat/completions', 'files': None, 'idempotency_key': 'stainless-python-retry-355370f3-a387-4f4b-913c-c7a167876f7c', 'json_data': {'messages': [{'role': 'system', 'content': 'Ты помощник, который анализирует записи пользователя. Отвечай ТОЛЬКО в формате JSON, без дополнительных слов и объяснений. Всегда используй валидный JSON.'}, {'role': 'user', 'content': 'Проанализируй следующую запись пользователя и определи её характеристики.\n\nЗапись: "мастер и маграрита"\n\nОпредели:\n1. Тип записи (выбери один):\n   - task: Задача (что-то нужно сделать)\n   - note: Заметка (просто информация для памяти)\n   - smart_note: Умная заметка/факт (важная информация, которую стоит запомнить)\n   - project: Проект (несколько связанных задач)\n   - habit: Привычка (что-то, что нужно делать регулярно)\n   - reminder: Напоминание (напоминание о чём-то)\n   - emotion_work: Запрос на работу с эмоциями (нужна работа с чувствами, переживаниями)\n   - calendar_event: Событие календаря (встреча, событие с конкретной датой/временем)\n\n2. Срочность:\n   - high: Высокая (нужно сделать в ближайшее время)\n   - low: Низкая (можно отложить)\n   - someday: Когда-нибудь (не срочно, можно сделать когда будет время)\n   - unknown: Неясно\n\n3. Повторяемость:\n   - once: Одноразово\n   - regular: Регулярно (повторяется)\n   - unknown: Неясно\n\n4. Временной контекст:\n   - Есть ли конкретная дата/период? (true/false)\n   - Если есть, укажи дату/период в поле time_context\n\nОтветь ТОЛЬКО в формате JSON, без дополнительных слов:\n{\n  "item_type": "task",\n  "urgency": "high",\n  "repeatability": "once",\n  "has_time_context": false,\n  "time_context": null\n}'}], 'model': 'gpt-4o', 'max_tokens': 300, 'temperature': 0.3}}
+2026-01-12 03:51:35 - openai._base_client - DEBUG - Sending HTTP Request: POST https://api.proxyapi.ru/openai/v1/chat/completions
+2026-01-12 03:51:35 - httpcore.connection - DEBUG - close.started
+2026-01-12 03:51:35 - httpcore.connection - DEBUG - close.complete
+2026-01-12 03:51:35 - httpcore.connection - DEBUG - connect_tcp.started host='api.proxyapi.ru' port=443 local_address=None timeout=5.0 socket_options=None
+2026-01-12 03:51:35 - httpcore.connection - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x00000248A803B260>
+2026-01-12 03:51:35 - httpcore.connection - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x00000248A7572BD0> server_hostname='api.proxyapi.ru' timeout=5.0
+2026-01-12 03:51:35 - httpcore.connection - DEBUG - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x00000248A803AF90>
+2026-01-12 03:51:35 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2026-01-12 03:51:35 - httpcore.http11 - DEBUG - send_request_headers.complete
+2026-01-12 03:51:35 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2026-01-12 03:51:35 - httpcore.http11 - DEBUG - send_request_body.complete
+2026-01-12 03:51:35 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2026-01-12 03:51:36 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'date', b'Sun, 11 Jan 2026 19:51:35 GMT'), (b'server', b'ycalb'), (b'content-type', b'application/json'), (b'content-length', b'803')])
+2026-01-12 03:51:36 - httpx - INFO - HTTP Request: POST https://api.proxyapi.ru/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-12 03:51:36 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2026-01-12 03:51:36 - httpcore.http11 - DEBUG - receive_response_body.complete
+2026-01-12 03:51:36 - httpcore.http11 - DEBUG - response_closed.started
+2026-01-12 03:51:36 - httpcore.http11 - DEBUG - response_closed.complete
+2026-01-12 03:51:36 - openai._base_client - DEBUG - HTTP Response: POST https://api.proxyapi.ru/openai/v1/chat/completions "200 OK" Headers({'date': 'Sun, 11 Jan 2026 19:51:35 GMT', 'server': 'ycalb', 'content-type': 'application/json', 'content-length': '803'})
+2026-01-12 03:51:36 - openai._base_client - DEBUG - request_id: None
+2026-01-12 03:51:36 - chaos_analyzer - DEBUG - analyze_chaos_item_with_ai: получен ответ от GPT: ```json
+{
+  "item_type": "note",
+  "urgency": "unknown",
+  "repeatability": "unknown",
+  "has_time_context": false,
+  "time_context": null
+}
+```...
+2026-01-12 03:51:36 - chaos_analyzer - ERROR - analyze_chaos_item_with_ai: ошибка парсинга JSON: Expecting value: line 1 column 1 (char 0), ответ: ```json
+{
+  "item_type": "note",
+  "urgency": "unknown",
+  "repeatability": "unknown",
+  "has_time_context": false,
+  "time_context": null
+}
+```
+2026-01-12 03:51:36 - chaos_analyzer - INFO - analyze_chaos_item_with_ai: анализ завершён, тип: note, срочность: unknown
+2026-01-12 03:51:36 - __main__ - INFO - show_next_chaos_item: анализ завершён, тип: note
+2026-01-12 03:51:37 - __main__ - INFO - handle_chaos_action: action=confirm, item_id=7c35dead-1892-41ea-b47f-0269fb5d1478, chat_id=382780623
+2026-01-12 03:51:38 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): api.todoist.com:443
+2026-01-12 03:51:38 - urllib3.connectionpool - DEBUG - https://api.todoist.com:443 "POST /rest/v2/tasks HTTP/1.1" 200 None
+2026-01-12 03:51:38 - todoist_client - INFO - Todoist: задача создана успешно, ID: 9906046789
+2026-01-12 03:51:38 - __main__ - INFO - handle_chaos_action: напоминание создано в Todoist для элемента 7c35dead-1892-41ea-b47f-0269fb5d1478
+2026-01-12 03:51:38 - __main__ - INFO - show_next_chaos_item: запускаем AI-анализ для элемента 2
+2026-01-12 03:51:38 - openai._base_client - DEBUG - Request options: {'method': 'post', 'url': '/chat/completions', 'files': None, 'idempotency_key': 'stainless-python-retry-ebf3e67b-ad95-481a-a327-fd2d500a7c4c', 'json_data': {'messages': [{'role': 'system', 'content': 'Ты помощник, который анализирует записи пользователя. Отвечай ТОЛЬКО в формате JSON, без дополнительных слов и объяснений. Всегда используй валидный JSON.'}, {'role': 'user', 'content': 'Проанализируй следующую запись пользователя и определи её характеристики.\n\nЗапись: "Учительницу зовут Анна Михайловна"\n\nОпредели:\n1. Тип записи (выбери один):\n   - task: Задача (что-то нужно сделать)\n   - note: Заметка (просто информация для памяти)\n   - smart_note: Умная заметка/факт (важная информация, которую стоит запомнить)\n   - project: Проект (несколько связанных задач)\n   - habit: Привычка (что-то, что нужно делать регулярно)\n   - reminder: Напоминание (напоминание о чём-то)\n   - emotion_work: Запрос на работу с эмоциями (нужна работа с чувствами, переживаниями)\n   - calendar_event: Событие календаря (встреча, событие с конкретной датой/временем)\n\n2. Срочность:\n   - high: Высокая (нужно сделать в ближайшее время)\n   - low: Низкая (можно отложить)\n   - someday: Когда-нибудь (не срочно, можно сделать когда будет время)\n   - unknown: Неясно\n\n3. Повторяемость:\n   - once: Одноразово\n   - regular: Регулярно (повторяется)\n   - unknown: Неясно\n\n4. Временной контекст:\n   - Есть ли конкретная дата/период? (true/false)\n   - Если есть, укажи дату/период в поле time_context\n\nОтветь ТОЛЬКО в формате JSON, без дополнительных слов:\n{\n  "item_type": "task",\n  "urgency": "high",\n  "repeatability": "once",\n  "has_time_context": false,\n  "time_context": null\n}'}], 'model': 'gpt-4o', 'max_tokens': 300, 'temperature': 0.3}}
+2026-01-12 03:51:38 - openai._base_client - DEBUG - Sending HTTP Request: POST https://api.proxyapi.ru/openai/v1/chat/completions
+2026-01-12 03:51:38 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2026-01-12 03:51:38 - httpcore.http11 - DEBUG - send_request_headers.complete
+2026-01-12 03:51:38 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2026-01-12 03:51:38 - httpcore.http11 - DEBUG - send_request_body.complete
+2026-01-12 03:51:38 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2026-01-12 03:51:39 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'date', b'Sun, 11 Jan 2026 19:51:38 GMT'), (b'server', b'ycalb'), (b'content-type', b'application/json'), (b'content-length', b'803')])
+2026-01-12 03:51:39 - httpx - INFO - HTTP Request: POST https://api.proxyapi.ru/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-12 03:51:39 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2026-01-12 03:51:39 - httpcore.http11 - DEBUG - receive_response_body.complete
+2026-01-12 03:51:39 - httpcore.http11 - DEBUG - response_closed.started
+2026-01-12 03:51:39 - httpcore.http11 - DEBUG - response_closed.complete
+2026-01-12 03:51:39 - openai._base_client - DEBUG - HTTP Response: POST https://api.proxyapi.ru/openai/v1/chat/completions "200 OK" Headers({'date': 'Sun, 11 Jan 2026 19:51:38 GMT', 'server': 'ycalb', 'content-type': 'application/json', 'content-length': '803'})
+2026-01-12 03:51:39 - openai._base_client - DEBUG - request_id: None
+2026-01-12 03:51:39 - chaos_analyzer - DEBUG - analyze_chaos_item_with_ai: получен ответ от GPT: ```json
+{
+  "item_type": "note",
+  "urgency": "unknown",
+  "repeatability": "unknown",
+  "has_time_context": false,
+  "time_context": null
+}
+```...
+2026-01-12 03:51:39 - chaos_analyzer - ERROR - analyze_chaos_item_with_ai: ошибка парсинга JSON: Expecting value: line 1 column 1 (char 0), ответ: ```json
+{
+  "item_type": "note",
+  "urgency": "unknown",
+  "repeatability": "unknown",
+  "has_time_context": false,
+  "time_context": null
+}
+```
+2026-01-12 03:51:39 - chaos_analyzer - INFO - analyze_chaos_item_with_ai: анализ завершён, тип: note, срочность: unknown
+2026-01-12 03:51:39 - __main__ - INFO - show_next_chaos_item: анализ завершён, тип: note
+2026-01-12 03:51:39 - __main__ - WARNING - show_next_chaos_item: не удалось обновить сообщение, отправляем новое: Telegram server says - Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+2026-01-12 03:51:39 - __main__ - INFO - show_next_chaos_item: показан элемент 2/2 для chat_id=382780623
+2026-01-12 03:51:39 - aiogram.event - INFO - Update id=60216893 is handled. Duration 1937 ms by bot id=8520016348
+2026-01-12 03:51:39 - __main__ - INFO - show_next_chaos_item: показан элемент 1/2 для chat_id=382780623
+2026-01-12 03:51:39 - aiogram.event - INFO - Update id=60216892 is handled. Duration 4125 ms by bot id=8520016348
+2026-01-12 03:51:56 - __main__ - INFO - handle_chaos_manual: type=note, item_id=7c35dead-1892-41ea-b47f-0269fb5d1478, chat_id=382780623
+2026-01-12 03:51:56 - __main__ - INFO - show_next_chaos_item: запускаем AI-анализ для элемента 2
+2026-01-12 03:51:56 - openai._base_client - DEBUG - Request options: {'method': 'post', 'url': '/chat/completions', 'files': None, 'idempotency_key': 'stainless-python-retry-df71b46b-43e5-4cf1-b491-a00d0a385a85', 'json_data': {'messages': [{'role': 'system', 'content': 'Ты помощник, который анализирует записи пользователя. Отвечай ТОЛЬКО в формате JSON, без дополнительных слов и объяснений. Всегда используй валидный JSON.'}, {'role': 'user', 'content': 'Проанализируй следующую запись пользователя и определи её характеристики.\n\nЗапись: "Учительницу зовут Анна Михайловна"\n\nОпредели:\n1. Тип записи (выбери один):\n   - task: Задача (что-то нужно сделать)\n   - note: Заметка (просто информация для памяти)\n   - smart_note: Умная заметка/факт (важная информация, которую стоит запомнить)\n   - project: Проект (несколько связанных задач)\n   - habit: Привычка (что-то, что нужно делать регулярно)\n   - reminder: Напоминание (напоминание о чём-то)\n   - emotion_work: Запрос на работу с эмоциями (нужна работа с чувствами, переживаниями)\n   - calendar_event: Событие календаря (встреча, событие с конкретной датой/временем)\n\n2. Срочность:\n   - high: Высокая (нужно сделать в ближайшее время)\n   - low: Низкая (можно отложить)\n   - someday: Когда-нибудь (не срочно, можно сделать когда будет время)\n   - unknown: Неясно\n\n3. Повторяемость:\n   - once: Одноразово\n   - regular: Регулярно (повторяется)\n   - unknown: Неясно\n\n4. Временной контекст:\n   - Есть ли конкретная дата/период? (true/false)\n   - Если есть, укажи дату/период в поле time_context\n\nОтветь ТОЛЬКО в формате JSON, без дополнительных слов:\n{\n  "item_type": "task",\n  "urgency": "high",\n  "repeatability": "once",\n  "has_time_context": false,\n  "time_context": null\n}'}], 'model': 'gpt-4o', 'max_tokens': 300, 'temperature': 0.3}}
+2026-01-12 03:51:56 - openai._base_client - DEBUG - Sending HTTP Request: POST https://api.proxyapi.ru/openai/v1/chat/completions
+2026-01-12 03:51:56 - httpcore.connection - DEBUG - close.started
+2026-01-12 03:51:56 - httpcore.connection - DEBUG - close.complete
+2026-01-12 03:51:56 - httpcore.connection - DEBUG - connect_tcp.started host='api.proxyapi.ru' port=443 local_address=None timeout=5.0 socket_options=None
+2026-01-12 03:51:57 - httpcore.connection - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x00000248A9110350>
+2026-01-12 03:51:57 - httpcore.connection - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x00000248A7572BD0> server_hostname='api.proxyapi.ru' timeout=5.0
+2026-01-12 03:51:57 - httpcore.connection - DEBUG - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x00000248A91105C0>
+2026-01-12 03:51:57 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2026-01-12 03:51:57 - httpcore.http11 - DEBUG - send_request_headers.complete
+2026-01-12 03:51:57 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2026-01-12 03:51:57 - httpcore.http11 - DEBUG - send_request_body.complete
+2026-01-12 03:51:57 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2026-01-12 03:51:57 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'date', b'Sun, 11 Jan 2026 19:51:56 GMT'), (b'server', b'ycalb'), (b'content-type', b'application/json'), (b'content-length', b'803')])
+2026-01-12 03:51:57 - httpx - INFO - HTTP Request: POST https://api.proxyapi.ru/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-12 03:51:57 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2026-01-12 03:51:57 - httpcore.http11 - DEBUG - receive_response_body.complete
+2026-01-12 03:51:57 - httpcore.http11 - DEBUG - response_closed.started
+2026-01-12 03:51:57 - httpcore.http11 - DEBUG - response_closed.complete
+2026-01-12 03:51:57 - openai._base_client - DEBUG - HTTP Response: POST https://api.proxyapi.ru/openai/v1/chat/completions "200 OK" Headers({'date': 'Sun, 11 Jan 2026 19:51:56 GMT', 'server': 'ycalb', 'content-type': 'application/json', 'content-length': '803'})
+2026-01-12 03:51:57 - openai._base_client - DEBUG - request_id: None
+2026-01-12 03:51:57 - chaos_analyzer - DEBUG - analyze_chaos_item_with_ai: получен ответ от GPT: ```json
+{
+  "item_type": "note",
+  "urgency": "unknown",
+  "repeatability": "unknown",
+  "has_time_context": false,
+  "time_context": null
+}
+```...
+2026-01-12 03:51:57 - chaos_analyzer - ERROR - analyze_chaos_item_with_ai: ошибка парсинга JSON: Expecting value: line 1 column 1 (char 0), ответ: ```json
+{
+  "item_type": "note",
+  "urgency": "unknown",
+  "repeatability": "unknown",
+  "has_time_context": false,
+  "time_context": null
+}
+```
+2026-01-12 03:51:57 - chaos_analyzer - INFO - analyze_chaos_item_with_ai: анализ завершён, тип: note, срочность: unknown
+2026-01-12 03:51:57 - __main__ - INFO - show_next_chaos_item: анализ завершён, тип: note
+2026-01-12 03:51:57 - __main__ - INFO - show_next_chaos_item: показан элемент 2/2 для chat_id=382780623
+2026-01-12 03:51:57 - aiogram.event - INFO - Update id=60216894 is handled. Duration 984 ms by bot id=8520016348
+2026-01-12 03:52:00 - __main__ - INFO - handle_chaos_action: action=confirm, item_id=7687ec9e-debf-4f8a-826e-d5172792499d, chat_id=382780623
+2026-01-12 03:52:00 - __main__ - INFO - add_to_notes: добавлена заметка для chat_id=382780623
+2026-01-12 03:52:00 - __main__ - INFO - handle_chaos_action: заметка сохранена для элемента 7687ec9e-debf-4f8a-826e-d5172792499d
+2026-01-12 03:52:00 - __main__ - INFO - show_next_chaos_item: все элементы разобраны для chat_id=382780623
+2026-01-12 03:52:00 - aiogram.event - INFO - Update id=60216895 is handled. Duration 187 ms by bot id=8520016348
+2026-01-12 03:53:53 - __main__ - INFO - handle_chaos_manual: type=note, item_id=7687ec9e-debf-4f8a-826e-d5172792499d, chat_id=382780623
+2026-01-12 03:53:55 - __main__ - INFO - handle_chaos_action: action=confirm, item_id=7687ec9e-debf-4f8a-826e-d5172792499d, chat_id=382780623
+2026-01-12 03:53:56 - aiogram.event - INFO - Update id=60216897 is handled. Duration 328 ms by bot id=8520016348
+2026-01-12 03:53:56 - __main__ - INFO - show_next_chaos_item: все элементы разобраны для chat_id=382780623
+2026-01-12 03:53:56 - aiogram.event - INFO - Update id=60216896 is handled. Duration 2578 ms by bot id=8520016348
+2026-01-12 03:54:00 - __main__ - INFO - handle_chaos_manual: type=note, item_id=7687ec9e-debf-4f8a-826e-d5172792499d, chat_id=382780623
+2026-01-12 03:54:01 - __main__ - INFO - show_next_chaos_item: все элементы разобраны для chat_id=382780623
+2026-01-12 03:54:01 - aiogram.event - INFO - Update id=60216898 is handled. Duration 172 ms by bot id=8520016348
+2026-01-12 03:54:03 - __main__ - INFO - handle_chaos_action: action=confirm, item_id=7687ec9e-debf-4f8a-826e-d5172792499d, chat_id=382780623
+2026-01-12 03:54:03 - aiogram.event - INFO - Update id=60216899 is handled. Duration 62 ms by bot id=8520016348
+2026-01-12 03:54:07 - __main__ - INFO - handle_chaos_finish: разбор завершён для chat_id=382780623
+2026-01-12 03:54:07 - aiogram.event - INFO - Update id=60216900 is handled. Duration 125 ms by bot id=8520016348
+2026-01-12 03:54:18 - aiogram.event - INFO - Update id=60216901 is handled. Duration 233 ms by bot id=8520016348
+2026-01-12 03:54:19 - __main__ - INFO - handle_chaos_mode: нажата кнопка 'Место хаоса' от user_id=382780623, chat_id=382780623
+2026-01-12 03:54:19 - aiogram.event - INFO - Update id=60216902 is handled. Duration 125 ms by bot id=8520016348
+2026-01-12 03:54:22 - __main__ - INFO - handle_organize_chaos: нажата кнопка 'Привести дела в порядок' от user_id=382780623, chat_id=382780623
+2026-01-12 03:54:22 - aiogram.event - INFO - Update id=60216903 is handled. Duration 187 ms by bot id=8520016348
+2026-01-12 03:55:28 - __main__ - INFO - handle_chaos_manual: type=list, item_id=7687ec9e-debf-4f8a-826e-d5172792499d, chat_id=382780623
+2026-01-12 03:55:29 - aiogram.event - INFO - Update id=60216904 is not handled. Duration 171 ms by bot id=8520016348
+2026-01-12 03:55:29 - aiogram.event - ERROR - Cause exception while process update id=60216904 by bot id=8520016348
+TelegramBadRequest: Telegram server says - Bad Request: BUTTON_DATA_INVALID
+Traceback (most recent call last):
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 309, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 158, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 25, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 56, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\fsm\middleware.py", line 42, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 276, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 146, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 141, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 166, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\Александр\Desktop\бот1\bot.py", line 1729, in handle_chaos_manual
+    # Кнопка "Отмена"
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\methods\base.py", line 84, in emit
+    return await bot(self)
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\client\bot.py", line 488, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\client\session\base.py", line 254, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\client\session\aiohttp.py", line 189, in make_request
+    response = self.check_response(
+               ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Александр\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\client\session\base.py", line 120, in check_response
+    raise TelegramBadRequest(method=method, message=description)
+aiogram.exceptions.TelegramBadRequest: Telegram server says - Bad Request: BUTTON_DATA_INVALID
+2026-01-12 03:55:46 - __main__ - INFO - handle_start_decision: нажата кнопка 'Разобрать задачу' от user_id=382780623, chat_id=382780623
+2026-01-12 03:55:46 - __main__ - DEBUG - handle_start_decision: задача не описана, просим описать
+2026-01-12 03:55:46 - aiogram.event - INFO - Update id=60216905 is handled. Duration 219 ms by bot id=8520016348

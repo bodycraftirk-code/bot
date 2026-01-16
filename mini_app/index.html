@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Мои списки</title>
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Заголовок -->
+        <header class="header">
+            <h1>📚 Мои списки</h1>
+        </header>
+
+        <!-- Сообщение об ошибке -->
+        <div id="errorMessage" class="error-message hidden"></div>
+
+        <!-- Список списков -->
+        <div id="listsContainer" class="lists-container">
+            <div class="loading">Загрузка...</div>
+        </div>
+
+        <!-- Кнопка добавления списка (опционально) -->
+        <button id="addListBtn" class="add-button hidden">+ Новый список</button>
+    </div>
+
+    <!-- Модальное окно просмотра списка -->
+    <div id="listModal" class="modal hidden">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="modalListTitle">Список</h2>
+                <button class="close-button" id="closeModalBtn">×</button>
+            </div>
+            <div class="modal-body">
+                <div id="listItemsContainer" class="list-items-container">
+                    <!-- Элементы списка -->
+                </div>
+                
+                <!-- Форма добавления элемента -->
+                <div class="add-item-form">
+                    <input 
+                        type="text" 
+                        id="newItemText" 
+                        placeholder="Добавить элемент..." 
+                        maxlength="500"
+                    >
+                    <button id="addItemBtn">Добавить</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Скрипты -->
+    <script src="js/storage.js"></script>
+    <script src="js/lists.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

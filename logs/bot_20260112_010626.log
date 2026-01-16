@@ -1,0 +1,16 @@
+2026-01-12 01:06:26 - __main__ - INFO - Логирование настроено. Файл логов: logs\bot_20260112_010626.log
+2026-01-12 01:06:26 - todoist_client - INFO - Todoist клиент инициализирован (интеграция включена)
+2026-01-12 01:06:26 - __main__ - INFO - Todoist интеграция включена
+2026-01-12 01:06:26 - __main__ - WARNING - Модуль OpenAI не может быть загружен: No module named 'openai'
+2026-01-12 01:06:26 - __main__ - ERROR - Библиотека 'openai' не установлена!
+2026-01-12 01:06:26 - __main__ - INFO - Установите зависимости: pip install -r requirements.txt
+2026-01-12 01:06:26 - __main__ - WARNING - AI помощник отключен из-за ошибки импорта.
+2026-01-12 01:06:27 - asyncio - DEBUG - Using proactor: IocpProactor
+2026-01-12 01:06:27 - __main__ - INFO - ==================================================
+2026-01-12 01:06:27 - __main__ - INFO - Бот запущен и готов к работе
+2026-01-12 01:06:27 - __main__ - INFO - ==================================================
+2026-01-12 01:06:27 - aiogram.dispatcher - INFO - Start polling
+2026-01-12 01:06:27 - aiogram.dispatcher - INFO - Run polling for bot @optimal_plan_bot id=8520016348 - 'Подбор системы планирования'
+2026-01-12 01:06:38 - __main__ - INFO - cmd_start: команда /start от user_id=382780623, chat_id=382780623, имя=Алёна
+2026-01-12 01:06:39 - __main__ - DEBUG - cmd_start: приветственное сообщение отправлено для chat_id=382780623
+2026-01-12 01:06:39 - aiogram.event - INFO - Update id=60216827 is handled. Duration 234 ms by bot id=8520016348

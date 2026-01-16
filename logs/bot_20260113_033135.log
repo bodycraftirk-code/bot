@@ -1,0 +1,50 @@
+2026-01-13 03:31:35 - __main__ - INFO - Логирование настроено. Файл логов: logs\bot_20260113_033135.log
+2026-01-13 03:31:35 - todoist_client - INFO - Todoist клиент инициализирован (интеграция включена)
+2026-01-13 03:31:35 - __main__ - INFO - Todoist интеграция включена
+2026-01-13 03:31:35 - __main__ - INFO - GigaChat интеграция включена
+2026-01-13 03:31:36 - __main__ - INFO - OpenAI (GPT) интеграция включена (base_url: https://api.proxyapi.ru/openai/v1)
+2026-01-13 03:31:37 - __main__ - INFO - Yandex GPT интеграция включена
+2026-01-13 03:31:37 - asyncio - DEBUG - Using proactor: IocpProactor
+2026-01-13 03:31:37 - __main__ - INFO - ==================================================
+2026-01-13 03:31:37 - __main__ - INFO - Бот запущен и готов к работе
+2026-01-13 03:31:37 - __main__ - INFO - ==================================================
+2026-01-13 03:31:37 - aiogram.dispatcher - INFO - Start polling
+2026-01-13 03:31:37 - aiogram.dispatcher - INFO - Run polling for bot @optimal_plan_bot id=8520016348 - 'Подбор системы планирования'
+2026-01-13 03:32:46 - __main__ - INFO - cmd_start: команда /start от user_id=382780623, chat_id=382780623, имя=Алёна
+2026-01-13 03:32:49 - __main__ - DEBUG - cmd_start: приветственное сообщение отправлено для chat_id=382780623
+2026-01-13 03:32:49 - aiogram.event - INFO - Update id=60217011 is handled. Duration 2718 ms by bot id=8520016348
+2026-01-13 03:33:11 - aiogram.event - INFO - Update id=60217012 is handled. Duration 266 ms by bot id=8520016348
+2026-01-13 03:33:12 - aiogram.event - INFO - Update id=60217013 is handled. Duration 155 ms by bot id=8520016348
+2026-01-13 03:33:14 - aiogram.event - INFO - Update id=60217014 is handled. Duration 140 ms by bot id=8520016348
+2026-01-13 03:33:17 - aiogram.event - INFO - Update id=60217015 is handled. Duration 125 ms by bot id=8520016348
+2026-01-13 03:33:21 - aiogram.event - INFO - Update id=60217016 is handled. Duration 2592 ms by bot id=8520016348
+2026-01-13 03:33:26 - aiogram.event - INFO - Update id=60217017 is handled. Duration 141 ms by bot id=8520016348
+2026-01-13 03:33:28 - aiogram.event - INFO - Update id=60217018 is handled. Duration 125 ms by bot id=8520016348
+2026-01-13 03:33:29 - aiogram.event - INFO - Update id=60217019 is handled. Duration 125 ms by bot id=8520016348
+2026-01-13 03:33:32 - aiogram.event - INFO - Update id=60217020 is handled. Duration 141 ms by bot id=8520016348
+2026-01-13 03:33:33 - aiogram.event - INFO - Update id=60217021 is handled. Duration 281 ms by bot id=8520016348
+2026-01-13 03:34:01 - __main__ - DEBUG - handle_greeting_or_task: получено сообщение 'Привет, мне нужен чек лист для сборов в аэропорт' от chat_id=382780623, состояние: None
+2026-01-13 03:34:01 - __main__ - INFO - handle_greeting_or_task: обрабатываем как сообщение для ИИ (главное меню) 'Привет, мне нужен чек лист для сборов в аэропорт' для chat_id=382780623
+2026-01-13 03:34:01 - __main__ - INFO - handle_default_ai_message: получено сообщение от psyhosomatika_irk (ID: 382780623): Привет, мне нужен чек лист для сборов в аэропорт
+2026-01-13 03:34:01 - __main__ - ERROR - Ошибка при запросе к AI: 'ChatCompletions' object has no attribute 'completions'
+2026-01-13 03:34:01 - __main__ - INFO - handle_default_ai_message: ответ отправлен пользователю psyhosomatika_irk
+2026-01-13 03:34:01 - aiogram.event - INFO - Update id=60217022 is handled. Duration 250 ms by bot id=8520016348
+2026-01-13 03:34:15 - aiogram.event - INFO - Update id=60217023 is handled. Duration 2859 ms by bot id=8520016348
+2026-01-13 03:34:17 - __main__ - INFO - handle_ai_assistant: нажата кнопка 'AI помощник' от user_id=382780623, chat_id=382780623
+2026-01-13 03:34:17 - aiogram.event - INFO - Update id=60217024 is handled. Duration 141 ms by bot id=8520016348
+2026-01-13 03:34:32 - __main__ - INFO - handle_ai_assistant_message: получено сообщение в режиме AI помощника от psyhosomatika_irk (ID: 382780623): Привет, мне нужен чек лист для сборов в аэропорт
+2026-01-13 03:34:33 - __main__ - ERROR - Ошибка при запросе к AI: 'ChatCompletions' object has no attribute 'completions'
+2026-01-13 03:34:33 - __main__ - INFO - handle_ai_assistant_message: ответ отправлен пользователю psyhosomatika_irk
+2026-01-13 03:34:33 - aiogram.event - INFO - Update id=60217025 is handled. Duration 233 ms by bot id=8520016348
+2026-01-13 03:34:36 - aiogram.event - INFO - Update id=60217026 is handled. Duration 141 ms by bot id=8520016348
+2026-01-13 03:34:38 - aiogram.event - INFO - Update id=60217027 is handled. Duration 141 ms by bot id=8520016348
+2026-01-13 03:34:40 - aiogram.event - INFO - Update id=60217028 is handled. Duration 233 ms by bot id=8520016348
+2026-01-13 03:34:42 - aiogram.event - INFO - Update id=60217029 is handled. Duration 125 ms by bot id=8520016348
+2026-01-13 03:34:43 - aiogram.event - INFO - Update id=60217030 is handled. Duration 156 ms by bot id=8520016348
+2026-01-13 03:34:47 - aiogram.event - INFO - Update id=60217031 is handled. Duration 140 ms by bot id=8520016348
+2026-01-13 03:34:51 - __main__ - DEBUG - handle_greeting_or_task: получено сообщение 'Привет, мне нужен чек лист для сборов в аэропорт' от chat_id=382780623, состояние: None
+2026-01-13 03:34:51 - __main__ - INFO - handle_greeting_or_task: обрабатываем как сообщение для ИИ (главное меню) 'Привет, мне нужен чек лист для сборов в аэропорт' для chat_id=382780623
+2026-01-13 03:34:51 - __main__ - INFO - handle_default_ai_message: получено сообщение от psyhosomatika_irk (ID: 382780623): Привет, мне нужен чек лист для сборов в аэропорт
+2026-01-13 03:34:52 - __main__ - ERROR - Ошибка при запросе к AI: 'ChatCompletions' object has no attribute 'completions'
+2026-01-13 03:34:52 - __main__ - INFO - handle_default_ai_message: ответ отправлен пользователю psyhosomatika_irk
+2026-01-13 03:34:52 - aiogram.event - INFO - Update id=60217032 is handled. Duration 422 ms by bot id=8520016348

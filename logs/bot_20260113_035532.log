@@ -1,0 +1,110 @@
+2026-01-13 03:55:32 - __main__ - INFO - Логирование настроено. Файл логов: logs\bot_20260113_035532.log
+2026-01-13 03:55:32 - todoist_client - INFO - Todoist клиент инициализирован (интеграция включена)
+2026-01-13 03:55:32 - __main__ - INFO - Todoist интеграция включена
+2026-01-13 03:55:32 - __main__ - INFO - GigaChat интеграция включена
+2026-01-13 03:55:33 - __main__ - INFO - OpenAI (GPT) интеграция включена (base_url: https://api.proxyapi.ru/openai/v1)
+2026-01-13 03:55:33 - __main__ - INFO - Yandex GPT интеграция включена
+2026-01-13 03:55:34 - asyncio - DEBUG - Using proactor: IocpProactor
+2026-01-13 03:55:34 - __main__ - INFO - ==================================================
+2026-01-13 03:55:34 - __main__ - INFO - Бот запущен и готов к работе
+2026-01-13 03:55:34 - __main__ - INFO - ==================================================
+2026-01-13 03:55:34 - aiogram.dispatcher - INFO - Start polling
+2026-01-13 03:55:34 - aiogram.dispatcher - INFO - Run polling for bot @optimal_plan_bot id=8520016348 - 'Подбор системы планирования'
+2026-01-13 03:59:49 - __main__ - INFO - cmd_start: команда /start от user_id=382780623, chat_id=382780623, имя=Алёна
+2026-01-13 03:59:52 - __main__ - DEBUG - cmd_start: приветственное сообщение отправлено для chat_id=382780623
+2026-01-13 03:59:52 - aiogram.event - INFO - Update id=60217068 is handled. Duration 2657 ms by bot id=8520016348
+2026-01-13 03:59:54 - aiogram.event - INFO - Update id=60217069 is handled. Duration 140 ms by bot id=8520016348
+2026-01-13 03:59:56 - aiogram.event - INFO - Update id=60217070 is handled. Duration 125 ms by bot id=8520016348
+2026-01-13 03:59:57 - aiogram.event - INFO - Update id=60217071 is handled. Duration 125 ms by bot id=8520016348
+2026-01-13 03:59:59 - aiogram.event - INFO - Update id=60217072 is handled. Duration 125 ms by bot id=8520016348
+2026-01-13 04:00:00 - aiogram.event - INFO - Update id=60217073 is handled. Duration 281 ms by bot id=8520016348
+2026-01-13 04:00:05 - aiogram.event - INFO - Update id=60217074 is handled. Duration 188 ms by bot id=8520016348
+2026-01-13 04:00:08 - aiogram.event - INFO - Update id=60217075 is handled. Duration 156 ms by bot id=8520016348
+2026-01-13 04:00:09 - aiogram.event - INFO - Update id=60217076 is handled. Duration 155 ms by bot id=8520016348
+2026-01-13 04:00:11 - aiogram.event - INFO - Update id=60217077 is handled. Duration 125 ms by bot id=8520016348
+2026-01-13 04:00:13 - aiogram.event - INFO - Update id=60217078 is handled. Duration 250 ms by bot id=8520016348
+2026-01-13 04:00:17 - aiogram.event - INFO - Update id=60217079 is handled. Duration 140 ms by bot id=8520016348
+2026-01-13 04:00:18 - aiogram.event - INFO - Update id=60217080 is handled. Duration 171 ms by bot id=8520016348
+2026-01-13 04:00:19 - aiogram.event - INFO - Update id=60217081 is handled. Duration 125 ms by bot id=8520016348
+2026-01-13 04:00:22 - aiogram.event - INFO - Update id=60217082 is handled. Duration 125 ms by bot id=8520016348
+2026-01-13 04:00:23 - aiogram.event - INFO - Update id=60217083 is handled. Duration 250 ms by bot id=8520016348
+2026-01-13 04:00:36 - __main__ - DEBUG - handle_greeting_or_task: получено сообщение 'чек лист для поездки в аэропорт' от chat_id=382780623, состояние: None
+2026-01-13 04:00:36 - __main__ - INFO - handle_greeting_or_task: обрабатываем как сообщение для ИИ (главное меню) 'чек лист для поездки в аэропорт' для chat_id=382780623
+2026-01-13 04:00:36 - __main__ - INFO - handle_default_ai_message: получено сообщение от psyhosomatika_irk (ID: 382780623): чек лист для поездки в аэропорт
+2026-01-13 04:00:36 - httpcore.connection - DEBUG - connect_tcp.started host='ngw.devices.sberbank.ru' port=9443 local_address=None timeout=30.0 socket_options=None
+2026-01-13 04:00:36 - httpcore.connection - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000002E8261A9A90>
+2026-01-13 04:00:36 - httpcore.connection - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x000002E822E18BD0> server_hostname='ngw.devices.sberbank.ru' timeout=30.0
+2026-01-13 04:00:36 - httpcore.connection - DEBUG - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000002E8261A99A0>
+2026-01-13 04:00:36 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2026-01-13 04:00:36 - httpcore.http11 - DEBUG - send_request_headers.complete
+2026-01-13 04:00:36 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2026-01-13 04:00:36 - httpcore.http11 - DEBUG - send_request_body.complete
+2026-01-13 04:00:36 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2026-01-13 04:00:36 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'SynGX'), (b'Date', b'Mon, 12 Jan 2026 20:00:36 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'1279'), (b'Connection', b'keep-alive'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'Cache-Control', b'no-cache, no-store, max-age=0, must-revalidate'), (b'Pragma', b'no-cache'), (b'Expires', b'0'), (b'X-Content-Type-Options', b'nosniff'), (b'Strict-Transport-Security', b'max-age=31536000 ; includeSubDomains'), (b'X-Frame-Options', b'DENY'), (b'X-XSS-Protection', b'0'), (b'Referrer-Policy', b'no-referrer'), (b'Allow', b'GET, POST'), (b'X-Frame-Options', b'SAMEORIGIN'), (b'X-XSS-Protection', b'1; mode=block'), (b'X-Content-Type-Options', b'nosniff'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains')])
+2026-01-13 04:00:36 - httpx - INFO - HTTP Request: POST https://ngw.devices.sberbank.ru:9443/api/v2/oauth "HTTP/1.1 200 OK"
+2026-01-13 04:00:36 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2026-01-13 04:00:36 - httpcore.http11 - DEBUG - receive_response_body.complete
+2026-01-13 04:00:36 - httpcore.http11 - DEBUG - response_closed.started
+2026-01-13 04:00:36 - httpcore.http11 - DEBUG - response_closed.complete
+2026-01-13 04:00:36 - gigachat.client - DEBUG - OAUTH UPDATE TOKEN
+2026-01-13 04:00:36 - httpcore.connection - DEBUG - connect_tcp.started host='gigachat.devices.sberbank.ru' port=443 local_address=None timeout=30.0 socket_options=None
+2026-01-13 04:00:36 - httpcore.connection - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000002E8261AAC30>
+2026-01-13 04:00:36 - httpcore.connection - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x000002E822E1B0D0> server_hostname='gigachat.devices.sberbank.ru' timeout=30.0
+2026-01-13 04:00:36 - httpcore.connection - DEBUG - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000002E8261AAB40>
+2026-01-13 04:00:36 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2026-01-13 04:00:36 - httpcore.http11 - DEBUG - send_request_headers.complete
+2026-01-13 04:00:36 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2026-01-13 04:00:36 - httpcore.http11 - DEBUG - send_request_body.complete
+2026-01-13 04:00:36 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2026-01-13 04:00:38 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'SynGX'), (b'Date', b'Mon, 12 Jan 2026 20:00:38 GMT'), (b'Content-Type', b'application/json; charset=utf-8'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Access-Control-Allow-Credentials', b'true'), (b'Access-Control-Allow-Headers', b'Origin, X-Requested-With, Content-Type, Accept, Authorization'), (b'Access-Control-Allow-Methods', b'GET, POST, DELETE, OPTIONS'), (b'Access-Control-Allow-Origin', b'https://beta.saluteai.sberdevices.ru'), (b'X-Request-Id', b'1d081489-64e3-4680-8ebb-3c2c92707701'), (b'X-Session-Id', b'72af19e6-07f8-4e6a-bf4f-d57b42095435'), (b'Allow', b'GET, POST'), (b'X-Frame-Options', b'SAMEORIGIN'), (b'X-XSS-Protection', b'1; mode=block'), (b'X-Content-Type-Options', b'nosniff'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains')])
+2026-01-13 04:00:38 - httpx - INFO - HTTP Request: POST https://gigachat.devices.sberbank.ru/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 04:00:38 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2026-01-13 04:00:38 - httpcore.http11 - DEBUG - receive_response_body.complete
+2026-01-13 04:00:38 - httpcore.http11 - DEBUG - response_closed.started
+2026-01-13 04:00:38 - httpcore.http11 - DEBUG - response_closed.complete
+2026-01-13 04:00:39 - __main__ - INFO - handle_default_ai_message: ответ отправлен пользователю psyhosomatika_irk
+2026-01-13 04:00:39 - aiogram.event - INFO - Update id=60217084 is handled. Duration 2859 ms by bot id=8520016348
+2026-01-13 04:18:41 - __main__ - INFO - handle_start_decision: нажата кнопка 'Разобрать задачу' от user_id=382780623, chat_id=382780623
+2026-01-13 04:18:41 - __main__ - DEBUG - handle_start_decision: задача не описана, просим описать
+2026-01-13 04:18:41 - aiogram.event - INFO - Update id=60217085 is handled. Duration 250 ms by bot id=8520016348
+2026-01-13 04:18:52 - __main__ - DEBUG - handle_greeting_or_task: получено сообщение 'посмотреть фильм' от chat_id=382780623, состояние: DecisionStates:waiting_task
+2026-01-13 04:18:52 - __main__ - DEBUG - handle_greeting_or_task: ПРОПУСКАЕМ - пользователь в режиме: DecisionStates:waiting_task, chat_id=382780623
+2026-01-13 04:18:52 - aiogram.event - INFO - Update id=60217086 is handled. Duration 0 ms by bot id=8520016348
+2026-01-13 16:47:25 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-01-13 16:47:25 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8520016348)
+2026-01-13 16:47:26 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-01-13 16:47:26 - aiogram.dispatcher - WARNING - Sleep for 1.100899 seconds and try again... (tryings = 1, bot id = 8520016348)
+2026-01-13 16:47:27 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-01-13 16:47:27 - aiogram.dispatcher - WARNING - Sleep for 1.418838 seconds and try again... (tryings = 2, bot id = 8520016348)
+2026-01-13 16:47:39 - aiogram.dispatcher - INFO - Connection established (tryings = 3, bot id = 8520016348)
+2026-01-13 16:57:34 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-01-13 16:57:34 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8520016348)
+2026-01-13 16:57:45 - aiogram.dispatcher - INFO - Connection established (tryings = 1, bot id = 8520016348)
+2026-01-13 17:47:53 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-01-13 17:47:53 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8520016348)
+2026-01-13 17:48:04 - aiogram.dispatcher - INFO - Connection established (tryings = 1, bot id = 8520016348)
+2026-01-14 15:15:34 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-01-14 15:15:34 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8520016348)
+2026-01-14 15:15:35 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-01-14 15:15:35 - aiogram.dispatcher - WARNING - Sleep for 1.178216 seconds and try again... (tryings = 1, bot id = 8520016348)
+2026-01-14 15:15:44 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorCertificateError: Cannot connect to host api.telegram.org:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)')]
+2026-01-14 15:15:44 - aiogram.dispatcher - WARNING - Sleep for 1.604078 seconds and try again... (tryings = 2, bot id = 8520016348)
+2026-01-14 15:16:07 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+2026-01-14 15:16:07 - aiogram.dispatcher - WARNING - Sleep for 2.011841 seconds and try again... (tryings = 3, bot id = 8520016348)
+2026-01-14 15:16:30 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+2026-01-14 15:16:30 - aiogram.dispatcher - WARNING - Sleep for 2.554471 seconds and try again... (tryings = 4, bot id = 8520016348)
+2026-01-14 15:16:53 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+2026-01-14 15:16:53 - aiogram.dispatcher - WARNING - Sleep for 3.352070 seconds and try again... (tryings = 5, bot id = 8520016348)
+2026-01-14 15:17:18 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+2026-01-14 15:17:18 - aiogram.dispatcher - WARNING - Sleep for 4.634480 seconds and try again... (tryings = 6, bot id = 8520016348)
+2026-01-14 15:17:23 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorCertificateError: Cannot connect to host api.telegram.org:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)')]
+2026-01-14 15:17:23 - aiogram.dispatcher - WARNING - Sleep for 5.065396 seconds and try again... (tryings = 7, bot id = 8520016348)
+2026-01-14 15:17:28 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorCertificateError: Cannot connect to host api.telegram.org:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)')]
+2026-01-14 15:17:28 - aiogram.dispatcher - WARNING - Sleep for 5.019110 seconds and try again... (tryings = 8, bot id = 8520016348)
+2026-01-14 15:17:33 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorCertificateError: Cannot connect to host api.telegram.org:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)')]
+2026-01-14 15:17:33 - aiogram.dispatcher - WARNING - Sleep for 4.923515 seconds and try again... (tryings = 9, bot id = 8520016348)
+2026-01-14 15:17:38 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorCertificateError: Cannot connect to host api.telegram.org:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)')]
+2026-01-14 15:17:38 - aiogram.dispatcher - WARNING - Sleep for 4.986791 seconds and try again... (tryings = 10, bot id = 8520016348)
+2026-01-14 15:17:43 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorCertificateError: Cannot connect to host api.telegram.org:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)')]
+2026-01-14 15:17:43 - aiogram.dispatcher - WARNING - Sleep for 4.947759 seconds and try again... (tryings = 11, bot id = 8520016348)
+2026-01-14 15:17:58 - aiogram.dispatcher - INFO - Connection established (tryings = 12, bot id = 8520016348)

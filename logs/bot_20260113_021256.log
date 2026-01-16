@@ -1,0 +1,27 @@
+2026-01-13 02:12:56 - __main__ - INFO - Логирование настроено. Файл логов: logs\bot_20260113_021256.log
+2026-01-13 02:12:56 - todoist_client - INFO - Todoist клиент инициализирован (интеграция включена)
+2026-01-13 02:12:56 - __main__ - INFO - Todoist интеграция включена
+2026-01-13 02:12:56 - __main__ - INFO - GigaChat интеграция включена (AI помощник доступен)
+2026-01-13 02:12:56 - asyncio - DEBUG - Using proactor: IocpProactor
+2026-01-13 02:12:56 - __main__ - INFO - ==================================================
+2026-01-13 02:12:56 - __main__ - INFO - Бот запущен и готов к работе
+2026-01-13 02:12:56 - __main__ - INFO - ==================================================
+2026-01-13 02:12:56 - aiogram.dispatcher - INFO - Start polling
+2026-01-13 02:12:56 - aiogram.dispatcher - INFO - Run polling for bot @optimal_plan_bot id=8520016348 - 'Подбор системы планирования'
+2026-01-13 02:13:27 - __main__ - INFO - cmd_start: команда /start от user_id=382780623, chat_id=382780623, имя=Алёна
+2026-01-13 02:13:30 - __main__ - DEBUG - cmd_start: приветственное сообщение отправлено для chat_id=382780623
+2026-01-13 02:13:30 - aiogram.event - INFO - Update id=60216987 is handled. Duration 2625 ms by bot id=8520016348
+2026-01-13 02:13:32 - aiogram.event - INFO - Update id=60216988 is handled. Duration 172 ms by bot id=8520016348
+2026-01-13 02:13:34 - aiogram.event - INFO - Update id=60216989 is handled. Duration 141 ms by bot id=8520016348
+2026-01-13 02:13:51 - aiogram.event - INFO - Update id=60216990 is handled. Duration 235 ms by bot id=8520016348
+2026-01-13 02:14:31 - aiogram.event - INFO - Update id=60216991 is handled. Duration 219 ms by bot id=8520016348
+2026-01-13 02:14:33 - aiogram.event - INFO - Update id=60216992 is handled. Duration 219 ms by bot id=8520016348
+2026-01-13 02:14:34 - __main__ - INFO - handle_ai_assistant: нажата кнопка 'AI помощник' от user_id=382780623, chat_id=382780623
+2026-01-13 02:14:34 - aiogram.event - INFO - Update id=60216993 is handled. Duration 139 ms by bot id=8520016348
+2026-01-13 02:14:59 - __main__ - DEBUG - handle_greeting_or_task: получено сообщение 'привет, ты модель gpt?' от chat_id=382780623, состояние: None
+2026-01-13 02:14:59 - __main__ - INFO - handle_greeting_or_task: обрабатываем как сообщение для ИИ 'привет, ты модель gpt?' для chat_id=382780623
+2026-01-13 02:14:59 - __main__ - INFO - handle_default_ai_message: получено сообщение от psyhosomatika_irk (ID: 382780623): привет, ты модель gpt?
+2026-01-13 02:14:59 - __main__ - INFO - handle_default_ai_message: сообщение похоже на задачу, активируем режим разбора
+2026-01-13 02:14:59 - __main__ - DEBUG - start_survey: состояние установлено на waiting_source для chat_id=382780623
+2026-01-13 02:14:59 - __main__ - DEBUG - start_survey: первый вопрос отправлен для chat_id=382780623
+2026-01-13 02:14:59 - aiogram.event - INFO - Update id=60216994 is handled. Duration 172 ms by bot id=8520016348

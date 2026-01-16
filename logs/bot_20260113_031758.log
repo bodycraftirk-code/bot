@@ -1,0 +1,12 @@
+2026-01-13 03:17:58 - __main__ - INFO - Логирование настроено. Файл логов: logs\bot_20260113_031758.log
+2026-01-13 03:17:58 - todoist_client - INFO - Todoist клиент инициализирован (интеграция включена)
+2026-01-13 03:17:58 - __main__ - INFO - Todoist интеграция включена
+2026-01-13 03:17:58 - __main__ - INFO - GigaChat интеграция включена
+2026-01-13 03:17:58 - __main__ - INFO - OpenAI (GPT) интеграция включена (base_url: https://api.proxyapi.ru/openai/v1)
+2026-01-13 03:17:58 - __main__ - INFO - Yandex GPT ключ найден, но интеграция еще не реализована (используется fallback на GigaChat)
+2026-01-13 03:17:59 - asyncio - DEBUG - Using proactor: IocpProactor
+2026-01-13 03:17:59 - __main__ - INFO - ==================================================
+2026-01-13 03:17:59 - __main__ - INFO - Бот запущен и готов к работе
+2026-01-13 03:17:59 - __main__ - INFO - ==================================================
+2026-01-13 03:17:59 - aiogram.dispatcher - INFO - Start polling
+2026-01-13 03:17:59 - aiogram.dispatcher - INFO - Run polling for bot @optimal_plan_bot id=8520016348 - 'Подбор системы планирования'
